@@ -3,8 +3,8 @@ const T=TRIP,$=s=>document.querySelector(s),KEY='niigata2027',DK=['sat','sun','m
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])),yen=n=>n.toLocaleString('ja-JP')+'円';
 const gmap=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
 const shared=new URLSearchParams(location.search).get('plan')==='yahiko';
-let st={pat:'yahiko',sat:'day',dinner:'juro',soba:'kojimaya',mon:'early',done:{}};
-try{const s=JSON.parse(localStorage.getItem(KEY)||'{}');if(!shared)CK.forEach(d=>{if(T.choices[d].opts[s[d]])st[d]=s[d]});if(s.done&&typeof s.done==='object')st.done=s.done}catch(e){}
+let st={pat:'yahiko',sat:'day',lunch:'mix',dinner:'juro',soba:'kojimaya',mon:'early',done:{}};
+try{const s=JSON.parse(localStorage.getItem(KEY)||'{}');if(!shared)CK.forEach(d=>{if(Object.prototype.hasOwnProperty.call(T.choices[d].opts,s[d]))st[d]=s[d]});if(s.done&&typeof s.done==='object')st.done=s.done}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
 const now=new Date(Date.now()+9*36e5).toISOString().slice(0,10);
 let cur=shared?'sat':DK.find(d=>T.days[d].iso===now)||'sat';
@@ -14,12 +14,12 @@ const eff=s=>s.pat==='onsen'?{...s,sat:'day'}:s;
 const items=(d,s=st)=>T.days[d].items.filter(i=>hit(i,eff(s))).sort((a,b)=>min(a.t)-min(b.t));
 const stay=s=>s.pat==='onsen'?T.stay.onsen:T.stay.apa;
 const total=s=>stay(s).reduce((a,x)=>a+x[1],0)+DK.reduce((a,d)=>a+items(d,s).reduce((b,i)=>b+(i.cost?i.cost[1]:0),0),0);
-const opts=(id,big)=>{const c=T.choices[id];return `<div class="switch${big?' big':''}"><p>${esc(c.label)}を選ぶ</p><div>${Object.entries(c.opts).map(([k,v])=>`<button data-key="${id}" data-opt="${k}" aria-pressed="${st[id]===k}"><b>${esc(v[0])}</b><span>${esc(v[1])}</span>${big?`<span class="sum">2人で約${(Math.round(total({...st,pat:k})/1000)/10).toFixed(1)}万円${k==='onsen'?'〜':''}</span>`:''}</button>`).join('')}</div></div>`};
+const opts=(id,big)=>{const c=T.choices[id];return `<div class="switch${big?' big':''}"><p>${esc(c.label)}を選ぶ</p>${c.note?`<p class="more">${esc(c.note)}</p>`:''}<div>${Object.entries(c.opts).map(([k,v])=>`<button data-key="${id}" data-opt="${k}" aria-pressed="${st[id]===k}"><b>${esc(v[0])}</b><span>${esc(v[1])}</span>${big?`<span class="sum">2人で約${(Math.round(total({...st,pat:k})/1000)/10).toFixed(1)}万円${k==='onsen'?'〜':''}</span>`:''}</button>`).join('')}</div></div>`};
 const ext=u=>u[0]==='#'?'':' target="_blank" rel="noopener"';
 const photo=(k,alt)=>k?`<img src="assets/img/${k}.jpg" alt="${esc(alt)}" loading="lazy" width="1200" height="800">`:'';
 function days(){
  $('#daynav').innerHTML=DK.map(d=>`<button data-day="${d}" aria-pressed="${d===cur}">${T.days[d].date}(${T.days[d].dow})</button>`).join('');
- const D=T.days[cur],sw=cur==='sat'?(st.pat==='onsen'?[]:st.sat==='late'?['sat']:['sat','dinner']):cur==='mon'?['mon']:['soba'];
+ const D=T.days[cur],sw=cur==='sat'?(st.pat==='onsen'?[]:st.sat==='late'?['sat']:['sat','lunch','dinner']):cur==='mon'?['mon']:['soba'];
  $('#pats').innerHTML=opts('pat',1);
  $('#days').innerHTML=`<article class="day"><h3>${D.date}(${D.dow})</h3>${sw.map(x=>opts(x)).join('')}
  <ul class="tl">${items(cur).map(i=>{const s=i.shop&&T.shops[i.shop];let a='';
@@ -42,7 +42,7 @@ function eat(){
 function ticket(){
  const e=eff(st).sat==='day',l=st.mon==='long';
  $('#f-sat').innerHTML=e?'<strong>とき311号（自由席）</strong>東京9:12 → 新潟10:41<br><a href="#ticket">早い列車に必要な切符を確認</a>':'<strong>とき339号（予約済み）</strong>東京18:52 → 新潟20:59';
- $('#f-meals').innerHTML=uses(i=>i.shop&&['sekai','juro','suminaji','marui','kyodai','kojimaya','suzakaya','yumotoya'].includes(i.shop)&&i.k==='eat').map(([d,i])=>`<a href="#shop-${i.shop}">${T.days[d].date} ${i.t}　${i.shop==='sekai'?'せかい鮨ののどぐろ炙り丼':esc(T.shops[i.shop].s)}</a>`).join('<br>');
+ $('#f-meals').innerHTML=uses(i=>i.shop&&['sekai','juro','suminaji','marui','kyodai','kojimaya','suzakaya','yumotoya'].includes(i.shop)&&i.k==='eat').map(([d,i])=>`<a href="#shop-${i.shop}">${T.days[d].date} ${i.t}　${i.shop==='sekai'?esc(i.h):esc(T.shops[i.shop].s)}</a>`).join('<br>');
  $('#f-stay').innerHTML=st.pat==='onsen'?'<strong>土曜 岩室温泉 ゆもとや</strong>これから予約<br><strong>日曜 アパホテル＆リゾート〈新潟駅前大通〉</strong>予約を1泊に変更':'<strong>アパホテル＆リゾート〈新潟駅前大通〉</strong>2泊・ダブル・食事なし・支払い済み<br>15:00から入室、10:00までに退室<br><a href="'+gmap('アパホテル＆リゾート 新潟駅前大通')+'" target="_blank" rel="noopener">地図</a>　<a href="tel:0570011125">0570-011-125</a>';
  $('#f-mon').innerHTML=l?'<strong>とき326号（自由席）</strong>新潟15:17 → 東京17:00<br><a href="#ticket">特急券の買い足しが必要</a>':'<strong>とき308号（予約済み）</strong>新潟7:56 → 東京10:03';
  $('#ticketbody').innerHTML=`<div class="warn"><p><b>予約した切符は、指定された列車だけで有効です。</b></p><p>予約より早い列車に乗る場合は、乗車券部分が使えるか、別に何を買う必要があるかを前日までにJR東日本の駅の窓口で確認してください。予算には自由席特急券分（1人4,510円）を仮計上しています。乗車券も必要な場合は別料金です。</p></div>
@@ -55,7 +55,7 @@ function ticket(){
 const chk=(id,t,s,tel)=>`<li><label><input type="checkbox" data-done="${id}"${st.done[id]?' checked':''}><span>${esc(t)}${s?`<small>${esc(s)}</small>`:''}${tel?`<a href="tel:${tel.replace(/-/g,'')}">${tel}</a>`:''}</span></label></li>`;
 function todo(){
  const S=eff(st),need=x=>(!x.use||uses(i=>i.shop===x.shop).length)&&(!x.if||((!x.if.any||S.sat==='day'||S.mon==='long')&&(!x.if.sat||x.if.sat===S.sat)&&(!x.if.pat||x.if.pat.includes(S.pat))));
- $('#todos').innerHTML=T.todos.filter(need).map(x=>chk(x.id,x.t,x.s,x.tel||(x.shop&&T.shops[x.shop].tel))).join('');
+ $('#todos').innerHTML=T.todos.filter(need).map(x=>chk(x.id,x.t,x.orderNotes?.[S.lunch]||x.s,x.tel||(x.shop&&T.shops[x.shop].tel))).join('');
  $('#pack').innerHTML=T.pack.map((t,i)=>chk('p'+i,t)).join('');
 }
 function money(){
