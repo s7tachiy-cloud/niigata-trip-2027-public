@@ -3,23 +3,36 @@ const T=TRIP,$=s=>document.querySelector(s),KEY='niigata2027',DK=['sat','sun','m
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])),yen=n=>n.toLocaleString('ja-JP')+'円';
 const gmap=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
 const shared=new URLSearchParams(location.search).get('plan')==='yahiko';
-let st={version:4,pat:'yahiko',lunch:'chiyo',dinner:'juro',soba:'suzakaya',mon:'long',done:{}};
+let st={version:4,pat:'yahiko',lunch:'chiyo',dinner:'juro',soba:'suzakaya',bar:'none',mon:'long',done:{}};
 try{const s=JSON.parse(localStorage.getItem(KEY)||'{}');if(!shared&&s.version===st.version)CK.forEach(d=>{if(Object.prototype.hasOwnProperty.call(T.choices[d].opts,s[d]))st[d]=s[d]});if(s.done&&typeof s.done==='object')st.done=s.done}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
 const now=new Date(Date.now()+9*36e5).toISOString().slice(0,10);
-let cur=shared?'sat':DK.find(d=>T.days[d].iso===now)||'sat';
+let cur=location.hash==='#night'?'sun':shared?'sat':DK.find(d=>T.days[d].iso===now)||'sat';
 const min=t=>{const[h,m]=t.split(':');return h*60+ +m};
 const hit=(i,s)=>Object.entries(i.when||{}).every(([k,v])=>Array.isArray(v)?v.includes(s[k]):s[k]===v)&&(!i.pat||i.pat.includes(s.pat))&&(!i.dinner||i.dinner.includes(s.dinner));
 const eff=s=>s;
-const items=(d,s=st)=>T.days[d].items.filter(i=>hit(i,eff(s))).sort((a,b)=>min(a.t)-min(b.t));
+const items=(d,s=st)=>{
+ const list=T.days[d].items.filter(i=>hit(i,eff(s)));
+ // A morning train on Monday moves souvenir shopping to Sunday evening.
+ if(d==='sun'&&list.some(i=>i.buy&&min(i.t)>=min('19:00'))){
+  const idx=list.findIndex(i=>i.k==='bar');
+  if(idx>=0)list[idx]={...list[idx],t:'20:45',more:'買い物を20:20頃に終えてから移動。'+list[idx].more};
+ }
+ return list.sort((a,b)=>min(a.t)-min(b.t));
+};
+function nightSummary(){
+ const rows=items('sun').filter(i=>min(i.t)>=min('18:00')&&i.cost);
+ const bar=rows.find(i=>i.k==='bar'), amount=rows.reduce((v,i)=>v+i.cost[1],0);
+ return `<p role="status" aria-live="polite" style="margin:12px 0 0">18:00 ${esc(T.shops[st.soba].s)}${bar?' → '+bar.t+' '+esc(T.shops[bar.shop].s):''}<br>夜の合計　2人で約${yen(amount)}${st.bar==='oneshot'?'〜':st.bar==='mars'?'（葉巻別）':''}　<a href="#money">旅の総額</a></p>`;
+}
 const stay=s=>T.stay.apa;
 const total=s=>stay(s).reduce((a,x)=>a+x[1],0)+DK.reduce((a,d)=>a+items(d,s).reduce((b,i)=>b+(i.cost?i.cost[1]:0),0),0);
-const opts=(id,big)=>{const c=T.choices[id];return `<div class="switch${big?' big':''}"><p>${esc(c.label)}を選ぶ</p>${c.note?`<p class="more">${esc(c.note)}</p>`:''}<div>${Object.entries(c.opts).map(([k,v])=>`<button data-key="${id}" data-opt="${k}" aria-pressed="${st[id]===k}"><b>${esc(v[0])}</b><span>${esc(v[1])}</span>${big?`<span class="sum">2人で約${(Math.round(total({...st,pat:k})/1000)/10).toFixed(1)}万円</span>`:''}</button>`).join('')}</div></div>`};
+const opts=(id,big)=>{const c=T.choices[id];return `<div ${id==='soba'?'id="night"':''} class="switch${big?' big':''}"><p>${esc(c.label)}を選ぶ</p>${c.note?`<p class="more">${esc(c.note)}</p>`:''}<div>${Object.entries(c.opts).map(([k,v])=>`<button data-key="${id}" data-opt="${k}" aria-pressed="${st[id]===k}"><b>${esc(v[0])}</b><span>${esc(v[1])}</span>${big?`<span class="sum">2人で約${(Math.round(total({...st,pat:k})/1000)/10).toFixed(1)}万円</span>`:''}</button>`).join('')}</div>${id==='bar'?nightSummary():''}</div>`};
 const ext=u=>u[0]==='#'?'':' target="_blank" rel="noopener"';
 const photo=(k,alt)=>k?`<img src="assets/img/${k}.jpg" alt="${esc(alt)}" loading="lazy" width="1200" height="800">`:'';
 function days(){
  $('#daynav').innerHTML=DK.map(d=>`<button data-day="${d}" aria-pressed="${d===cur}">${T.days[d].date}(${T.days[d].dow})</button>`).join('');
- const D=T.days[cur],sw=cur==='sat'?['lunch','dinner']:cur==='mon'?['mon']:['soba'];
+ const D=T.days[cur],sw=cur==='sat'?['lunch','dinner']:cur==='mon'?['mon']:['soba','bar'];
  $('#pats').innerHTML=opts('pat',1);
  $('#days').innerHTML=`<article class="day"><h3>${D.date}(${D.dow})</h3>${sw.map(x=>opts(x)).join('')}
  <ul class="tl">${items(cur).map(i=>{const s=i.shop&&T.shops[i.shop];let a='';
@@ -36,13 +49,13 @@ function eat(){
  const rows=Object.entries(T.shops).map(([id,s])=>({id,s,u:uses(i=>i.shop===id)}));
  rows.sort((a,b)=>(b.u.length>0)-(a.u.length>0));
  $('#shops').innerHTML=rows.map(({id,s,u})=>`<details class="shop" id="shop-${id}"><summary><b>${esc(s.n)}</b><span class="use${u.length?'':' alt'}">${u.length?u.map(lab).join('・'):'入れ替え候補'}</span></summary>
- <dl><dt>食べる</dt><dd>${esc(s.d)}</dd><dt>値段</dt><dd>${esc(s.p)}</dd><dt>営業</dt><dd>${esc(s.h)}</dd><dt>休み</dt><dd>${esc(s.c)}</dd><dt>場所</dt><dd>${esc(s.a)}<br>${esc(s.w)}</dd>${s.r?`<dt>予約</dt><dd>${esc(s.r)}</dd>`:''}${s.why?`<dt>評判</dt><dd>${esc(s.why)}</dd>`:''}${s.alt?`<dt>控え</dt><dd>${esc(s.alt)}</dd>`:''}</dl>
+ <dl><dt>${s.bar?"楽しみ":"食べる"}</dt><dd>${esc(s.d)}</dd><dt>値段</dt><dd>${esc(s.p)}</dd><dt>営業</dt><dd>${esc(s.h)}</dd><dt>休み</dt><dd>${esc(s.c)}</dd><dt>場所</dt><dd>${esc(s.a)}<br>${esc(s.w)}</dd>${s.r?`<dt>予約</dt><dd>${esc(s.r)}</dd>`:''}${s.why?`<dt>評判</dt><dd>${esc(s.why)}</dd>`:''}${s.alt?`<dt>控え</dt><dd>${esc(s.alt)}</dd>`:''}</dl>
  <div class="btns"><a href="${gmap(s.n+' '+s.a)}" target="_blank" rel="noopener">地図</a><a href="${esc(s.u)}" target="_blank" rel="noopener">店の情報</a></div></details>`).join('');
 }
 function ticket(){
  const l=st.mon==='long';
  $('#f-sat').innerHTML='<strong>とき311号（自由席）</strong>東京9:12 → 新潟10:41<br><a href="#ticket">早い列車の切符を確認</a>';
- $('#f-meals').innerHTML=uses(i=>i.shop&&['chiyo','sekai','juro','suminaji','kojimaya','suzakaya','taro'].includes(i.shop)&&i.k==='eat').map(([d,i])=>`<a href="#shop-${i.shop}">${T.days[d].date} ${i.t}　${i.shop==='sekai'?esc(i.h):esc(T.shops[i.shop].s)}</a>`).join('<br>');
+ $('#f-meals').innerHTML=uses(i=>i.k==='bar'||i.shop&&['chiyo','sekai','juro','suminaji','kojimaya','suzakaya','taro'].includes(i.shop)&&i.k==='eat').map(([d,i])=>`<a href="#shop-${i.shop}">${T.days[d].date} ${i.t}　${i.shop==='sekai'?esc(i.h):esc(T.shops[i.shop].s)}</a>`).join('<br>');
  $('#f-stay').innerHTML='<strong>アパホテル＆リゾート〈新潟駅前大通〉</strong>2泊・ダブル・食事なし・支払い済み<br>15:00から入室、10:00までに退室<br><a href="'+gmap('アパホテル＆リゾート 新潟駅前大通')+'" target="_blank" rel="noopener">地図</a>';
  $('#f-mon').innerHTML=l?'<strong>とき326号・自由席案</strong>新潟15:17 → 東京17:00<br><a href="#ticket">特急券の買い足しを想定</a>':'<strong>とき308号（予約済み）</strong>新潟7:56 → 東京10:03';
  $('#ticketbody').innerHTML=`<div class="warn"><p><b>新幹線の予約は往復ともそのままです。</b></p>
@@ -56,7 +69,7 @@ function ticket(){
 const chk=(id,t,s)=>`<li><label><input type="checkbox" data-done="${id}"${st.done[id]?' checked':''}><span>${esc(t)}${s?`<small>${esc(s)}</small>`:''}</span></label></li>`;
 function todo(){
  const S=eff(st),need=x=>(!x.use||uses(i=>i.shop===x.shop).length)&&(!x.if||(!x.if.pat||x.if.pat.includes(S.pat)));
- $('#todos').innerHTML=T.todos.filter(need).map(x=>chk(x.id,x.t,x.use?lab(uses(i=>i.shop===x.shop)[0])+'・2名。'+x.s:x.s)).join('');
+ $('#todos').innerHTML=T.todos.filter(need).filter(x=>!x.night||st.bar!=='none').map(x=>x.night?chk(x.id+st.bar,T.shops[st.bar].s+'の営業と空席を確認する',T.shops[st.bar].c):chk(x.id,x.t,x.use?lab(uses(i=>i.shop===x.shop)[0])+'・2名。'+x.s:x.s)).join('');
  $('#pack').innerHTML=T.pack.map((t,i)=>chk('p'+i,t)).join('');
 }
 function money(){
@@ -79,9 +92,12 @@ function all(){days();eat();gift();ticket();todo();money()}
 // 店へのリンクを押したら、その店を開いて見せる
 const openHash=h=>{const d=/^#shop-/.test(h)&&document.getElementById(h.slice(1));if(d)d.open=true};
 document.addEventListener('click',e=>{const l=e.target.closest('a[href^="#shop-"]');if(l)openHash(l.hash)});
-addEventListener('hashchange',()=>openHash(location.hash));
+addEventListener('hashchange',()=>{
+ if(location.hash==='#night'){cur='sun';days();$('#night').scrollIntoView()}
+ openHash(location.hash);
+});
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
- if(b.dataset.day){cur=b.dataset.day;days();$(`[data-day=${cur}]`).focus({preventScroll:true})}
+ if(b.dataset.day){if(location.hash==='#night'&&b.dataset.day!=='sun')history.replaceState(null,'',location.pathname+location.search);cur=b.dataset.day;days();$(`[data-day=${cur}]`).focus({preventScroll:true})}
  if(b.dataset.opt){
   if(shared){const url=new URL(location.href);url.searchParams.delete('plan');history.replaceState(null,'',url)}
   st[b.dataset.key]=b.dataset.opt;save();all();$(`[data-key=${b.dataset.key}][data-opt=${b.dataset.opt}]`).focus({preventScroll:true})}});
