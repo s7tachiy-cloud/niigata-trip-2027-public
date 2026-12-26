@@ -2,11 +2,12 @@
 const T=TRIP,$=s=>document.querySelector(s),KEY='niigata2027',DK=['sat','sun','mon'],CK=Object.keys(T.choices);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])),yen=n=>n.toLocaleString('ja-JP')+'円';
 const gmap=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
-let st={pat:'yahiko',sat:'day',dinner:'marui',mon:'early',done:{}};
-try{const s=JSON.parse(localStorage.getItem(KEY)||'{}');CK.forEach(d=>{if(T.choices[d].opts[s[d]])st[d]=s[d]});if(s.done&&typeof s.done==='object')st.done=s.done}catch(e){}
+const shared=new URLSearchParams(location.search).get('plan')==='yahiko';
+let st={pat:'yahiko',sat:'day',dinner:'juro',soba:'kojimaya',mon:'early',done:{}};
+try{const s=JSON.parse(localStorage.getItem(KEY)||'{}');if(!shared)CK.forEach(d=>{if(T.choices[d].opts[s[d]])st[d]=s[d]});if(s.done&&typeof s.done==='object')st.done=s.done}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
 const now=new Date(Date.now()+9*36e5).toISOString().slice(0,10);
-let cur=DK.find(d=>T.days[d].iso===now)||'sat';
+let cur=shared?'sat':DK.find(d=>T.days[d].iso===now)||'sat';
 const min=t=>{const[h,m]=t.split(':');return h*60+ +m};
 const hit=(i,s)=>Object.entries(i.when||{}).every(([k,v])=>s[k]===v)&&(!i.pat||i.pat.includes(s.pat))&&(!i.dinner||i.dinner.includes(s.dinner));
 const eff=s=>s.pat==='onsen'?{...s,sat:'day'}:s;
@@ -18,7 +19,7 @@ const ext=u=>u[0]==='#'?'':' target="_blank" rel="noopener"';
 const photo=(k,alt)=>k?`<img src="assets/img/${k}.jpg" alt="${esc(alt)}" loading="lazy" width="1200" height="800">`:'';
 function days(){
  $('#daynav').innerHTML=DK.map(d=>`<button data-day="${d}" aria-pressed="${d===cur}">${T.days[d].date}(${T.days[d].dow})</button>`).join('');
- const D=T.days[cur],sw=cur==='sat'?(st.pat==='onsen'?[]:st.sat==='late'?['sat']:['sat','dinner']):cur==='mon'?['mon']:[];
+ const D=T.days[cur],sw=cur==='sat'?(st.pat==='onsen'?[]:st.sat==='late'?['sat']:['sat','dinner']):cur==='mon'?['mon']:['soba'];
  $('#pats').innerHTML=opts('pat',1);
  $('#days').innerHTML=`<article class="day"><h3>${D.date}(${D.dow})</h3>${sw.map(x=>opts(x)).join('')}
  <ul class="tl">${items(cur).map(i=>{const s=i.shop&&T.shops[i.shop];let a='';
@@ -40,10 +41,11 @@ function eat(){
 }
 function ticket(){
  const e=eff(st).sat==='day',l=st.mon==='long';
- $('#f-sat').innerHTML=e?'<strong>とき311号（自由席）</strong>東京9:12 → 新潟10:41<br><a href="#ticket">特急券の買い足しが必要</a>':'<strong>とき339号（予約済み）</strong>東京18:52 → 新潟20:59';
+ $('#f-sat').innerHTML=e?'<strong>とき311号（自由席）</strong>東京9:12 → 新潟10:41<br><a href="#ticket">早い列車に必要な切符を確認</a>':'<strong>とき339号（予約済み）</strong>東京18:52 → 新潟20:59';
+ $('#f-meals').innerHTML=uses(i=>i.shop&&['sekai','juro','suminaji','marui','kyodai','kojimaya','suzakaya','yumotoya'].includes(i.shop)&&i.k==='eat').map(([d,i])=>`<a href="#shop-${i.shop}">${T.days[d].date} ${i.t}　${i.shop==='sekai'?'せかい鮨ののどぐろ炙り丼':esc(T.shops[i.shop].s)}</a>`).join('<br>');
  $('#f-stay').innerHTML=st.pat==='onsen'?'<strong>土曜 岩室温泉 ゆもとや</strong>これから予約<br><strong>日曜 アパホテル＆リゾート〈新潟駅前大通〉</strong>予約を1泊に変更':'<strong>アパホテル＆リゾート〈新潟駅前大通〉</strong>2泊・ダブル・食事なし・支払い済み<br>15:00から入室、10:00までに退室<br><a href="'+gmap('アパホテル＆リゾート 新潟駅前大通')+'" target="_blank" rel="noopener">地図</a>　<a href="tel:0570011125">0570-011-125</a>';
  $('#f-mon').innerHTML=l?'<strong>とき326号（自由席）</strong>新潟15:17 → 東京17:00<br><a href="#ticket">特急券の買い足しが必要</a>':'<strong>とき308号（予約済み）</strong>新潟7:56 → 東京10:03';
- $('#ticketbody').innerHTML=`<div class="warn"><p><b>予約した切符は、指定された列車だけで有効です。</b></p><p>別の列車に乗るときは、特急券を別に買います。自由席は1人4,510円の見込みです。土曜に早い列車へ乗る場合の扱いは、必ず前日までにJR東日本の駅の窓口で確かめてください。</p></div>
+ $('#ticketbody').innerHTML=`<div class="warn"><p><b>予約した切符は、指定された列車だけで有効です。</b></p><p>予約より早い列車に乗る場合は、乗車券部分が使えるか、別に何を買う必要があるかを前日までにJR東日本の駅の窓口で確認してください。予算には自由席特急券分（1人4,510円）を仮計上しています。乗車券も必要な場合は別料金です。</p></div>
  <table><thead><tr><th></th><th>予約した列車</th><th>別の列車に乗るなら</th></tr></thead><tbody>
  <tr><th>1/9(土)</th><td>とき339号<br>東京18:52 → 新潟20:59</td><td>とき311号 9:12 → 10:41<br>とき313号 9:28 → 11:29<br>とき315号 10:15 → 12:17</td></tr>
  <tr><th>1/11(月)</th><td>とき308号<br>新潟7:56 → 東京10:03</td><td>とき324号 14:27 → 16:28<br>とき326号 15:17 → 17:00<br>とき332号 17:04 → 19:00</td></tr></tbody></table>
@@ -68,7 +70,9 @@ document.addEventListener('click',e=>{const l=e.target.closest('a[href^="#shop-"
 addEventListener('hashchange',()=>openHash(location.hash));
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
  if(b.dataset.day){cur=b.dataset.day;days();$(`[data-day=${cur}]`).focus({preventScroll:true})}
- if(b.dataset.opt){st[b.dataset.key]=b.dataset.opt;save();all();$(`[data-key=${b.dataset.key}][data-opt=${b.dataset.opt}]`).focus({preventScroll:true})}});
+ if(b.dataset.opt){
+  if(shared){const url=new URL(location.href);url.searchParams.delete('plan');history.replaceState(null,'',url)}
+  st[b.dataset.key]=b.dataset.opt;save();all();$(`[data-key=${b.dataset.key}][data-opt=${b.dataset.opt}]`).focus({preventScroll:true})}});
 document.addEventListener('change',e=>{const k=e.target.dataset&&e.target.dataset.done;if(k){st.done[k]=e.target.checked;save()}});
 $('#gifts').innerHTML=T.gifts.map(g=>`<li><b>${esc(g[0])}</b>${esc(g[1])}</li>`).join('');
 fetch('assets/img/credits.json').then(r=>r.json()).then(c=>{$('#credits').innerHTML=Object.values(c).map(x=>`<li><a href="${esc(x.page)}" target="_blank" rel="noopener">${esc(x.title.replace(/^(File|ファイル):/,''))}</a> ${esc(x.artist||'')} / ${esc(x.license)}（縮小して使用）</li>`).join('')}).catch(()=>{});
