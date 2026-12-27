@@ -3,11 +3,11 @@ const T=TRIP,$=s=>document.querySelector(s),KEY='niigata2027',DK=['sat','sun','m
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])),yen=n=>n.toLocaleString('ja-JP')+'円';
 const gmap=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
 const preset=new URLSearchParams(location.search).get('plan'),shared=['city','yahiko'].includes(preset);
-let st={version:5,mon:'early',pat:preset==='yahiko'?'yahiko':'city',afternoon:'kagura',taste:'premium',senbei:'shop',dinner:'juro',soba:'suzakaya',bar:preset==='yahiko'?'none':'lion',done:{}};
+let st={version:5,mon:'early',pat:preset==='yahiko'?'yahiko':'city',satExtra:'later',sunExtra:'later',afternoon:'kagura',taste:'premium',senbei:'shop',dinner:'juro',soba:'suzakaya',bar:preset==='yahiko'?'none':'lion',done:{}};
 try{const s=JSON.parse(localStorage.getItem(KEY)||'{}');if(!shared&&[4,st.version].includes(s.version))CK.forEach(d=>{if(d==='mon'&&s.version!==st.version)return;if(Object.prototype.hasOwnProperty.call(T.choices[d].opts,s[d]))st[d]=s[d]});if(s.done&&typeof s.done==='object')st.done=s.done}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
 const now=new Date(Date.now()+9*36e5).toISOString().slice(0,10);
-let cur=location.hash==='#return'?'mon':location.hash==='#senbei'?'sat':['#night','#sunday','#taste','#afternoon'].includes(location.hash)||preset==='city'?'sun':shared?'sat':DK.find(d=>T.days[d].iso===now)||'sat';
+let cur=location.hash==='#return'?'mon':['#senbei','#satExtra'].includes(location.hash)?'sat':['#night','#sunday','#taste','#afternoon','#sunExtra'].includes(location.hash)||preset==='city'?'sun':shared?'sat':DK.find(d=>T.days[d].iso===now)||'sat';
 const min=t=>{const[h,m]=t.split(':');return h*60+ +m};
 const hit=(i,s)=>Object.entries(i.when||{}).every(([k,v])=>Array.isArray(v)?v.includes(s[k]):s[k]===v)&&(!i.pat||i.pat.includes(s.pat))&&(!i.dinner||i.dinner.includes(s.dinner));
 const eff=s=>s;
@@ -22,8 +22,8 @@ const items=(d,s=st)=>{
 };
 function nightSummary(){
  const rows=items('sun').filter(i=>min(i.t)>=min('18:00')&&i.cost);
- const bar=rows.find(i=>i.k==='bar'), amount=rows.reduce((v,i)=>v+i.cost[1],0);
- return `<p role="status" aria-live="polite" style="margin:12px 0 0">18:00 ${esc(T.shops[st.soba].s)}${bar?' → '+bar.t+' '+esc(T.shops[bar.shop].s):''}<br>夜の合計　2人で約${yen(amount)}${st.bar==='oneshot'?'〜':st.bar==='mars'?'（葉巻別）':''}　<a href="#money">旅の総額</a></p>`;
+ const rice=rows.find(i=>i.shop==='nuku'),bar=rows.find(i=>i.k==='bar'), amount=rows.reduce((v,i)=>v+i.cost[1],0);
+ return `<p role="status" aria-live="polite" style="margin:12px 0 0">18:00 ${esc(T.shops[st.soba].s)}${bar?' → '+bar.t+' '+esc(T.shops[bar.shop].s):''}${rice?' → '+rice.t+' おにぎり':''}<br>夜の合計　2人で約${yen(amount)}${st.bar==='oneshot'?'〜':st.bar==='mars'?'（葉巻別）':''}　<a href="#money">旅の総額</a></p>`;
 }
 const stay=s=>T.stay.apa;
 const total=s=>stay(s).reduce((a,x)=>a+x[1],0)+DK.reduce((a,d)=>a+items(d,s).reduce((b,i)=>b+(i.cost?i.cost[1]:0),0),0);
@@ -31,17 +31,20 @@ const tripFor=mon=>total({...st,mon});
 const returnCosts=()=>`<p role="status" style="margin-top:12px">2人の旅費は約${yen(total(st))}。午後まで残る場合の差額は食事とバスを含めて${yen(tripFor('long')-tripFor('early'))}です。 <a href="#money">予算の内訳</a></p>`;
 const opts=(id,big)=>{
  const c={...T.choices[id]};
+ if(id==='sunExtra'){
+   c.opts={...c.opts,sweet:st.pat==='city'?['味噌生どら焼き','峰村醸造で週末限定のおやつ。2人で約800円追加。']:['糸屋の玉兎','弥彦の門前でおやつ。2人で約800円追加。']};
+ }
  if(id==='soba') c.note=st.pat==='city'?'昼はとんかつ太郎。夜はへぎそばを楽しもう。':st.mon==='early'?'タレかつ丼を1つ頼んで2人でシェア。':'タレかつ丼は月曜の古町で。';
- if(id==='mon') c.note+=' 午後の便なら、昼は'+(st.pat==='city'?'三吉屋でラーメン。':'とんかつ太郎でタレかつ丼。');
+ if(id==='mon') c.note+=' 午後の便なら、昼は'+(st.pat==='city'?(st.satExtra==='ramen'?'みかづきでイタリアン。':'三吉屋でラーメン。'):'とんかつ太郎でタレかつ丼。');
  if(id==='afternoon') c.opts={...c.opts,walk:st.senbei==='visit'?['別邸で抹茶','土曜はせんべい王国。日曜は庭と和菓子を楽しむ。2人で2,000円']:['沼垂を散策','別邸は土曜に訪れ、日曜は長屋の商店街へ。神楽より2人で2,300円減']};
- return `<div ${id==='afternoon'||id==='taste'?'id="'+id+'"':id==='soba'?'id="night"':id==='senbei'?'id="senbei"':id==='mon'?'id="return"':''} class="switch${big?' big':''}"><p>${esc(c.label)}を選ぶ</p>${c.note?`<p class="more">${esc(c.note)}</p>`:''}<div>${Object.entries(c.opts).map(([k,v])=>`<button data-key="${id}" data-opt="${k}" aria-pressed="${st[id]===k}"><b>${esc(v[0])}</b><span>${esc(v[1])}</span>${id==='mon'?`<span class="sum">旅費合計　${yen(tripFor(k))}</span>`:big?`<span class="sum">2人で約${(Math.round(total({...st,pat:k})/1000)/10).toFixed(1)}万円</span>`:''}</button>`).join('')}</div>${id==='bar'?nightSummary():id==='mon'?returnCosts():id==='senbei'?`<p role="status" style="margin-top:10px">2人の旅費は約${yen(total(st))}　<a href="#money">内訳を見る</a></p>`:''}</div>`};
+ return `<div ${['afternoon','taste','satExtra','sunExtra'].includes(id)?'id="'+id+'"':id==='soba'?'id="night"':id==='senbei'?'id="senbei"':id==='mon'?'id="return"':''} class="switch${big?' big':''}"><p>${esc(c.label)}を選ぶ</p>${c.note?`<p class="more">${esc(c.note)}</p>`:''}<div>${Object.entries(c.opts).map(([k,v])=>`<button data-key="${id}" data-opt="${k}" aria-pressed="${st[id]===k}"><b>${esc(v[0])}</b><span>${esc(v[1])}</span>${id==='mon'?`<span class="sum">旅費合計　${yen(tripFor(k))}</span>`:big?`<span class="sum">2人で約${(Math.round(total({...st,pat:k})/1000)/10).toFixed(1)}万円</span>`:''}</button>`).join('')}</div>${id==='bar'?nightSummary():id==='mon'?returnCosts():['senbei','satExtra','sunExtra'].includes(id)?`<p role="status" style="margin-top:10px">2人の旅費は約${yen(total(st))}　<a href="#money">内訳を見る</a></p>`:''}</div>`};
 const ext=u=>u[0]==='#'?'':' target="_blank" rel="noopener"';
 const photo=(k,alt)=>k?`<img src="assets/img/${k}.jpg" alt="${esc(alt)}" loading="lazy" width="1200" height="800">`:'';
 function days(){
  $('#daynav').innerHTML=DK.map(d=>`<button data-day="${d}" aria-pressed="${d===cur}">${T.days[d].date}(${T.days[d].dow})</button>`).join('');
- const D=T.days[cur],sw=cur==='sat'?['senbei','dinner']:cur==='mon'?['mon']:[];
+ const D=T.days[cur],sw=cur==='sat'?['senbei','dinner','satExtra']:cur==='mon'?['mon']:[];
  const city=cur==='sun'&&st.pat==='city';
- const switches=i=>city&&['13:15','13:25','13:30'].includes(i.t)?['afternoon']:city&&i.t==='15:30'?['taste']:cur==='sun'&&i.t==='18:00'?['soba','bar']:[];
+ const switches=i=>city&&['13:15','13:25','13:30'].includes(i.t)?['afternoon']:city&&i.t==='15:30'?['taste']:cur==='sun'&&i.t==='18:00'?['soba','bar','sunExtra']:[];
  const jump=city?'<div class="btns"><a href="#afternoon">神楽・散策</a><a href="#taste">酒蔵</a><a href="#night">そば・バー</a></div>':'';
  $('#pats').innerHTML=opts('pat',1);
  $('#days').innerHTML=`<article class="day"><h3>${D.date}(${D.dow})${cur==='sun'?'<small>'+esc(T.choices.pat.opts[st.pat][0])+' ｜ 仮プラン</small>':''}</h3>${jump}${sw.map(x=>opts(x)).join('')}
@@ -65,7 +68,7 @@ function eat(){
 function ticket(){
  const late=st.mon==='long';
  $('#f-sat').innerHTML='<strong>とき311号（自由席）</strong>東京9:12 → 新潟10:41<br><a href="#ticket">早い列車の切符を確認</a>';
- $('#f-meals').innerHTML=uses(i=>i.k==='bar'||i.shop&&['sekai','juro','suminaji','kojimaya','suzakaya','taro','sankichi'].includes(i.shop)&&i.k==='eat').map(([d,i])=>`<a href="#shop-${i.shop}">${T.days[d].date} ${i.t}　${i.shop==='sekai'||i.eat?.includes('tare')?esc(i.h):esc(T.shops[i.shop].s)}</a>`).join('<br>');
+ $('#f-meals').innerHTML=uses(i=>i.k==='bar'||i.shop&&['sekai','juro','suminaji','kojimaya','suzakaya','taro','sankichi','mikazuki','keyaki','nuku'].includes(i.shop)&&i.k==='eat').map(([d,i])=>`<a href="#shop-${i.shop}">${T.days[d].date} ${i.t}　${i.shop==='sekai'||i.eat?.includes('tare')?esc(i.h):esc(T.shops[i.shop].s)}</a>`).join('<br>');
  $('#f-stay').innerHTML='<strong>アパホテル＆リゾート〈新潟駅前大通〉</strong>2泊・ダブル・食事なし・支払い済み<br>15:00から入室、10:00までに退室<br><a href="'+gmap('アパホテル＆リゾート 新潟駅前大通')+'" target="_blank" rel="noopener">地図</a>';
  $('#f-mon').innerHTML=(late?'<strong>とき326号（自由席案）</strong>新潟15:17 → 東京17:00':'<strong>とき308号（予約済み）</strong>新潟7:56 → 東京10:03')+'<br><a href="#return">帰りの2案を比較</a>';
  $('#ticketbody').innerHTML=`<div class="warn"><p><b>新幹線の予約は往復ともそのままです。</b></p>
@@ -104,11 +107,11 @@ function all(){days();$('#summary').innerHTML=st.pat==='city'?`<a href="#sunday"
 const openHash=h=>{const d=/^#shop-/.test(h)&&document.getElementById(h.slice(1));if(d)d.open=true};
 document.addEventListener('click',e=>{const l=e.target.closest('a[href^="#shop-"]');if(l)openHash(l.hash)});
 addEventListener('hashchange',()=>{
- if(['#night','#senbei','#return','#sunday','#afternoon','#taste'].includes(location.hash)){cur=location.hash==='#return'?'mon':location.hash==='#senbei'?'sat':'sun';days();($(location.hash)||$('#sunday')).scrollIntoView()}
+ if(['#night','#senbei','#return','#sunday','#afternoon','#taste','#satExtra','#sunExtra'].includes(location.hash)){cur=location.hash==='#return'?'mon':['#senbei','#satExtra'].includes(location.hash)?'sat':'sun';days();($(location.hash)||$('#sunday')).scrollIntoView()}
  openHash(location.hash);
 });
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
- if(b.dataset.day){if(['#night','#senbei','#return','#sunday','#afternoon','#taste'].includes(location.hash))history.replaceState(null,'',location.pathname+location.search);cur=b.dataset.day;days();$(`[data-day=${cur}]`).focus({preventScroll:true})}
+ if(b.dataset.day){if(['#night','#senbei','#return','#sunday','#afternoon','#taste','#satExtra','#sunExtra'].includes(location.hash))history.replaceState(null,'',location.pathname+location.search);cur=b.dataset.day;days();$(`[data-day=${cur}]`).focus({preventScroll:true})}
  if(b.dataset.opt){
   if(shared){const url=new URL(location.href);url.searchParams.delete('plan');history.replaceState(null,'',url)}
   const choice=b.dataset.key;

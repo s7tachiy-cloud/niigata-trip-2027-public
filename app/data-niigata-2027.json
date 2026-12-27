@@ -297,7 +297,7 @@
 "time": "20:00",
 "kind": "see",
 "title": "駅南の「光のページェント」",
-"note": "けやき並木を約16万球の明かりが照らします。夕食のあと、新潟駅の南口へ。無料、24:10まで点灯。 吹雪の夜は見送って、ホテルへ。",
+"note": "けやき並木を約16万球の明かりが照らします。夕食のあと、新潟駅の南口へ。無料、24:10まで点灯。 吹雪ならホテルへ。小腹が空いたら、同じ通りの三吉屋で締めるのもあり。",
 "place": "pd07fd57f",
 "map": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E6%BD%9F%E9%A7%85%E5%8D%97%E5%8F%A3%20%E3%81%91%E3%82%84%E3%81%8D%E9%80%9A%E3%82%8A",
 "when": {
@@ -306,6 +306,40 @@
 ]
 },
 "id": "i5ed8234d"
+},
+{
+"date": "2027-01-09",
+"time": "20:45",
+"kind": "eat",
+"title": "三吉屋 駅南けやき通り店で締めの一杯",
+"note": "イルミネーションの続きに、澄んだ醤油スープと細麺の中華そば。 時刻は目安。土曜の夜営業と売り切れを確認。夕食が長引いたら見送ろう。",
+"place": "keyaki",
+"when": {
+"satExtra": [
+"ramen"
+],
+"dinner": [
+"juro"
+]
+},
+"id": "ifdfe1575"
+},
+{
+"date": "2027-01-09",
+"time": "21:15",
+"kind": "eat",
+"title": "三吉屋 駅南けやき通り店で締めの一杯",
+"note": "コースのあともお腹に余裕があれば、帰りのタクシーで新潟駅南口へ。 時刻は目安。土曜の夜営業と売り切れを確認。夕食が長引いたら見送ろう。",
+"place": "keyaki",
+"when": {
+"satExtra": [
+"ramen"
+],
+"dinner": [
+"suminaji"
+]
+},
+"id": "ifdfe1575-2"
 },
 {
 "date": "2027-01-10",
@@ -387,7 +421,7 @@
 "time": "12:45",
 "kind": "buy",
 "title": "門前の糸屋で「玉兎」を買う",
-"note": "うさぎの形をした弥彦の銘菓。昼ごはんの前に寄ります。営業は9:00〜17:00、不定休です。",
+"note": "うさぎの形をした弥彦銘菓。お土産分は予算外です。営業は9:00〜17:00、不定休。",
 "map": "https://www.google.com/maps/search/?api=1&query=%E7%B3%B8%E5%B1%8B%20%E5%BC%A5%E5%BD%A6%E6%9D%91%E5%BC%A5%E5%BD%A61281",
 "when": {
 "pat": [
@@ -683,7 +717,7 @@
 "time": "15:00",
 "kind": "buy",
 "title": "峰村醸造の直売店",
-"note": "越後味噌や味噌漬けをお土産に。15:15には店を出て、徒歩約3分の酒蔵へ。",
+"note": "越後味噌や味噌漬けをお土産に。週末限定の味噌生どら焼きも候補。15:15に店を出て、徒歩約3分の酒蔵へ。",
 "map": "https://www.google.com/maps/search/?api=1&query=%E5%B3%B0%E6%9D%91%E9%86%B8%E9%80%A0%20%E7%9B%B4%E5%A3%B2%E5%BA%97",
 "url": "https://www.minemurashouten.com/hpgen/HPB/categories/9248.html",
 "when": {
@@ -1402,6 +1436,188 @@
 "id": "i72c8f708-4"
 },
 {
+"date": "2027-01-10",
+"time": "15:05",
+"kind": "eat",
+"title": "峰村醸造で味噌生どら焼き",
+"note": "直売店の週末限定品。味噌の塩気とあんこの甘さを楽しもう。酒蔵の集合を優先して、売り切れなら見送り。 1個398円の掲載例。1/10の販売・在庫は未確認。",
+"map": "https://www.google.com/maps/search/?api=1&query=%E5%B3%B0%E6%9D%91%E9%86%B8%E9%80%A0%20%E7%9B%B4%E5%A3%B2%E5%BA%97",
+"url": "https://tjniigata.jp/gourmet/202606anko_minemurajouzou/",
+"when": {
+"sunExtra": [
+"sweet"
+],
+"pat": [
+"city"
+]
+},
+"id": "i951d0f15"
+},
+{
+"date": "2027-01-10",
+"time": "12:50",
+"kind": "eat",
+"title": "糸屋の玉兎を二人で",
+"note": "門前で買った小さな落雁を少しだけ。昼食前なので残りはあとで。",
+"map": "https://www.google.com/maps/search/?api=1&query=%E7%B3%B8%E5%B1%8B%20%E5%BC%A5%E5%BD%A6%E6%9D%91%E5%BC%A5%E5%BD%A61281",
+"when": {
+"sunExtra": [
+"sweet"
+],
+"pat": [
+"yahiko"
+]
+},
+"id": "i862cb589"
+},
+{
+"date": "2027-01-10",
+"time": "21:15",
+"kind": "eat",
+"title": "ぬくもり屋でおにぎりを持ち帰る",
+"note": "小腹が空いていたら、かぐら南蛮味噌や鮭を少し。待ち時間が長ければ、そのままホテルへ。 寄る時刻は目安。1/10の持ち帰り受付は当日確認。",
+"place": "nuku",
+"url": "https://r.gnavi.co.jp/rh2pwunb0000/menu3/",
+"when": {
+"sunExtra": [
+"rice"
+],
+"bar": [
+"lion",
+"marukou",
+"mars",
+"oneshot"
+],
+"pat": [
+"city"
+]
+},
+"id": "if9e4b0ae"
+},
+{
+"date": "2027-01-10",
+"time": "20:00",
+"kind": "eat",
+"title": "ぬくもり屋でおにぎりを持ち帰る",
+"note": "小腹が空いていたら、かぐら南蛮味噌や鮭を少し。待ち時間が長ければ、そのままホテルへ。 寄る時刻は目安。1/10の持ち帰り受付は当日確認。",
+"place": "nuku",
+"url": "https://r.gnavi.co.jp/rh2pwunb0000/menu3/",
+"when": {
+"sunExtra": [
+"rice"
+],
+"bar": [
+"none"
+],
+"pat": [
+"city"
+]
+},
+"id": "if9e4b0ae-2"
+},
+{
+"date": "2027-01-10",
+"time": "21:00",
+"kind": "eat",
+"title": "ぬくもり屋でおにぎりを持ち帰る",
+"note": "小腹が空いていたら、かぐら南蛮味噌や鮭を少し。待ち時間が長ければ、そのままホテルへ。 寄る時刻は目安。1/10の持ち帰り受付は当日確認。",
+"place": "nuku",
+"url": "https://r.gnavi.co.jp/rh2pwunb0000/menu3/",
+"when": {
+"sunExtra": [
+"rice"
+],
+"bar": [
+"lion",
+"marukou",
+"mars",
+"oneshot"
+],
+"mon": [
+"long"
+],
+"pat": [
+"yahiko"
+]
+},
+"id": "if9e4b0ae-3"
+},
+{
+"date": "2027-01-10",
+"time": "22:00",
+"kind": "eat",
+"title": "ぬくもり屋でおにぎりを持ち帰る",
+"note": "小腹が空いていたら、かぐら南蛮味噌や鮭を少し。待ち時間が長ければ、そのままホテルへ。 寄る時刻は目安。1/10の持ち帰り受付は当日確認。",
+"place": "nuku",
+"url": "https://r.gnavi.co.jp/rh2pwunb0000/menu3/",
+"when": {
+"sunExtra": [
+"rice"
+],
+"bar": [
+"lion",
+"marukou",
+"mars",
+"oneshot"
+],
+"mon": [
+"early"
+],
+"pat": [
+"yahiko"
+]
+},
+"id": "if9e4b0ae-4"
+},
+{
+"date": "2027-01-10",
+"time": "20:00",
+"kind": "eat",
+"title": "ぬくもり屋でおにぎりを持ち帰る",
+"note": "小腹が空いていたら、かぐら南蛮味噌や鮭を少し。待ち時間が長ければ、そのままホテルへ。 寄る時刻は目安。1/10の持ち帰り受付は当日確認。",
+"place": "nuku",
+"url": "https://r.gnavi.co.jp/rh2pwunb0000/menu3/",
+"when": {
+"sunExtra": [
+"rice"
+],
+"bar": [
+"none"
+],
+"mon": [
+"long"
+],
+"pat": [
+"yahiko"
+]
+},
+"id": "if9e4b0ae-5"
+},
+{
+"date": "2027-01-10",
+"time": "20:30",
+"kind": "eat",
+"title": "ぬくもり屋でおにぎりを持ち帰る",
+"note": "小腹が空いていたら、かぐら南蛮味噌や鮭を少し。待ち時間が長ければ、そのままホテルへ。 寄る時刻は目安。1/10の持ち帰り受付は当日確認。",
+"place": "nuku",
+"url": "https://r.gnavi.co.jp/rh2pwunb0000/menu3/",
+"when": {
+"sunExtra": [
+"rice"
+],
+"bar": [
+"none"
+],
+"mon": [
+"early"
+],
+"pat": [
+"yahiko"
+]
+},
+"id": "if9e4b0ae-6"
+},
+{
 "date": "2027-01-11",
 "time": "06:50",
 "kind": "stay",
@@ -1566,6 +1782,9 @@
 "mon": [
 "long"
 ],
+"satExtra": [
+"later"
+],
 "pat": [
 "city"
 ]
@@ -1583,6 +1802,9 @@
 "mon": [
 "long"
 ],
+"satExtra": [
+"later"
+],
 "pat": [
 "city"
 ]
@@ -1599,6 +1821,9 @@
 "when": {
 "mon": [
 "long"
+],
+"pat": [
+"yahiko"
 ]
 },
 "id": "i3bca7c6a"
@@ -1653,6 +1878,86 @@
 ]
 },
 "id": "ie3ded050"
+},
+{
+"date": "2027-01-11",
+"time": "13:00",
+"kind": "move",
+"mode": "バス",
+"title": "古町から万代へ戻って荷物を回収",
+"note": "古町のバス停へ。萬代橋ラインで13:08発 → 万代シテイ13:14着、次は13:17発 → 13:23着。ホテルで荷物を受け取り、新潟駅まで歩きます。",
+"when": {
+"mon": [
+"long"
+],
+"satExtra": [
+"later"
+],
+"pat": [
+"city"
+]
+},
+"id": "i3bca7c6a-2"
+},
+{
+"date": "2027-01-11",
+"time": "10:00",
+"kind": "see",
+"title": "萬代橋から信濃川を眺めて万代へ",
+"note": "ホテルから萬代橋へ。川沿いを歩いたら、万代シテイでひと休み。",
+"place": "p240ce5a1",
+"map": "https://www.google.com/maps/search/?api=1&query=%E8%90%AC%E4%BB%A3%E6%A9%8B%20%E6%96%B0%E6%BD%9F%E5%B8%82",
+"when": {
+"mon": [
+"long"
+],
+"satExtra": [
+"ramen"
+],
+"pat": [
+"city"
+]
+},
+"id": "i2959aee2"
+},
+{
+"date": "2027-01-11",
+"time": "11:30",
+"kind": "eat",
+"title": "みかづき万代店でイタリアン",
+"note": "三吉屋は土曜の締めに選んだので、今日は太麺の焼きそばにトマトソースをかけた新潟の味を。",
+"place": "mikazuki",
+"when": {
+"mon": [
+"long"
+],
+"satExtra": [
+"ramen"
+],
+"pat": [
+"city"
+]
+},
+"id": "i0106a441"
+},
+{
+"date": "2027-01-11",
+"time": "13:00",
+"kind": "stay",
+"title": "ホテルで荷物を回収",
+"note": "忘れ物を確認したら新潟駅まで歩きます。",
+"when": {
+"mon": [
+"long"
+],
+"satExtra": [
+"ramen"
+],
+"pat": [
+"city"
+]
+},
+"id": "i325c2ea1"
 }
 ],
 "places": [
@@ -1819,6 +2124,15 @@
 "area": "新潟市",
 "auto": true,
 "id": "p3e60cb5e"
+},
+{
+"kind": "see",
+"name": "萬代橋から信濃川を眺めて万代へ",
+"line": "ホテルから萬代橋へ。川沿いを歩いたら、万代シテイでひと休み。",
+"map": "https://www.google.com/maps/search/?api=1&query=%E8%90%AC%E4%BB%A3%E6%A9%8B%20%E6%96%B0%E6%BD%9F%E5%B8%82",
+"area": "新潟市",
+"auto": true,
+"id": "p240ce5a1"
 },
 {
 "id": "sekai",
@@ -2221,6 +2535,38 @@
 "area": "新潟市"
 },
 {
+"id": "keyaki",
+"kind": "eat",
+"name": "三吉屋 駅南けやき通り店",
+"addr": "新潟市中央区米山1-6-10",
+"access": "新潟駅南口から徒歩約5分",
+"line": "新潟あっさり醤油の中華そば",
+"price": "1杯約1,000円で仮計上",
+"hours": "土曜夜は17:30〜22:00の掲載。売り切れに注意 休み：1/9の営業は要確認",
+"book": "予約なし。当日の営業を確認してから。",
+"url": "https://tabelog.com/niigata/A1501/A150101/15002652/",
+"map": "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E5%90%89%E5%B1%8B%20%E9%A7%85%E5%8D%97%E3%81%91%E3%82%84%E3%81%8D%E9%80%9A%E3%82%8A%E5%BA%97%20%E6%96%B0%E6%BD%9F%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E7%B1%B3%E5%B1%B11-6-10",
+"img": "n10.jpg",
+"auto": true,
+"area": "新潟市"
+},
+{
+"id": "nuku",
+"kind": "eat",
+"name": "おにぎり専家 ぬくもり屋",
+"addr": "新潟市中央区東大通1-6-2",
+"access": "新潟駅万代口から徒歩約3分",
+"line": "かぐら南蛮味噌や鮭のおにぎりを持ち帰りで",
+"price": "2人で600円を目安に。種類や個数で変わります",
+"hours": "日曜 18:00〜翌1:00 休み：1/10の営業・持ち帰り受付時間は要確認",
+"book": "持ち帰りの待ち時間が長ければ見送り。",
+"url": "https://www.onigirisenka.com/",
+"map": "https://www.google.com/maps/search/?api=1&query=%E3%81%8A%E3%81%AB%E3%81%8E%E3%82%8A%E5%B0%82%E5%AE%B6%20%E3%81%AC%E3%81%8F%E3%82%82%E3%82%8A%E5%B1%8B%20%E6%96%B0%E6%BD%9F%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%9D%B1%E5%A4%A7%E9%80%9A1-6-2",
+"img": "n8.jpg",
+"auto": true,
+"area": "新潟市"
+},
+{
 "id": "dish-sushi",
 "kind": "dish",
 "name": "冬の寿司",
@@ -2392,7 +2738,7 @@
 "body": [
 [
 "食べられる店",
-"新潟おにぎり 笑ん結、おにぎりの寿屋"
+"おにぎり専家 ぬくもり屋、新潟おにぎり 笑ん結、おにぎりの寿屋"
 ]
 ]
 },
@@ -2406,7 +2752,7 @@
 "body": [
 [
 "食べられる店",
-"三吉屋 西堀本店、燕三条らーめん 酒麺亭潤 CoCoLo新潟店"
+"三吉屋 駅南けやき通り店、三吉屋 西堀本店、燕三条らーめん 酒麺亭潤 CoCoLo新潟店"
 ]
 ]
 },
@@ -2694,6 +3040,38 @@
 },
 "date": "2027-01-09",
 "id": "m11577200"
+},
+{
+"title": "三吉屋 駅南けやき通り店 2人分",
+"yen": 2000,
+"state": "plan",
+"cat": "食事",
+"when": {
+"satExtra": [
+"ramen"
+],
+"dinner": [
+"juro"
+]
+},
+"date": "2027-01-09",
+"id": "m16cc401f"
+},
+{
+"title": "三吉屋 駅南けやき通り店 2人分",
+"yen": 2000,
+"state": "plan",
+"cat": "食事",
+"when": {
+"satExtra": [
+"ramen"
+],
+"dinner": [
+"suminaji"
+]
+},
+"date": "2027-01-09",
+"id": "m16cc401f-2"
 },
 {
 "title": "ミニカレー 500円 × 2",
@@ -3496,6 +3874,173 @@
 "id": "m218546d7-2"
 },
 {
+"title": "味噌生どら焼き 2個",
+"yen": 796,
+"state": "plan",
+"cat": "食事",
+"when": {
+"sunExtra": [
+"sweet"
+],
+"pat": [
+"city"
+]
+},
+"date": "2027-01-10",
+"id": "m96d8cab7"
+},
+{
+"title": "弥彦のおやつ 2人分",
+"yen": 800,
+"state": "plan",
+"cat": "食事",
+"when": {
+"sunExtra": [
+"sweet"
+],
+"pat": [
+"yahiko"
+]
+},
+"date": "2027-01-10",
+"id": "m2aa3c419"
+},
+{
+"title": "ぬくもり屋・持ち帰り 2人分",
+"yen": 600,
+"state": "plan",
+"cat": "食事",
+"when": {
+"sunExtra": [
+"rice"
+],
+"bar": [
+"lion",
+"marukou",
+"mars",
+"oneshot"
+],
+"pat": [
+"city"
+]
+},
+"date": "2027-01-10",
+"id": "m0179344f"
+},
+{
+"title": "ぬくもり屋・持ち帰り 2人分",
+"yen": 600,
+"state": "plan",
+"cat": "食事",
+"when": {
+"sunExtra": [
+"rice"
+],
+"bar": [
+"none"
+],
+"pat": [
+"city"
+]
+},
+"date": "2027-01-10",
+"id": "m0179344f-2"
+},
+{
+"title": "ぬくもり屋・持ち帰り 2人分",
+"yen": 600,
+"state": "plan",
+"cat": "食事",
+"when": {
+"sunExtra": [
+"rice"
+],
+"bar": [
+"lion",
+"marukou",
+"mars",
+"oneshot"
+],
+"mon": [
+"long"
+],
+"pat": [
+"yahiko"
+]
+},
+"date": "2027-01-10",
+"id": "m0179344f-3"
+},
+{
+"title": "ぬくもり屋・持ち帰り 2人分",
+"yen": 600,
+"state": "plan",
+"cat": "食事",
+"when": {
+"sunExtra": [
+"rice"
+],
+"bar": [
+"lion",
+"marukou",
+"mars",
+"oneshot"
+],
+"mon": [
+"early"
+],
+"pat": [
+"yahiko"
+]
+},
+"date": "2027-01-10",
+"id": "m0179344f-4"
+},
+{
+"title": "ぬくもり屋・持ち帰り 2人分",
+"yen": 600,
+"state": "plan",
+"cat": "食事",
+"when": {
+"sunExtra": [
+"rice"
+],
+"bar": [
+"none"
+],
+"mon": [
+"long"
+],
+"pat": [
+"yahiko"
+]
+},
+"date": "2027-01-10",
+"id": "m0179344f-5"
+},
+{
+"title": "ぬくもり屋・持ち帰り 2人分",
+"yen": 600,
+"state": "plan",
+"cat": "食事",
+"when": {
+"sunExtra": [
+"rice"
+],
+"bar": [
+"none"
+],
+"mon": [
+"early"
+],
+"pat": [
+"yahiko"
+]
+},
+"date": "2027-01-10",
+"id": "m0179344f-6"
+},
+{
 "title": "おにぎり",
 "yen": 1200,
 "state": "plan",
@@ -3563,6 +4108,9 @@
 "mon": [
 "long"
 ],
+"satExtra": [
+"later"
+],
 "pat": [
 "city"
 ]
@@ -3578,6 +4126,9 @@
 "when": {
 "mon": [
 "long"
+],
+"pat": [
+"yahiko"
 ]
 },
 "date": "2027-01-11",
@@ -3595,6 +4146,44 @@
 },
 "date": "2027-01-11",
 "id": "md9c7345c"
+},
+{
+"title": "バス",
+"yen": 520,
+"state": "plan",
+"cat": "移動",
+"when": {
+"mon": [
+"long"
+],
+"satExtra": [
+"later"
+],
+"pat": [
+"city"
+]
+},
+"date": "2027-01-11",
+"id": "mec239812-2"
+},
+{
+"title": "みかづき イタリアン 2人分",
+"yen": 1000,
+"state": "plan",
+"cat": "食事",
+"when": {
+"mon": [
+"long"
+],
+"satExtra": [
+"ramen"
+],
+"pat": [
+"city"
+]
+},
+"date": "2027-01-11",
+"id": "mce910fad"
 },
 {
 "title": "アパホテル 2泊",
@@ -3668,6 +4257,9 @@
 ],
 "mon": [
 "long"
+],
+"satExtra": [
+"later"
 ]
 }
 },
@@ -3960,7 +4552,48 @@
 {
 "id": "long",
 "label": "午後まで楽しむ",
-"note": "とき326号　15:17 → 17:00｜特急券＋9,020円。古町で昼食、駅でお土産。"
+"note": "とき326号　15:17 → 17:00｜特急券＋9,020円。新潟で昼食、駅でお土産。"
+}
+]
+},
+{
+"id": "satExtra",
+"label": "土曜の締め",
+"note": "十郎のあと、けやき通りのイルミネーションを歩いてから決めよう。炭なじのコースが長引いたら無理せずホテルへ。",
+"day": "2027-01-09",
+"opts": [
+{
+"id": "later",
+"label": "当日決める",
+"note": "満腹なら散歩だけ。追加予算は0円。"
+},
+{
+"id": "ramen",
+"label": "三吉屋で中華そば",
+"note": "駅南けやき通り店であっさり醤油。2人で約2,000円追加。"
+}
+]
+},
+{
+"id": "sunExtra",
+"label": "日曜のもう一品",
+"note": "おやつか、帰り道のおにぎりか。翌朝の出発が早ければ、寄り道は短めに。",
+"day": "2027-01-10",
+"opts": [
+{
+"id": "later",
+"label": "当日決める",
+"note": "追加予算は0円。お腹と天気を見て決めよう。"
+},
+{
+"id": "sweet",
+"label": "地元のおやつ",
+"note": "市内は峰村の味噌生どら焼き、弥彦は糸屋の玉兎。2人で約800円追加。"
+},
+{
+"id": "rice",
+"label": "おにぎりを持ち帰る",
+"note": "そばやバーの後にぬくもり屋へ。2人で約600円追加。"
 }
 ]
 }
