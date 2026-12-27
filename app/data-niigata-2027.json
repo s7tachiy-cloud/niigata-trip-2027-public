@@ -1,0 +1,3989 @@
+{
+"id": "niigata-2027",
+"v": 1,
+"title": "新潟",
+"sub": "寿司と酒蔵、冬の町歩き",
+"start": "2027-01-09",
+"end": "2027-01-11",
+"people": 2,
+"record": "plan",
+"tz": "Asia/Tokyo",
+"names": [
+"自分",
+"同行者"
+],
+"links": [
+{
+"t": "元のHP",
+"u": "https://s7tachiy-cloud.github.io/niigata-trip-2027-public/"
+}
+],
+"days": [
+{
+"date": "2027-01-09",
+"title": "東京 → 新潟",
+"stay": "apa",
+"img": null,
+"hints": [
+[
+"行きの切符",
+"予約はとき339号（18:52 → 20:59）。乗る予定はとき311号の自由席（9:12 → 10:41）。追加負担なしと仮定しているので、早い列車に乗る条件を乗車前にJRへ確認します。"
+]
+]
+},
+{
+"date": "2027-01-10",
+"title": "新潟の日曜日",
+"stay": "apa",
+"img": null,
+"hints": []
+},
+{
+"date": "2027-01-11",
+"title": "お土産と帰り",
+"stay": null,
+"img": null,
+"hints": [
+[
+"帰りの切符",
+"予約はとき308号（7:56 → 10:03）で、追加の切符は不要。午後まで残る場合はとき326号（15:17 → 17:00）の自由席特急券が2人で9,020円別に必要です。"
+]
+]
+}
+],
+"items": [
+{
+"date": "2027-01-09",
+"time": "09:12",
+"kind": "move",
+"mode": "電車",
+"title": "とき311号で東京を出発",
+"note": "新潟10:41着。自由席で行きます。必要な切符を事前に確認し、連休初日なので8:40頃にはホームへ。 次のとき313号だと新潟11:29着。昼に間に合わないので、遅れそうなら早めにお店へ連絡を。",
+"img": "n15.jpg",
+"id": "i753f13a4"
+},
+{
+"date": "2027-01-09",
+"time": "11:00",
+"kind": "stay",
+"title": "ホテルに荷物を預ける",
+"note": "新潟駅の万代口から歩いて約7分です。",
+"map": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%83%91%E3%83%9B%E3%83%86%E3%83%AB%EF%BC%86%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88%20%E6%96%B0%E6%BD%9F%E9%A7%85%E5%89%8D%E5%A4%A7%E9%80%9A",
+"id": "ie8ba12b0"
+},
+{
+"date": "2027-01-09",
+"time": "11:10",
+"kind": "move",
+"mode": "タクシー",
+"title": "タクシーで沼垂へ",
+"note": "ホテルから、せかい鮨のある沼垂（ぬったり）へ向かいます。",
+"id": "ia0e195dd"
+},
+{
+"date": "2027-01-09",
+"time": "11:30",
+"kind": "eat",
+"title": "せかい鮨で「極み」とのどぐろ炙り丼",
+"note": "旬の地魚を味わう特上握り10貫と、皮目を炙ったのどぐろの丼を1人前ずつ。「極み」にはだし巻きとお椀も。 炙り丼は数量限定。席と一緒に両方頼めるか、値段と仕入れも確認します。",
+"place": "sekai",
+"id": "ia6b09ae5"
+},
+{
+"date": "2027-01-09",
+"time": "12:40",
+"kind": "move",
+"mode": "タクシー",
+"title": "タクシーで旧齋藤家別邸へ",
+"note": "信濃川を渡って古町方面へ。昼食が長引いたら、別邸を省いてピアBandaiへ直行します。",
+"when": {
+"senbei": [
+"shop"
+]
+},
+"id": "ib7cccf01"
+},
+{
+"date": "2027-01-09",
+"time": "13:05",
+"kind": "see",
+"title": "旧齋藤家別邸",
+"note": "大正時代の豪商の別荘。座敷から冬の庭を眺めます。13:50ごろに出てバス停へ。",
+"place": "pcbe0ed72",
+"map": "https://www.google.com/maps/search/?api=1&query=%E6%97%A7%E9%BD%8B%E8%97%A4%E5%AE%B6%E5%88%A5%E9%82%B8",
+"img": "n11.jpg",
+"when": {
+"senbei": [
+"shop"
+]
+},
+"id": "ibe9bcf1a"
+},
+{
+"date": "2027-01-09",
+"time": "14:02",
+"kind": "move",
+"mode": "バス",
+"title": "観光循環バスで港へ",
+"note": "「北方文化博物館新潟分館前」から乗って、14:18に「ピアBandai」着。次は14:42発です。",
+"url": "https://www.city.niigata.lg.jp/kanko/kanko/kankobus/pamphletdownload.files/20261130_ja_timetable.pdf",
+"when": {
+"senbei": [
+"shop"
+]
+},
+"id": "i7923af06"
+},
+{
+"date": "2027-01-09",
+"time": "14:20",
+"kind": "see",
+"title": "ピアBandaiで市場とお土産",
+"note": "鮮魚や地元のおやつを見て回ります。お米や地酒もここで。限定ばかうけとクラフト ルマンドは新潟駅で。",
+"place": "p0a84a2dc",
+"map": "https://www.google.com/maps/search/?api=1&query=%E3%83%94%E3%82%A2Bandai%20%E6%96%B0%E6%BD%9F%E5%B8%82",
+"img": "n9.jpg",
+"when": {
+"senbei": [
+"shop"
+]
+},
+"id": "ibe182c92"
+},
+{
+"date": "2027-01-09",
+"time": "15:20",
+"kind": "see",
+"title": "ばかうけ展望室から冬の日本海",
+"note": "朱鷺メッセの31階。無料で、信濃川の河口と海を見渡せます。市場から歩いて約10分。夕暮れとイルミネーションを見てからホテルへ。 16:00からは2階のイルミネーションも点灯（1/17まで）。",
+"place": "p7bdf2071",
+"map": "https://www.google.com/maps/search/?api=1&query=Befco%E3%81%B0%E3%81%8B%E3%81%86%E3%81%91%E5%B1%95%E6%9C%9B%E5%AE%A4",
+"img": "n16.jpg",
+"when": {
+"senbei": [
+"shop"
+]
+},
+"id": "ic8e15f4b"
+},
+{
+"date": "2027-01-09",
+"time": "12:35",
+"kind": "move",
+"mode": "タクシー",
+"title": "せかい鮨からタクシーで新潟駅へ",
+"note": "店から車で約5分が目安。昼食が延びたり、雪で13:05に間に合いそうにない日は駅での購入に切り替えます。",
+"map": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E6%BD%9F%E9%A7%85%E3%83%90%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB",
+"when": {
+"senbei": [
+"visit"
+]
+},
+"id": "i6feab995"
+},
+{
+"date": "2027-01-09",
+"time": "13:05",
+"kind": "move",
+"mode": "バス",
+"title": "大形線のバスで新潟せんべい王国へ",
+"note": "新潟駅からE46新発田営業所行きで13:39濁川中学前着。バス停から徒歩約1分。",
+"url": "https://www.niigata-kotsu.co.jp/~noriai/route-bus/timetable/route/notice/261122/files/saturday/e4_s_261122.pdf",
+"when": {
+"senbei": [
+"visit"
+]
+},
+"id": "i5765bdc7"
+},
+{
+"date": "2027-01-09",
+"time": "13:45",
+"kind": "see",
+"title": "新潟せんべい王国で絵描きせんべいを焼く",
+"note": "醤油で絵を描いて焼き上げる体験と味付けのセットを1人ずつ。体験は約30分。焼いた後はお土産選び。 入場無料。通常9:30〜16:00、体験受付15:30まで。個人の予約はできないので当日受付。1/9の営業と待ち時間は要確認。味付け体験だけなら2人で1,000円減。",
+"place": "p55293ec9",
+"map": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E6%BD%9F%E3%81%9B%E3%82%93%E3%81%B9%E3%81%84%E7%8E%8B%E5%9B%BD%20%E6%96%B0%E6%BD%9F%E5%B8%82%E5%8C%97%E5%8C%BA%E6%96%B0%E5%B4%8E2661",
+"url": "https://niigata-kankou.or.jp/spot/detail_9890.html",
+"when": {
+"senbei": [
+"visit"
+]
+},
+"id": "i732043e8"
+},
+{
+"date": "2027-01-09",
+"time": "15:08",
+"kind": "move",
+"mode": "バス",
+"title": "濁川中学前から新潟駅へ",
+"note": "15:00までにバス停へ。万代シテイ行きで15:44新潟駅着。次は15:55発、16:32着。",
+"url": "https://www.niigata-kotsu.co.jp/~noriai/route-bus/timetable/route/notice/261122/files/saturday/e4_s_261122.pdf#page=5",
+"when": {
+"senbei": [
+"visit"
+]
+},
+"id": "i7971b11b"
+},
+{
+"date": "2027-01-09",
+"time": "15:50",
+"kind": "buy",
+"title": "新潟駅でクラフト ルマンド",
+"note": "CoCoLo新潟2階 EAST SIDEのUn BOURBONへ。バスが遅れたら次のお土産選びのときに。",
+"map": "https://www.google.com/maps/search/?api=1&query=CoCoLo%E6%96%B0%E6%BD%9F%20Un%20BOURBON",
+"url": "https://jenic.jp/cocolo/shop/detail.php?id=1109&sc_name=niigata",
+"when": {
+"senbei": [
+"visit"
+]
+},
+"id": "if54349b8"
+},
+{
+"date": "2027-01-09",
+"time": "16:40",
+"kind": "stay",
+"title": "ホテルにチェックイン",
+"note": "夕食まで部屋でひと休み。雪の日は移動に余裕を持って。",
+"id": "ie80ce0c0"
+},
+{
+"date": "2027-01-09",
+"time": "18:00",
+"kind": "eat",
+"title": "十郎で地魚と栃尾の油揚げ",
+"note": "地魚を刺身で。厚みのある栃尾の油揚げは熱いうちに、地酒と一緒に。 のどぐろの一本焼きも気になったら、入荷と大きさ、値段を聞いて2人で相談。",
+"place": "juro",
+"when": {
+"dinner": [
+"juro"
+]
+},
+"id": "icea81f58"
+},
+{
+"date": "2027-01-09",
+"time": "17:30",
+"kind": "move",
+"mode": "タクシー",
+"title": "タクシーで炭なじへ",
+"note": "夕食後もタクシーでホテルに戻ります。",
+"when": {
+"dinner": [
+"suminaji"
+]
+},
+"id": "i3ddffe91"
+},
+{
+"date": "2027-01-09",
+"time": "18:00",
+"kind": "eat",
+"title": "囲炉裏で焼いたのどぐろを1人1尾",
+"note": "古民家のカウンターで「丸ごと一尾のどぐろコース」。食事は2時間半〜3時間ほど。飲み物は別です。",
+"place": "suminaji",
+"when": {
+"dinner": [
+"suminaji"
+]
+},
+"id": "i5326f44b"
+},
+{
+"date": "2027-01-09",
+"time": "20:00",
+"kind": "see",
+"title": "駅南の「光のページェント」",
+"note": "けやき並木を約16万球の明かりが照らします。夕食のあと、新潟駅の南口へ。無料、24:10まで点灯。 吹雪の夜は見送って、ホテルへ。",
+"place": "pd07fd57f",
+"map": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E6%BD%9F%E9%A7%85%E5%8D%97%E5%8F%A3%20%E3%81%91%E3%82%84%E3%81%8D%E9%80%9A%E3%82%8A",
+"when": {
+"dinner": [
+"juro"
+]
+},
+"id": "i5ed8234d"
+},
+{
+"date": "2027-01-10",
+"time": "08:00",
+"kind": "eat",
+"title": "万代そばでミニカレー",
+"note": "バスセンターの黄色いカレーを朝はミニで。8:40には駅に向かいます。",
+"place": "bandai",
+"when": {
+"pat": [
+"yahiko"
+]
+},
+"id": "i7ec3a713"
+},
+{
+"date": "2027-01-10",
+"time": "08:00",
+"kind": "eat",
+"title": "万代そばでミニカレー",
+"note": "朝は黄色いミニカレー。昼のかつ丼にお腹を空けておこう。",
+"place": "bandai",
+"when": {
+"pat": [
+"city"
+]
+},
+"id": "i7ec3a713-2"
+},
+{
+"date": "2027-01-10",
+"time": "09:22",
+"kind": "move",
+"mode": "電車",
+"title": "越後線で弥彦へ",
+"note": "新潟9:22発 → 吉田10:23着、10:28発に乗り換え → 弥彦10:37着。片道810円。 吉田での乗り換えは5分。雪・強風や運休なら市内案へ。",
+"url": "https://traininfo.jreast.co.jp/train_info/shinetsu.aspx",
+"when": {
+"pat": [
+"yahiko"
+]
+},
+"id": "ie80fe04b"
+},
+{
+"date": "2027-01-10",
+"time": "10:55",
+"kind": "see",
+"title": "彌彦神社にお参り",
+"note": "駅から歩いて約15分。ここの作法は「二礼四拍手一礼」です。",
+"place": "pecc6b67d",
+"map": "https://www.google.com/maps/search/?api=1&query=%E5%BD%8C%E5%BD%A6%E7%A5%9E%E7%A4%BE",
+"img": "n17.jpg",
+"when": {
+"pat": [
+"yahiko"
+]
+},
+"id": "ibfdf9782"
+},
+{
+"date": "2027-01-10",
+"time": "11:40",
+"kind": "see",
+"title": "晴れて運行中なら弥彦山へ",
+"note": "拝殿の脇から無料の送迎バスで約2分。往復1,500円、20分間隔。晴れれば佐渡と越後平野が見えます。 12:20頃には下りへ。混んでいたら山を省いて門前を散策すると2人で3,000円減。",
+"place": "p53f353b2",
+"map": "https://www.google.com/maps/search/?api=1&query=%E5%BC%A5%E5%BD%A6%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4%20%E5%B1%B1%E9%BA%93%E9%A7%85",
+"url": "https://yahikoyama-ropeway.jp/",
+"when": {
+"pat": [
+"yahiko"
+]
+},
+"id": "ic6db9a9e"
+},
+{
+"date": "2027-01-10",
+"time": "12:45",
+"kind": "buy",
+"title": "門前の糸屋で「玉兎」を買う",
+"note": "うさぎの形をした弥彦の銘菓。昼ごはんの前に寄ります。営業は9:00〜17:00、不定休です。",
+"map": "https://www.google.com/maps/search/?api=1&query=%E7%B3%B8%E5%B1%8B%20%E5%BC%A5%E5%BD%A6%E6%9D%91%E5%BC%A5%E5%BD%A61281",
+"when": {
+"pat": [
+"yahiko"
+]
+},
+"id": "i41accdce"
+},
+{
+"date": "2027-01-10",
+"time": "13:00",
+"kind": "eat",
+"title": "吉田屋で軽めの昼ごはん",
+"note": "イカメンチを分けて、量は夕食に合わせて調整。日曜の昼営業は要確認。休みなら門前で軽食を。",
+"place": "yoshidaya",
+"when": {
+"pat": [
+"yahiko"
+]
+},
+"id": "id6302d33"
+},
+{
+"date": "2027-01-10",
+"time": "14:05",
+"kind": "move",
+"mode": "タクシー",
+"title": "弥彦駅からタクシーで温泉へ",
+"note": "駅から車で約5分。日曜は平日の無料送迎が使えないので、往復とも事前に配車を相談。取れなければ駅周辺で過ごします。",
+"map": "https://www.google.com/maps/search/?api=1&query=JR%E5%BC%A5%E5%BD%A6%E9%A7%85",
+"when": {
+"pat": [
+"yahiko"
+]
+},
+"id": "iaf505854"
+},
+{
+"date": "2027-01-10",
+"time": "14:15",
+"kind": "see",
+"title": "さくらの湯でひと休み",
+"note": "1/6から通常営業の案内。入館料1人1,100円、貸しタオル100円。15:20に上がって着替えます。",
+"place": "p57517e6e",
+"map": "https://www.google.com/maps/search/?api=1&query=%E5%BC%A5%E5%BD%A6%20%E6%A1%9C%E4%BA%95%E9%83%B7%E6%B8%A9%E6%B3%89%20%E3%81%95%E3%81%8F%E3%82%89%E3%81%AE%E6%B9%AF",
+"url": "https://hotel-juraku.co.jp/sakura/",
+"when": {
+"pat": [
+"yahiko"
+]
+},
+"id": "idefaaa68"
+},
+{
+"date": "2027-01-10",
+"time": "15:35",
+"kind": "move",
+"mode": "タクシー",
+"title": "タクシーで弥彦駅に戻る",
+"note": "迎車の希望時刻。雪に備えて15:50までの駅着を目指します。",
+"when": {
+"pat": [
+"yahiko"
+]
+},
+"id": "i691e3d7e"
+},
+{
+"date": "2027-01-10",
+"time": "16:10",
+"kind": "move",
+"mode": "電車",
+"title": "弥彦から吉田経由で新潟へ",
+"note": "吉田16:19着 → 16:26発。新潟17:18着。夕食まで42分、遅れが出たらお店に連絡を。",
+"when": {
+"pat": [
+"yahiko"
+]
+},
+"id": "i6f17300f"
+},
+{
+"date": "2027-01-10",
+"time": "08:45",
+"kind": "move",
+"mode": "タクシー",
+"title": "タクシーで白山神社へ",
+"note": "万代から白山公園へ。初詣の交通規制があれば、手前で降りて歩きます。",
+"when": {
+"pat": [
+"city"
+]
+},
+"id": "ib80f7c93"
+},
+{
+"date": "2027-01-10",
+"time": "09:10",
+"kind": "see",
+"title": "白山神社にお参り",
+"note": "新年のお参り。境内を出たら、門前の上古町商店街を古町通り沿いに北へ。",
+"place": "pb36e2771",
+"map": "https://www.google.com/maps/search/?api=1&query=%E7%99%BD%E5%B1%B1%E7%A5%9E%E7%A4%BE%20%E6%96%B0%E6%BD%9F%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA",
+"when": {
+"pat": [
+"city"
+]
+},
+"id": "ibcccf7c7"
+},
+{
+"date": "2027-01-10",
+"time": "10:00",
+"kind": "eat",
+"title": "古町糀製造所でひと休み",
+"note": "温かい糀甘酒でひと息。店内の壁には、糀の仕込みに使った木の道具がずらり。",
+"map": "https://www.google.com/maps/search/?api=1&query=%E5%8F%A4%E7%94%BA%E7%B3%80%E8%A3%BD%E9%80%A0%E6%89%80%20%E5%8F%A4%E7%94%BA%E6%9C%AC%E5%BA%97",
+"url": "https://furumachi-kouji.jp/pages/honten",
+"when": {
+"pat": [
+"city"
+]
+},
+"id": "i1fca232a"
+},
+{
+"date": "2027-01-10",
+"time": "11:00",
+"kind": "see",
+"title": "とんかつ太郎の開店待ち",
+"note": "古町通6番町の本店へ。開店の30分前を目安に並びます。売り切れ次第終了。",
+"place": "pd225f694",
+"map": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E6%BD%9F%E5%B8%82%20%E3%81%A8%E3%82%93%E3%81%8B%E3%81%A4%E5%A4%AA%E9%83%8E%20%E5%8F%A4%E7%94%BA%20%E6%9C%AC%E5%BA%97",
+"when": {
+"pat": [
+"city"
+]
+},
+"id": "i78f4f05b"
+},
+{
+"date": "2027-01-10",
+"time": "11:30",
+"kind": "eat",
+"title": "とんかつ太郎 古町本店でタレかつ丼",
+"note": "揚げたての薄いカツを醤油ダレにくぐらせて、そのままご飯へ。屋台から始まった新潟の味を本店で。 定番は薄いカツが5枚。1人1,700円で試算。1/10の営業は要確認。",
+"place": "taro",
+"when": {
+"pat": [
+"city"
+]
+},
+"id": "i267cfc72"
+},
+{
+"date": "2027-01-10",
+"time": "12:30",
+"kind": "see",
+"title": "古町花街の路地を歩く",
+"note": "料亭の黒塀や石畳が残る鍋茶屋通りを歩きます。時間が押したら散策を短く。",
+"place": "pf3a1bb4a",
+"map": "https://www.google.com/maps/search/?api=1&query=%E9%8D%8B%E8%8C%B6%E5%B1%8B%E9%80%9A%E3%82%8A%20%E6%96%B0%E6%BD%9F%E5%B8%82",
+"img": "n18.jpg",
+"when": {
+"pat": [
+"city"
+]
+},
+"id": "if6ef2c09"
+},
+{
+"date": "2027-01-10",
+"time": "13:30",
+"kind": "see",
+"title": "砂丘館で高森いざや神楽",
+"note": "旧日銀支店長の邸宅で、4人が一体となって舞う獅子に一年の無病息災を願います。 1/10限定・13:30〜14:30。13:15までに到着を。先着20人、要予約。満席なら「予約なしで散策」へ。",
+"place": "pd4e4f498",
+"map": "https://www.google.com/maps/search/?api=1&query=%E7%A0%82%E4%B8%98%E9%A4%A8%20%E6%96%B0%E6%BD%9F%E5%B8%82",
+"url": "https://www.sakyukan.jp/2026/11/11723",
+"when": {
+"afternoon": [
+"kagura"
+],
+"pat": [
+"city"
+]
+},
+"id": "i3d9c622d"
+},
+{
+"date": "2027-01-10",
+"time": "13:15",
+"kind": "see",
+"title": "旧齋藤家別邸で庭を眺めながら抹茶",
+"note": "土曜はせんべい王国へ行くので、別邸は今日。座敷で金巻屋の季節の和菓子を。 入館300円、お菓子付き抹茶700円。当日の喫茶と見学範囲を確認。",
+"place": "pf0906090",
+"map": "https://www.google.com/maps/search/?api=1&query=%E6%97%A7%E9%BD%8B%E8%97%A4%E5%AE%B6%E5%88%A5%E9%82%B8",
+"url": "https://saitouke.jp/teicha/",
+"img": "n11.jpg",
+"when": {
+"afternoon": [
+"walk"
+],
+"senbei": [
+"visit"
+],
+"pat": [
+"city"
+]
+},
+"id": "i6517b366"
+},
+{
+"date": "2027-01-10",
+"time": "14:35",
+"kind": "move",
+"mode": "タクシー",
+"title": "タクシーで峰村醸造へ",
+"note": "西大畑から沼垂へ。雪で遅れそうなら今代司酒造に直行。",
+"when": {
+"afternoon": [
+"kagura"
+],
+"pat": [
+"city"
+]
+},
+"id": "ibb090c80"
+},
+{
+"date": "2027-01-10",
+"time": "14:25",
+"kind": "move",
+"mode": "タクシー",
+"title": "タクシーで峰村醸造へ",
+"note": "庭を楽しんだら、信濃川を渡って沼垂へ。",
+"when": {
+"afternoon": [
+"walk"
+],
+"senbei": [
+"visit"
+],
+"pat": [
+"city"
+]
+},
+"id": "ibb090c80-2"
+},
+{
+"date": "2027-01-10",
+"time": "13:25",
+"kind": "move",
+"mode": "タクシー",
+"title": "タクシーで沼垂テラス商店街へ",
+"note": "別邸は土曜に訪れるので、午後は沼垂をゆっくり巡ります。",
+"when": {
+"afternoon": [
+"walk"
+],
+"senbei": [
+"shop"
+],
+"pat": [
+"city"
+]
+},
+"id": "ib8362f18"
+},
+{
+"date": "2027-01-10",
+"time": "13:50",
+"kind": "see",
+"title": "沼垂テラス商店街を散策",
+"note": "長屋の通りで気になる店をのぞきます。冬は休みの店もあるので、雪なら早めに峰村醸造へ。",
+"place": "p29e78f34",
+"map": "https://www.google.com/maps/search/?api=1&query=%E6%B2%BC%E5%9E%82%E3%83%86%E3%83%A9%E3%82%B9%E5%95%86%E5%BA%97%E8%A1%97",
+"when": {
+"afternoon": [
+"walk"
+],
+"senbei": [
+"shop"
+],
+"pat": [
+"city"
+]
+},
+"id": "i63446c91"
+},
+{
+"date": "2027-01-10",
+"time": "15:00",
+"kind": "buy",
+"title": "峰村醸造の直売店",
+"note": "越後味噌や味噌漬けをお土産に。15:15には店を出て、徒歩約3分の酒蔵へ。",
+"map": "https://www.google.com/maps/search/?api=1&query=%E5%B3%B0%E6%9D%91%E9%86%B8%E9%80%A0%20%E7%9B%B4%E5%A3%B2%E5%BA%97",
+"url": "https://www.minemurashouten.com/hpgen/HPB/categories/9248.html",
+"when": {
+"pat": [
+"city"
+]
+},
+"id": "ia4bb602e"
+},
+{
+"date": "2027-01-10",
+"time": "15:30",
+"kind": "see",
+"title": "今代司酒造で酒蔵見学",
+"note": "蔵を巡りながら、新潟の酒造りと沼垂の歴史を聞きます。案内は約30〜40分。 最終回・要予約。空きがなければ、直売店で試飲だけできるか確認。",
+"place": "imayo",
+"url": "https://imayotsukasa.co.jp/brewery/",
+"when": {
+"pat": [
+"city"
+]
+},
+"id": "ib75f2e0e"
+},
+{
+"date": "2027-01-10",
+"time": "16:10",
+"kind": "see",
+"title": "日本酒を飲み比べる",
+"note": "10種類以上から気になるものを少しずつ。二人でお気に入りを一本選んでみよう。",
+"place": "p18a6dc1e",
+"url": "https://imayotsukasa.co.jp/tasting/",
+"when": {
+"taste": [
+"premium"
+],
+"pat": [
+"city"
+]
+},
+"id": "i283af10d"
+},
+{
+"date": "2027-01-10",
+"time": "16:10",
+"kind": "see",
+"title": "季節の一杯と甘酒",
+"note": "無料試飲は季節の日本酒1種類と、ノンアルコールの甘酒2種類。",
+"place": "pf0eae47e",
+"url": "https://imayotsukasa.co.jp/tasting/",
+"when": {
+"taste": [
+"free"
+],
+"pat": [
+"city"
+]
+},
+"id": "i286a2be6"
+},
+{
+"date": "2027-01-10",
+"time": "16:35",
+"kind": "move",
+"mode": "タクシー",
+"title": "タクシーで新潟駅へ",
+"note": "月曜朝に帰るなら、ここでお土産をそろえます。",
+"when": {
+"mon": [
+"early"
+],
+"pat": [
+"city"
+]
+},
+"id": "ibfa7274b"
+},
+{
+"date": "2027-01-10",
+"time": "16:35",
+"kind": "move",
+"mode": "タクシー",
+"title": "タクシーでホテルへ",
+"note": "買い物は明日の午後に。夕食前にゆっくり休みます。",
+"when": {
+"mon": [
+"long"
+],
+"pat": [
+"city"
+]
+},
+"id": "i0cac0cd4"
+},
+{
+"date": "2027-01-10",
+"time": "17:20",
+"kind": "stay",
+"title": "ホテルでひと休み",
+"note": "荷物を置いて暖まったら、夕食は駅前のそば屋へ。買い物が長引いたらそのままお店へ。",
+"when": {
+"mon": [
+"early"
+],
+"pat": [
+"city"
+]
+},
+"id": "i082addc6"
+},
+{
+"date": "2027-01-10",
+"time": "16:45",
+"kind": "buy",
+"title": "CoCoLo新潟でお土産選び",
+"note": "CoCoLo新潟2階 EAST SIDEで、ばかうけSTATION 新潟せんべい王国とUn BOURBONへ。どちらも通常20:30閉店。 17:10頃にホテルへ。時間が足りなければ夕食前まで駅で過ごします。",
+"map": "https://www.google.com/maps/search/?api=1&query=CoCoLo%E6%96%B0%E6%BD%9F%20%E3%81%B0%E3%81%8B%E3%81%86%E3%81%91STATION",
+"url": "https://jenic.jp/cocolo/shop/detail.php?id=1111&sc_name=niigata",
+"when": {
+"senbei": [
+"shop"
+],
+"mon": [
+"early"
+],
+"pat": [
+"city"
+]
+},
+"id": "i3b234812"
+},
+{
+"date": "2027-01-10",
+"time": "18:00",
+"kind": "eat",
+"title": "長岡小嶋屋でへぎそばとタレかつ丼",
+"note": "へぎそばは1人前ずつ。天ぷらの盛合せも分けます。タレかつ丼を1つ頼んで2人でシェア。 駅ビルの中にも同じ系列のお店があります。行き先は万代口から歩く「新潟駅前店」です。",
+"place": "kojimaya",
+"when": {
+"soba": [
+"kojimaya"
+],
+"bar": [
+"none"
+],
+"mon": [
+"early"
+],
+"pat": [
+"yahiko"
+]
+},
+"id": "i79801183"
+},
+{
+"date": "2027-01-10",
+"time": "18:00",
+"kind": "eat",
+"title": "須坂屋そばでへぎそばとタレかつ丼",
+"note": "へぎそばは中にして、からしをお願いしてみます。のっぺも一緒に。タレかつ丼を1つ頼んで2人でシェア。",
+"place": "suzakaya",
+"when": {
+"soba": [
+"suzakaya"
+],
+"bar": [
+"none"
+],
+"mon": [
+"early"
+],
+"pat": [
+"yahiko"
+]
+},
+"id": "ic2c2eea4"
+},
+{
+"date": "2027-01-10",
+"time": "18:10",
+"kind": "eat",
+"title": "追加はお腹と相談",
+"note": "地酒や一品料理の分として、2人で2,000円ほど見込んでいます。",
+"when": {
+"bar": [
+"none"
+]
+},
+"id": "ide7d7b3c"
+},
+{
+"date": "2027-01-10",
+"time": "19:40",
+"kind": "buy",
+"title": "新潟駅で限定ばかうけとクラフト ルマンド",
+"note": "CoCoLo新潟2階 EAST SIDEで、ばかうけSTATION 新潟せんべい王国とUn BOURBONへ。どちらも通常20:30閉店。",
+"map": "https://www.google.com/maps/search/?api=1&query=CoCoLo%E6%96%B0%E6%BD%9F%20%E3%81%B0%E3%81%8B%E3%81%86%E3%81%91STATION",
+"url": "https://jenic.jp/cocolo/shop/detail.php?id=1111&sc_name=niigata",
+"img": "n12.jpg",
+"when": {
+"senbei": [
+"shop"
+],
+"mon": [
+"early"
+],
+"pat": [
+"yahiko"
+]
+},
+"id": "i5ee95687"
+},
+{
+"date": "2027-01-10",
+"time": "19:45",
+"kind": "eat",
+"title": "夜景 ｜ スカイバー リオンドール",
+"note": "ANAクラウンプラザホテル新潟16階。カウンターからも夜景が見えます。越後薬草のジンを使った「Liond’or 1830」は、泡を弾くと香りが広がる一杯。 日曜 17:00〜22:30（注文22:00まで）。1/10は通常営業の予定。貸切・空席は要確認。",
+"place": "lion",
+"when": {
+"bar": [
+"lion"
+],
+"pat": [
+"city"
+]
+},
+"id": "ibaccac4e"
+},
+{
+"date": "2027-01-10",
+"time": "19:30",
+"kind": "eat",
+"title": "夜景 ｜ スカイバー リオンドール",
+"note": "ANAクラウンプラザホテル新潟16階。カウンターからも夜景が見えます。越後薬草のジンを使った「Liond’or 1830」は、泡を弾くと香りが広がる一杯。 日曜 17:00〜22:30（注文22:00まで）。1/10は通常営業の予定。貸切・空席は要確認。",
+"place": "lion",
+"when": {
+"bar": [
+"lion"
+],
+"pat": [
+"yahiko"
+],
+"mon": [
+"long"
+]
+},
+"id": "ibaccac4e-2"
+},
+{
+"date": "2027-01-10",
+"time": "20:45",
+"kind": "eat",
+"title": "夜景 ｜ スカイバー リオンドール",
+"note": "ANAクラウンプラザホテル新潟16階。カウンターからも夜景が見えます。越後薬草のジンを使った「Liond’or 1830」は、泡を弾くと香りが広がる一杯。 買い物を20:20頃に終えてから移動。日曜 17:00〜22:30（注文22:00まで）。1/10は通常営業の予定。貸切・空席は要確認。",
+"place": "lion",
+"when": {
+"bar": [
+"lion"
+],
+"pat": [
+"yahiko"
+],
+"mon": [
+"early"
+]
+},
+"id": "ibaccac4e-3"
+},
+{
+"date": "2027-01-10",
+"time": "19:45",
+"kind": "eat",
+"title": "クラシック ｜ Bar Marukou",
+"note": "メニューを置かないオーセンティックバー。甘さや飲みたい香りを伝えて、ゆっくり2杯。 通常 18:00〜翌1:00（土曜は24:00まで）。日祝休み。連休は原則最終日のみ休み。1/10は要確認。",
+"place": "marukou",
+"when": {
+"bar": [
+"marukou"
+],
+"pat": [
+"city"
+]
+},
+"id": "iefafa96d"
+},
+{
+"date": "2027-01-10",
+"time": "19:30",
+"kind": "eat",
+"title": "クラシック ｜ Bar Marukou",
+"note": "メニューを置かないオーセンティックバー。甘さや飲みたい香りを伝えて、ゆっくり2杯。 通常 18:00〜翌1:00（土曜は24:00まで）。日祝休み。連休は原則最終日のみ休み。1/10は要確認。",
+"place": "marukou",
+"when": {
+"bar": [
+"marukou"
+],
+"pat": [
+"yahiko"
+],
+"mon": [
+"long"
+]
+},
+"id": "iefafa96d-2"
+},
+{
+"date": "2027-01-10",
+"time": "20:45",
+"kind": "eat",
+"title": "クラシック ｜ Bar Marukou",
+"note": "メニューを置かないオーセンティックバー。甘さや飲みたい香りを伝えて、ゆっくり2杯。 買い物を20:20頃に終えてから移動。通常 18:00〜翌1:00（土曜は24:00まで）。日祝休み。連休は原則最終日のみ休み。1/10は要確認。",
+"place": "marukou",
+"when": {
+"bar": [
+"marukou"
+],
+"pat": [
+"yahiko"
+],
+"mon": [
+"early"
+]
+},
+"id": "iefafa96d-3"
+},
+{
+"date": "2027-01-10",
+"time": "19:45",
+"kind": "eat",
+"title": "地酒 ｜ 日本酒BAR ONE SHOT",
+"note": "そばの後は弁天の路地へ。カウンターで、新潟の地酒3種類の飲み比べを1人1セット。日本酒カクテルも選べます。 日曜 15:00〜24:00（注文23:00まで）。水曜。",
+"place": "oneshot",
+"when": {
+"bar": [
+"oneshot"
+],
+"pat": [
+"city"
+]
+},
+"id": "ica243f62"
+},
+{
+"date": "2027-01-10",
+"time": "19:30",
+"kind": "eat",
+"title": "地酒 ｜ 日本酒BAR ONE SHOT",
+"note": "そばの後は弁天の路地へ。カウンターで、新潟の地酒3種類の飲み比べを1人1セット。日本酒カクテルも選べます。 日曜 15:00〜24:00（注文23:00まで）。水曜。",
+"place": "oneshot",
+"when": {
+"bar": [
+"oneshot"
+],
+"pat": [
+"yahiko"
+],
+"mon": [
+"long"
+]
+},
+"id": "ica243f62-2"
+},
+{
+"date": "2027-01-10",
+"time": "20:45",
+"kind": "eat",
+"title": "地酒 ｜ 日本酒BAR ONE SHOT",
+"note": "そばの後は弁天の路地へ。カウンターで、新潟の地酒3種類の飲み比べを1人1セット。日本酒カクテルも選べます。 買い物を20:20頃に終えてから移動。日曜 15:00〜24:00（注文23:00まで）。水曜。",
+"place": "oneshot",
+"when": {
+"bar": [
+"oneshot"
+],
+"pat": [
+"yahiko"
+],
+"mon": [
+"early"
+]
+},
+"id": "ica243f62-3"
+},
+{
+"date": "2027-01-10",
+"time": "19:45",
+"kind": "eat",
+"title": "葉巻 ｜ MARS（マルス）",
+"note": "ジャズが流れる小さなバー。ウイスキーと葉巻を楽しめます。全席喫煙可なので、2人とも煙が気にならない日に。 営業日の目安 18:00〜翌1:00。日曜休みと不定休の両方の掲載あり。1/10の営業と葉巻の用意は事前に確認。",
+"place": "mars",
+"when": {
+"bar": [
+"mars"
+],
+"pat": [
+"city"
+]
+},
+"id": "i76ffff7e"
+},
+{
+"date": "2027-01-10",
+"time": "19:30",
+"kind": "eat",
+"title": "葉巻 ｜ MARS（マルス）",
+"note": "ジャズが流れる小さなバー。ウイスキーと葉巻を楽しめます。全席喫煙可なので、2人とも煙が気にならない日に。 営業日の目安 18:00〜翌1:00。日曜休みと不定休の両方の掲載あり。1/10の営業と葉巻の用意は事前に確認。",
+"place": "mars",
+"when": {
+"bar": [
+"mars"
+],
+"pat": [
+"yahiko"
+],
+"mon": [
+"long"
+]
+},
+"id": "i76ffff7e-2"
+},
+{
+"date": "2027-01-10",
+"time": "20:45",
+"kind": "eat",
+"title": "葉巻 ｜ MARS（マルス）",
+"note": "ジャズが流れる小さなバー。ウイスキーと葉巻を楽しめます。全席喫煙可なので、2人とも煙が気にならない日に。 買い物を20:20頃に終えてから移動。営業日の目安 18:00〜翌1:00。日曜休みと不定休の両方の掲載あり。1/10の営業と葉巻の用意は事前に確認。",
+"place": "mars",
+"when": {
+"bar": [
+"mars"
+],
+"pat": [
+"yahiko"
+],
+"mon": [
+"early"
+]
+},
+"id": "i76ffff7e-3"
+},
+{
+"date": "2027-01-10",
+"time": "18:00",
+"kind": "eat",
+"title": "長岡小嶋屋でへぎそばとタレかつ丼",
+"note": "へぎそばは1人前ずつ。つゆは鰹の本枯れ節。タレかつ丼を1つ頼んで2人でシェア。",
+"place": "kojimaya",
+"when": {
+"soba": [
+"kojimaya"
+],
+"bar": [
+"lion",
+"marukou",
+"oneshot",
+"mars"
+],
+"mon": [
+"early"
+],
+"pat": [
+"yahiko"
+]
+},
+"id": "i79801183-2"
+},
+{
+"date": "2027-01-10",
+"time": "18:00",
+"kind": "eat",
+"title": "須坂屋そばでへぎそばとタレかつ丼",
+"note": "へぎそばは小にして、からしをお願いしてみます。のっぺも一緒に。タレかつ丼を1つ頼んで2人でシェア。",
+"place": "suzakaya",
+"when": {
+"soba": [
+"suzakaya"
+],
+"bar": [
+"lion",
+"marukou",
+"oneshot",
+"mars"
+],
+"mon": [
+"early"
+],
+"pat": [
+"yahiko"
+]
+},
+"id": "ic2c2eea4-2"
+},
+{
+"date": "2027-01-10",
+"time": "16:45",
+"kind": "buy",
+"title": "CoCoLo新潟でお土産選び",
+"note": "土曜に買えなかったクラフト ルマンドや、笹団子などをここで。 17:10頃にホテルへ。時間が足りなければ夕食前まで駅で過ごします。",
+"map": "https://www.google.com/maps/search/?api=1&query=CoCoLo%E6%96%B0%E6%BD%9F",
+"when": {
+"senbei": [
+"visit"
+],
+"mon": [
+"early"
+],
+"pat": [
+"city"
+]
+},
+"id": "i3b234812-2"
+},
+{
+"date": "2027-01-10",
+"time": "19:40",
+"kind": "buy",
+"title": "CoCoLo新潟でお土産を買う",
+"note": "明朝は開店前に出発。土曜に買えなかったクラフト ルマンドや、笹団子などを20:20までに。",
+"map": "https://www.google.com/maps/search/?api=1&query=CoCoLo%E6%96%B0%E6%BD%9F",
+"img": "n12.jpg",
+"when": {
+"senbei": [
+"visit"
+],
+"mon": [
+"early"
+],
+"pat": [
+"yahiko"
+]
+},
+"id": "i8e0709c9"
+},
+{
+"date": "2027-01-10",
+"time": "18:00",
+"kind": "eat",
+"title": "長岡小嶋屋でへぎそばと天ぷら",
+"note": "布海苔（ふのり）でつないだ冷たいへぎそばを1人前ずつ。天然海老が2本入った上天ぷら盛合せを2人で分けます。 駅ビルの中にも同じ系列のお店があります。行き先は万代口から歩く「新潟駅前店」です。",
+"place": "kojimaya",
+"when": {
+"soba": [
+"kojimaya"
+],
+"bar": [
+"none"
+],
+"pat": [
+"city"
+]
+},
+"id": "iae207162"
+},
+{
+"date": "2027-01-10",
+"time": "18:00",
+"kind": "eat",
+"title": "長岡小嶋屋でへぎそばと天ぷら",
+"note": "布海苔（ふのり）でつないだ冷たいへぎそばを1人前ずつ。天然海老が2本入った上天ぷら盛合せを2人で分けます。 駅ビルの中にも同じ系列のお店があります。行き先は万代口から歩く「新潟駅前店」です。",
+"place": "kojimaya",
+"when": {
+"soba": [
+"kojimaya"
+],
+"bar": [
+"none"
+],
+"mon": [
+"long"
+],
+"pat": [
+"yahiko"
+]
+},
+"id": "iae207162-2"
+},
+{
+"date": "2027-01-10",
+"time": "18:00",
+"kind": "eat",
+"title": "須坂屋そばでへぎそばとのっぺ",
+"note": "布海苔でつないだそばの喉ごしを、まずはひと口そのまま。からしをお願いして、あとは好みで少しずつ。へぎそば中とのっぺを2人で。",
+"place": "suzakaya",
+"when": {
+"soba": [
+"suzakaya"
+],
+"bar": [
+"none"
+],
+"pat": [
+"city"
+]
+},
+"id": "i72c8f708"
+},
+{
+"date": "2027-01-10",
+"time": "18:00",
+"kind": "eat",
+"title": "須坂屋そばでへぎそばとのっぺ",
+"note": "布海苔でつないだそばの喉ごしを、まずはひと口そのまま。からしをお願いして、あとは好みで少しずつ。へぎそば中とのっぺを2人で。",
+"place": "suzakaya",
+"when": {
+"soba": [
+"suzakaya"
+],
+"bar": [
+"none"
+],
+"mon": [
+"long"
+],
+"pat": [
+"yahiko"
+]
+},
+"id": "i72c8f708-2"
+},
+{
+"date": "2027-01-10",
+"time": "18:00",
+"kind": "eat",
+"title": "長岡小嶋屋で冷たいへぎそば",
+"note": "駅ビルとは別の新潟駅前店へ。1人前ずつ注文し、最初のひと口は何もつけずに。次は本枯れ節のつゆで、最後はそば湯で。",
+"place": "kojimaya",
+"when": {
+"soba": [
+"kojimaya"
+],
+"bar": [
+"lion",
+"marukou",
+"oneshot",
+"mars"
+],
+"pat": [
+"city"
+]
+},
+"id": "ifb8f96f2"
+},
+{
+"date": "2027-01-10",
+"time": "18:00",
+"kind": "eat",
+"title": "長岡小嶋屋で冷たいへぎそば",
+"note": "駅ビルとは別の新潟駅前店へ。1人前ずつ注文し、最初のひと口は何もつけずに。次は本枯れ節のつゆで、最後はそば湯で。",
+"place": "kojimaya",
+"when": {
+"soba": [
+"kojimaya"
+],
+"bar": [
+"lion",
+"marukou",
+"oneshot",
+"mars"
+],
+"mon": [
+"long"
+],
+"pat": [
+"yahiko"
+]
+},
+"id": "ifb8f96f2-2"
+},
+{
+"date": "2027-01-10",
+"time": "18:00",
+"kind": "eat",
+"title": "須坂屋そばでへぎそばとのっぺ",
+"note": "小のへぎそば（1.5人前）とのっぺをシェア。からしをお願いして、つるっとした喉ごしを楽しみます。中に替えるなら2人で1,200円増。",
+"place": "suzakaya",
+"when": {
+"soba": [
+"suzakaya"
+],
+"bar": [
+"lion",
+"marukou",
+"oneshot",
+"mars"
+],
+"pat": [
+"city"
+]
+},
+"id": "i72c8f708-3"
+},
+{
+"date": "2027-01-10",
+"time": "18:00",
+"kind": "eat",
+"title": "須坂屋そばでへぎそばとのっぺ",
+"note": "小のへぎそば（1.5人前）とのっぺをシェア。からしをお願いして、つるっとした喉ごしを楽しみます。中に替えるなら2人で1,200円増。",
+"place": "suzakaya",
+"when": {
+"soba": [
+"suzakaya"
+],
+"bar": [
+"lion",
+"marukou",
+"oneshot",
+"mars"
+],
+"mon": [
+"long"
+],
+"pat": [
+"yahiko"
+]
+},
+"id": "i72c8f708-4"
+},
+{
+"date": "2027-01-11",
+"time": "06:50",
+"kind": "stay",
+"title": "チェックアウト",
+"note": "駅まで歩いて約7分。雪の朝は10分ほど早めに。",
+"when": {
+"mon": [
+"early"
+]
+},
+"id": "i89073dba"
+},
+{
+"date": "2027-01-11",
+"time": "07:05",
+"kind": "eat",
+"title": "握りたてのおにぎりを買う",
+"note": "7:00開店。塩、紅鮭、筋子など。新幹線で食べます。",
+"place": "enmusu",
+"when": {
+"mon": [
+"early"
+]
+},
+"id": "ie80ffe0a"
+},
+{
+"date": "2027-01-11",
+"time": "07:30",
+"kind": "buy",
+"title": "駅弁も買うなら",
+"note": "新幹線東改札前の新潟三新軒が7:30開店。改札内のNewDaysは5:40から開いています。 7:35頃には改札へ。お土産の買い物は日曜までに。",
+"img": "n4.jpg",
+"when": {
+"mon": [
+"early"
+]
+},
+"id": "i188910cf"
+},
+{
+"date": "2027-01-11",
+"time": "07:56",
+"kind": "move",
+"mode": "電車",
+"title": "とき308号で東京へ（予約済み）",
+"note": "新潟7:56発 → 東京10:03着。月曜はこの列車で帰ります。",
+"img": "n15.jpg",
+"when": {
+"mon": [
+"early"
+]
+},
+"id": "i1e590151"
+},
+{
+"date": "2027-01-11",
+"time": "08:30",
+"kind": "eat",
+"title": "朝ごはんはおにぎり",
+"note": "バスセンターの1階。ホテルのすぐ近くです。",
+"place": "kotobuki",
+"when": {
+"mon": [
+"long"
+]
+},
+"id": "idaee40f7"
+},
+{
+"date": "2027-01-11",
+"time": "09:10",
+"kind": "stay",
+"title": "チェックアウト",
+"note": "10:00まで。荷物はフロントに預けます。",
+"when": {
+"mon": [
+"long"
+]
+},
+"id": "i89073dba-2"
+},
+{
+"date": "2027-01-11",
+"time": "09:36",
+"kind": "move",
+"mode": "バス",
+"title": "観光循環バスで白山へ",
+"note": "万代シテイ発。初詣期間で「白山公園前」は終日休止。「東堀通一番町」で降りて歩きます。",
+"when": {
+"mon": [
+"long"
+],
+"pat": [
+"yahiko"
+]
+},
+"id": "idde82c5d"
+},
+{
+"date": "2027-01-11",
+"time": "10:00",
+"kind": "see",
+"title": "白山神社にお参り",
+"note": "白山神社にお参りして、10:40頃に古町へ。雪なら散策を短めに。",
+"place": "pb36e2771",
+"map": "https://www.google.com/maps/search/?api=1&query=%E7%99%BD%E5%B1%B1%E7%A5%9E%E7%A4%BE%20%E6%96%B0%E6%BD%9F%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA",
+"when": {
+"mon": [
+"long"
+],
+"pat": [
+"yahiko"
+]
+},
+"id": "i1adcd9ff"
+},
+{
+"date": "2027-01-11",
+"time": "11:05",
+"kind": "see",
+"title": "とんかつ太郎の開店待ち",
+"note": "本店は売り切れ次第終了。開店前に並びます。長い行列で13時を過ぎそうなら駅へ戻ります。",
+"place": "pd225f694",
+"map": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E6%BD%9F%E5%B8%82%20%E3%81%A8%E3%82%93%E3%81%8B%E3%81%A4%E5%A4%AA%E9%83%8E%20%E5%8F%A4%E7%94%BA%20%E6%9C%AC%E5%BA%97",
+"when": {
+"mon": [
+"long"
+],
+"pat": [
+"yahiko"
+]
+},
+"id": "ib8d89281"
+},
+{
+"date": "2027-01-11",
+"time": "11:30",
+"kind": "eat",
+"title": "古町のとんかつ太郎でタレかつ丼",
+"note": "揚げたての薄いカツを醤油ダレにくぐらせて、そのままご飯へ。屋台から始まった新潟の味を本店で。",
+"place": "taro",
+"when": {
+"mon": [
+"long"
+],
+"pat": [
+"yahiko"
+]
+},
+"id": "ic00a8eb5"
+},
+{
+"date": "2027-01-11",
+"time": "09:50",
+"kind": "see",
+"title": "萬代橋から信濃川を眺める",
+"note": "ホテルに荷物を預けたら、萬代橋を渡って古町へ。雪や風が強ければ万代シテイからバスで古町へ。",
+"place": "p3e60cb5e",
+"map": "https://www.google.com/maps/search/?api=1&query=%E8%90%AC%E4%BB%A3%E6%A9%8B%20%E6%96%B0%E6%BD%9F%E5%B8%82",
+"when": {
+"mon": [
+"long"
+],
+"pat": [
+"city"
+]
+},
+"id": "ibf5ae9fb"
+},
+{
+"date": "2027-01-11",
+"time": "11:15",
+"kind": "eat",
+"title": "三吉屋で新潟あっさり醤油ラーメン",
+"note": "昨日のタレかつ丼に続いて、今日は西堀本店の細麺を。祝日の営業は要確認。混雑時は駅で昼食を。",
+"place": "sankichi",
+"when": {
+"mon": [
+"long"
+],
+"pat": [
+"city"
+]
+},
+"id": "i2417d9b4"
+},
+{
+"date": "2027-01-11",
+"time": "13:00",
+"kind": "move",
+"mode": "バス",
+"title": "古町から万代へ戻って荷物を回収",
+"note": "古町のバス停へ。萬代橋ラインで13:08発 → 万代シテイ13:14着、次は13:17発 → 13:23着。ホテルで荷物を受け取り、新潟駅まで歩きます。",
+"when": {
+"mon": [
+"long"
+]
+},
+"id": "i3bca7c6a"
+},
+{
+"date": "2027-01-11",
+"time": "13:40",
+"kind": "buy",
+"title": "CoCoLo新潟でお土産を買う",
+"note": "2階 EAST SIDEのばかうけSTATIONとUn BOURBONへ。笹団子と冷蔵品は最後に。14:45には改札へ。",
+"map": "https://www.google.com/maps/search/?api=1&query=CoCoLo%E6%96%B0%E6%BD%9F",
+"img": "n12.jpg",
+"when": {
+"mon": [
+"long"
+],
+"senbei": [
+"shop"
+]
+},
+"id": "i59abf14c"
+},
+{
+"date": "2027-01-11",
+"time": "13:40",
+"kind": "buy",
+"title": "CoCoLo新潟でお土産を買う",
+"note": "2階 EAST SIDEのUn BOURBONへ。笹団子と冷蔵品は最後に。14:45には改札へ。",
+"map": "https://www.google.com/maps/search/?api=1&query=CoCoLo%E6%96%B0%E6%BD%9F",
+"img": "n12.jpg",
+"when": {
+"mon": [
+"long"
+],
+"senbei": [
+"visit"
+]
+},
+"id": "i59abf14c-2"
+},
+{
+"date": "2027-01-11",
+"time": "15:17",
+"kind": "move",
+"mode": "電車",
+"title": "とき326号で東京へ（自由席案）",
+"note": "新潟15:17発 → 東京17:00着。帰りの自由席特急券は1人4,510円、2人分で9,020円の見込み。 とき308号の予約は維持。必要な手続きを事前にJRへ確認し、出発30分前にはホームへ。",
+"img": "n15.jpg",
+"when": {
+"mon": [
+"long"
+]
+},
+"id": "ie3ded050"
+}
+],
+"places": [
+{
+"kind": "see",
+"name": "旧齋藤家別邸",
+"line": "大正時代の豪商の別荘。座敷から冬の庭を眺めます。13:50ごろに出てバス停へ。",
+"map": "https://www.google.com/maps/search/?api=1&query=%E6%97%A7%E9%BD%8B%E8%97%A4%E5%AE%B6%E5%88%A5%E9%82%B8",
+"img": "n11.jpg",
+"area": "新潟市",
+"auto": true,
+"id": "pcbe0ed72"
+},
+{
+"kind": "see",
+"name": "ピアBandaiで市場とお土産",
+"line": "鮮魚や地元のおやつを見て回ります。お米や地酒もここで。限定ばかうけとクラフト ルマンドは新潟駅で。",
+"map": "https://www.google.com/maps/search/?api=1&query=%E3%83%94%E3%82%A2Bandai%20%E6%96%B0%E6%BD%9F%E5%B8%82",
+"img": "n9.jpg",
+"area": "新潟市",
+"auto": true,
+"id": "p0a84a2dc"
+},
+{
+"kind": "see",
+"name": "ばかうけ展望室から冬の日本海",
+"line": "朱鷺メッセの31階。無料で、信濃川の河口と海を見渡せます。市場から歩いて約10分。夕暮れとイルミネーションを見てからホテルへ。",
+"map": "https://www.google.com/maps/search/?api=1&query=Befco%E3%81%B0%E3%81%8B%E3%81%86%E3%81%91%E5%B1%95%E6%9C%9B%E5%AE%A4",
+"img": "n16.jpg",
+"area": "新潟市",
+"auto": true,
+"id": "p7bdf2071"
+},
+{
+"kind": "see",
+"name": "新潟せんべい王国で絵描きせんべいを焼く",
+"line": "醤油で絵を描いて焼き上げる体験と味付けのセットを1人ずつ。体験は約30分。焼いた後はお土産選び。",
+"map": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E6%BD%9F%E3%81%9B%E3%82%93%E3%81%B9%E3%81%84%E7%8E%8B%E5%9B%BD%20%E6%96%B0%E6%BD%9F%E5%B8%82%E5%8C%97%E5%8C%BA%E6%96%B0%E5%B4%8E2661",
+"url": "https://niigata-kankou.or.jp/spot/detail_9890.html",
+"area": "新潟市",
+"auto": true,
+"id": "p55293ec9"
+},
+{
+"kind": "see",
+"name": "駅南の「光のページェント」",
+"line": "けやき並木を約16万球の明かりが照らします。夕食のあと、新潟駅の南口へ。無料、24:10まで点灯。",
+"map": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E6%BD%9F%E9%A7%85%E5%8D%97%E5%8F%A3%20%E3%81%91%E3%82%84%E3%81%8D%E9%80%9A%E3%82%8A",
+"area": "新潟市",
+"auto": true,
+"id": "pd07fd57f"
+},
+{
+"kind": "see",
+"name": "彌彦神社にお参り",
+"line": "駅から歩いて約15分。ここの作法は「二礼四拍手一礼」です。",
+"map": "https://www.google.com/maps/search/?api=1&query=%E5%BD%8C%E5%BD%A6%E7%A5%9E%E7%A4%BE",
+"img": "n17.jpg",
+"area": "弥彦",
+"auto": true,
+"id": "pecc6b67d"
+},
+{
+"kind": "see",
+"name": "晴れて運行中なら弥彦山へ",
+"line": "拝殿の脇から無料の送迎バスで約2分。往復1,500円、20分間隔。晴れれば佐渡と越後平野が見えます。",
+"map": "https://www.google.com/maps/search/?api=1&query=%E5%BC%A5%E5%BD%A6%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4%20%E5%B1%B1%E9%BA%93%E9%A7%85",
+"url": "https://yahikoyama-ropeway.jp/",
+"area": "弥彦",
+"auto": true,
+"id": "p53f353b2"
+},
+{
+"kind": "see",
+"name": "さくらの湯でひと休み",
+"line": "1/6から通常営業の案内。入館料1人1,100円、貸しタオル100円。15:20に上がって着替えます。",
+"map": "https://www.google.com/maps/search/?api=1&query=%E5%BC%A5%E5%BD%A6%20%E6%A1%9C%E4%BA%95%E9%83%B7%E6%B8%A9%E6%B3%89%20%E3%81%95%E3%81%8F%E3%82%89%E3%81%AE%E6%B9%AF",
+"url": "https://hotel-juraku.co.jp/sakura/",
+"area": "弥彦",
+"auto": true,
+"id": "p57517e6e"
+},
+{
+"kind": "see",
+"name": "白山神社にお参り",
+"line": "新年のお参り。境内を出たら、門前の上古町商店街を古町通り沿いに北へ。",
+"map": "https://www.google.com/maps/search/?api=1&query=%E7%99%BD%E5%B1%B1%E7%A5%9E%E7%A4%BE%20%E6%96%B0%E6%BD%9F%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA",
+"area": "新潟市",
+"auto": true,
+"id": "pb36e2771"
+},
+{
+"kind": "see",
+"name": "とんかつ太郎の開店待ち",
+"line": "古町通6番町の本店へ。開店の30分前を目安に並びます。売り切れ次第終了。",
+"map": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E6%BD%9F%E5%B8%82%20%E3%81%A8%E3%82%93%E3%81%8B%E3%81%A4%E5%A4%AA%E9%83%8E%20%E5%8F%A4%E7%94%BA%20%E6%9C%AC%E5%BA%97",
+"area": "新潟市",
+"auto": true,
+"id": "pd225f694"
+},
+{
+"kind": "see",
+"name": "古町花街の路地を歩く",
+"line": "料亭の黒塀や石畳が残る鍋茶屋通りを歩きます。時間が押したら散策を短く。",
+"map": "https://www.google.com/maps/search/?api=1&query=%E9%8D%8B%E8%8C%B6%E5%B1%8B%E9%80%9A%E3%82%8A%20%E6%96%B0%E6%BD%9F%E5%B8%82",
+"img": "n18.jpg",
+"area": "新潟市",
+"auto": true,
+"id": "pf3a1bb4a"
+},
+{
+"kind": "see",
+"name": "砂丘館で高森いざや神楽",
+"line": "旧日銀支店長の邸宅で、4人が一体となって舞う獅子に一年の無病息災を願います。",
+"map": "https://www.google.com/maps/search/?api=1&query=%E7%A0%82%E4%B8%98%E9%A4%A8%20%E6%96%B0%E6%BD%9F%E5%B8%82",
+"url": "https://www.sakyukan.jp/2026/11/11723",
+"area": "新潟市",
+"auto": true,
+"id": "pd4e4f498"
+},
+{
+"kind": "see",
+"name": "旧齋藤家別邸で庭を眺めながら抹茶",
+"line": "土曜はせんべい王国へ行くので、別邸は今日。座敷で金巻屋の季節の和菓子を。",
+"map": "https://www.google.com/maps/search/?api=1&query=%E6%97%A7%E9%BD%8B%E8%97%A4%E5%AE%B6%E5%88%A5%E9%82%B8",
+"url": "https://saitouke.jp/teicha/",
+"img": "n11.jpg",
+"area": "新潟市",
+"auto": true,
+"id": "pf0906090"
+},
+{
+"kind": "see",
+"name": "沼垂テラス商店街を散策",
+"line": "長屋の通りで気になる店をのぞきます。冬は休みの店もあるので、雪なら早めに峰村醸造へ。",
+"map": "https://www.google.com/maps/search/?api=1&query=%E6%B2%BC%E5%9E%82%E3%83%86%E3%83%A9%E3%82%B9%E5%95%86%E5%BA%97%E8%A1%97",
+"area": "新潟市",
+"auto": true,
+"id": "p29e78f34"
+},
+{
+"kind": "see",
+"name": "日本酒を飲み比べる",
+"line": "10種類以上から気になるものを少しずつ。二人でお気に入りを一本選んでみよう。",
+"url": "https://imayotsukasa.co.jp/tasting/",
+"area": "新潟市",
+"auto": true,
+"id": "p18a6dc1e"
+},
+{
+"kind": "see",
+"name": "季節の一杯と甘酒",
+"line": "無料試飲は季節の日本酒1種類と、ノンアルコールの甘酒2種類。",
+"url": "https://imayotsukasa.co.jp/tasting/",
+"area": "新潟市",
+"auto": true,
+"id": "pf0eae47e"
+},
+{
+"kind": "see",
+"name": "萬代橋から信濃川を眺める",
+"line": "ホテルに荷物を預けたら、萬代橋を渡って古町へ。雪や風が強ければ万代シテイからバスで古町へ。",
+"map": "https://www.google.com/maps/search/?api=1&query=%E8%90%AC%E4%BB%A3%E6%A9%8B%20%E6%96%B0%E6%BD%9F%E5%B8%82",
+"area": "新潟市",
+"auto": true,
+"id": "p3e60cb5e"
+},
+{
+"id": "sekai",
+"kind": "eat",
+"name": "せかい鮨",
+"addr": "新潟市中央区沼垂東4-8-34",
+"access": "新潟駅から車で約5分。沼垂四ツ角バス停から徒歩約3分",
+"line": "のどぐろ炙り丼、新潟すし三昧「極み」",
+"price": "「極み」4,950円／のどぐろ炙り丼3,520円（掲載例。時価・入荷は要確認）",
+"hours": "昼 11:00〜14:00、土日夜 17:00〜20:00 休み：月曜・火曜",
+"book": "1/9の11:30に2名、カウンター希望。「極み」と数量限定の炙り丼を1人前ずつ用意できるか確認。",
+"url": "https://plus.rurubu.jp/article/qwp1qfm5pb",
+"map": "https://www.google.com/maps/search/?api=1&query=%E3%81%9B%E3%81%8B%E3%81%84%E9%AE%A8%20%E6%96%B0%E6%BD%9F%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%B2%BC%E5%9E%82%E6%9D%B14-8-34",
+"auto": true,
+"area": "新潟市",
+"body": [
+[
+"控え",
+"満席ならピアBandaiの弁慶で地魚の握りを"
+]
+]
+},
+{
+"id": "suminaji",
+"kind": "eat",
+"name": "炉端割烹 炭なじ",
+"addr": "新潟市中央区横七番町通1-4524-1",
+"access": "新潟駅から車で約10分",
+"line": "丸ごと一尾のどぐろコース。約300gののどぐろを1人1尾、囲炉裏で原始焼きに",
+"price": "1人17,600円（飲み物別）",
+"hours": "17:00〜23:00、入店は19:30まで 休み：月曜",
+"book": "完全予約制。予約時にキャンセル料と時間変更の条件を確認",
+"url": "https://www.hotpepper.jp/strJ003582161/course_cnod32/?RDT=20270109",
+"map": "https://www.google.com/maps/search/?api=1&query=%E7%82%89%E7%AB%AF%E5%89%B2%E7%83%B9%20%E7%82%AD%E3%81%AA%E3%81%98%20%E6%96%B0%E6%BD%9F%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%A8%AA%E4%B8%83%E7%95%AA%E7%94%BA%E9%80%9A1-4524-1",
+"img": "n7.jpg",
+"auto": true,
+"area": "新潟市"
+},
+{
+"id": "kojimaya",
+"kind": "eat",
+"name": "長岡小嶋屋 新潟駅前店",
+"addr": "新潟市中央区弁天1-1-15 CREA弁天1階",
+"access": "新潟駅万代広場の西側連絡通路出口から徒歩約3分",
+"line": "石臼挽きのへぎそば、ごま油で揚げた天然海老やキスの天ぷら",
+"price": "へぎそば1人前1,078円／上天ぷら盛合せ1,804円／タレかつ丼は約1,060円で仮計上",
+"hours": "11:00〜15:00、17:00〜22:00（料理は21:00まで） 休み：無休（臨時休業あり）",
+"book": "電話またはネットで。ネットはお店の返答で予約が確定します",
+"url": "https://www.hotpepper.jp/strJ003942569/",
+"map": "https://www.google.com/maps/search/?api=1&query=%E9%95%B7%E5%B2%A1%E5%B0%8F%E5%B6%8B%E5%B1%8B%20%E6%96%B0%E6%BD%9F%E9%A7%85%E5%89%8D%E5%BA%97%20%E6%96%B0%E6%BD%9F%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%BC%81%E5%A4%A91-1-15%20CREA%E5%BC%81%E5%A4%A91%E9%9A%8E",
+"img": "n5.jpg",
+"auto": true,
+"area": "新潟市",
+"body": [
+[
+"控え",
+"近くの須坂屋そば 新潟駅前店"
+]
+]
+},
+{
+"id": "marui",
+"kind": "eat",
+"name": "鮨割烹 丸伊",
+"addr": "中央区東堀通8番町1411",
+"access": "古町のバス停から歩いて数分",
+"line": "のどぐろ焼き、のっぺ、南蛮えび、寿司「極み」",
+"price": "越後の馳走コース 8,800円",
+"hours": "11:30〜14:00、17:00〜22:00 休み：不定休",
+"book": "ネットか電話で。前日14:00まで",
+"url": "https://www.hotpepper.jp/strJ000330829/",
+"map": "https://www.google.com/maps/search/?api=1&query=%E9%AE%A8%E5%89%B2%E7%83%B9%20%E4%B8%B8%E4%BC%8A%20%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%9D%B1%E5%A0%80%E9%80%9A8%E7%95%AA%E7%94%BA1411",
+"img": "n7.jpg",
+"auto": true
+},
+{
+"id": "kyodai",
+"kind": "eat",
+"name": "兄弟寿し",
+"addr": "中央区東堀通8番町1427-2",
+"access": "古町のバス停から歩いて数分",
+"line": "おまかせの握り",
+"price": "おまかせ 約25,000円",
+"hours": "17:00〜と20:00〜の2部制（予約時に確認） 休み：日曜・不定休",
+"book": "予約サイト「OMAKASE」で",
+"url": "https://omakase.in/ja/r/bi912043",
+"map": "https://www.google.com/maps/search/?api=1&query=%E5%85%84%E5%BC%9F%E5%AF%BF%E3%81%97%20%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%9D%B1%E5%A0%80%E9%80%9A8%E7%95%AA%E7%94%BA1427-2",
+"img": "n13.jpg",
+"auto": true,
+"body": [
+[
+"評判",
+"ミシュランガイド新潟2020 二つ星"
+]
+]
+},
+{
+"id": "juro",
+"kind": "eat",
+"name": "越後一会 十郎",
+"addr": "中央区東大通2-1-7 松屋ビル1階",
+"access": "新潟駅 万代口から歩いて約5分",
+"line": "栃尾の油揚げ、地魚の刺身、地酒。のどぐろは入荷と時価を聞いてから",
+"price": "平均5,500円／のどぐろは時価／お通し550円",
+"hours": "16:30〜24:30（注文23:30まで） 休み：不定休",
+"book": "1/9の18時、2名。年末年始営業と空席は電話で確認予定",
+"url": "https://ideal-co.jp/juro/",
+"map": "https://www.google.com/maps/search/?api=1&query=%E8%B6%8A%E5%BE%8C%E4%B8%80%E4%BC%9A%20%E5%8D%81%E9%83%8E%20%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%9D%B1%E5%A4%A7%E9%80%9A2-1-7%20%E6%9D%BE%E5%B1%8B%E3%83%93%E3%83%AB1%E9%9A%8E",
+"auto": true,
+"body": [
+[
+"評判",
+"食べログ 居酒屋百名店2025"
+]
+]
+},
+{
+"id": "tachi",
+"kind": "eat",
+"name": "立ち食い 弁慶 ピア万代",
+"addr": "中央区万代島2-4",
+"access": "「ピアBandai」のバス停すぐ",
+"line": "のどぐろなど地魚の握り",
+"price": "1人1,000円ほどの見込み",
+"hours": "10:30〜21:30 休み：火曜",
+"url": "https://sado-benkei.com/pier-bandai/",
+"map": "https://www.google.com/maps/search/?api=1&query=%E7%AB%8B%E3%81%A1%E9%A3%9F%E3%81%84%20%E5%BC%81%E6%85%B6%20%E3%83%94%E3%82%A2%E4%B8%87%E4%BB%A3%20%E4%B8%AD%E5%A4%AE%E5%8C%BA%E4%B8%87%E4%BB%A3%E5%B3%B62-4",
+"img": "n13.jpg",
+"auto": true
+},
+{
+"id": "ponshu",
+"kind": "eat",
+"name": "ぽんしゅ館 新潟驛店",
+"addr": "CoCoLo新潟",
+"access": "新潟駅の中",
+"line": "新潟の日本酒の飲み比べ",
+"price": "1,000円（コイン5枚）",
+"hours": "9:30〜20:30（受付20:15まで） 休み：駅ビルの休館日",
+"book": "予約はいりません",
+"url": "https://www.ponshukan.com/niigata/",
+"map": "https://www.google.com/maps/search/?api=1&query=%E3%81%BD%E3%82%93%E3%81%97%E3%82%85%E9%A4%A8%20%E6%96%B0%E6%BD%9F%E9%A9%9B%E5%BA%97%20CoCoLo%E6%96%B0%E6%BD%9F",
+"auto": true
+},
+{
+"id": "imayo",
+"kind": "eat",
+"name": "今代司酒造",
+"addr": "中央区鏡が岡1-1",
+"access": "新潟駅から歩いて15〜20分",
+"line": "酒蔵見学と日本酒の試飲・買い物",
+"price": "見学200円。季節の試飲は無料、プレミアム試飲は追加1,500円",
+"hours": "9:00〜17:00。土日祝の見学は9:10〜15:30の8回 休み：年末年始など",
+"book": "見学は予約制（ネットか電話）",
+"url": "https://imayotsukasa.co.jp/brewery/",
+"map": "https://www.google.com/maps/search/?api=1&query=%E4%BB%8A%E4%BB%A3%E5%8F%B8%E9%85%92%E9%80%A0%20%E4%B8%AD%E5%A4%AE%E5%8C%BA%E9%8F%A1%E3%81%8C%E5%B2%A11-1",
+"auto": true
+},
+{
+"id": "kotobuki",
+"kind": "eat",
+"name": "おにぎりの寿屋",
+"addr": "中央区万代1-6-1 バスセンター1階",
+"access": "ホテルから歩いて数分",
+"line": "新潟のお米のおにぎり",
+"price": "店頭で確認",
+"hours": "7:30〜18:00 休み：元日",
+"url": "https://niigata-kankou.or.jp/feature/riceball/top",
+"map": "https://www.google.com/maps/search/?api=1&query=%E3%81%8A%E3%81%AB%E3%81%8E%E3%82%8A%E3%81%AE%E5%AF%BF%E5%B1%8B%20%E4%B8%AD%E5%A4%AE%E5%8C%BA%E4%B8%87%E4%BB%A31-6-1%20%E3%83%90%E3%82%B9%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC1%E9%9A%8E",
+"img": "n8.jpg",
+"auto": true
+},
+{
+"id": "benkei",
+"kind": "eat",
+"name": "佐渡廻転寿司 弁慶 ピア万代店",
+"addr": "中央区万代島2-4",
+"access": "ホテルから歩いて約15〜20分",
+"line": "のどぐろ・南蛮えび・寒ブリの寿司",
+"price": "1皿176〜880円",
+"hours": "10:30〜21:30（注文21:00まで） 休み：水曜",
+"book": "週末の昼は待つことが多い店。予約の可否は電話で",
+"url": "https://sado-benkei.com/pier-bandai/",
+"map": "https://www.google.com/maps/search/?api=1&query=%E4%BD%90%E6%B8%A1%E5%BB%BB%E8%BB%A2%E5%AF%BF%E5%8F%B8%20%E5%BC%81%E6%85%B6%20%E3%83%94%E3%82%A2%E4%B8%87%E4%BB%A3%E5%BA%97%20%E4%B8%AD%E5%A4%AE%E5%8C%BA%E4%B8%87%E4%BB%A3%E5%B3%B62-4",
+"img": "n13.jpg",
+"auto": true,
+"body": [
+[
+"控え",
+"混んでいたら、同じ建物群の「立ち食い 弁慶」（10:30〜21:30、火曜休）"
+]
+]
+},
+{
+"id": "inakaya",
+"kind": "eat",
+"name": "わっぱ飯 田舎家 古町本店",
+"addr": "中央区古町通9番町1457",
+"access": "古町のバス停から歩いて約5分",
+"line": "わっぱ飯、のっ平、栃尾の油揚げ",
+"price": "新潟郷土わっぱ膳 夜3,000円／のっ平800円",
+"hours": "11:30〜14:00、17:00〜21:00（注文20:30まで） 休み：火曜",
+"book": "電話かネットで予約できます",
+"url": "https://inakayaniigata.owst.jp/",
+"map": "https://www.google.com/maps/search/?api=1&query=%E3%82%8F%E3%81%A3%E3%81%B1%E9%A3%AF%20%E7%94%B0%E8%88%8E%E5%AE%B6%20%E5%8F%A4%E7%94%BA%E6%9C%AC%E5%BA%97%20%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8F%A4%E7%94%BA%E9%80%9A9%E7%95%AA%E7%94%BA1457",
+"auto": true
+},
+{
+"id": "suzakaya",
+"kind": "eat",
+"name": "須坂屋そば 新潟駅前店",
+"addr": "中央区弁天1-4-29",
+"access": "新潟駅 万代口から歩いて約4分",
+"line": "へぎそば、たれかつ丼、のっぺ、栃尾の油揚げ",
+"price": "へぎそば小（1.5人前）1,100円／中（2〜3人前）2,300円／のっぺ650円／お通し1人170円／たれかつ丼950円",
+"hours": "11:00〜24:00（注文23:30まで） 休み：1/1・1/2",
+"book": "駅前店で2名、席のみ希望。からしの用意も確認する",
+"url": "https://suzakaya-ekimae.owst.jp/",
+"map": "https://www.google.com/maps/search/?api=1&query=%E9%A0%88%E5%9D%82%E5%B1%8B%E3%81%9D%E3%81%B0%20%E6%96%B0%E6%BD%9F%E9%A7%85%E5%89%8D%E5%BA%97%20%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%BC%81%E5%A4%A91-4-29",
+"img": "n5.jpg",
+"auto": true
+},
+{
+"id": "bandai",
+"kind": "eat",
+"name": "名物 万代そば",
+"addr": "中央区万代1-6-1 バスセンター1階",
+"access": "ホテルから歩いて数分",
+"line": "バスセンターのカレー",
+"price": "普通630円／ミニ500円／大盛780円",
+"hours": "8:00〜19:00 休み：なし",
+"book": "立ち食い。予約はありません",
+"url": "https://www.nvcb.or.jp/feature/bandaisoba",
+"map": "https://www.google.com/maps/search/?api=1&query=%E5%90%8D%E7%89%A9%20%E4%B8%87%E4%BB%A3%E3%81%9D%E3%81%B0%20%E4%B8%AD%E5%A4%AE%E5%8C%BA%E4%B8%87%E4%BB%A31-6-1%20%E3%83%90%E3%82%B9%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC1%E9%9A%8E",
+"img": "n3.jpg",
+"auto": true
+},
+{
+"id": "mikazuki",
+"kind": "eat",
+"name": "みかづき 万代店",
+"addr": "中央区万代1-6-1 バスセンタービル2階",
+"access": "万代そばの上の階",
+"line": "イタリアン",
+"price": "470円〜",
+"hours": "10:00〜20:00（注文19:40まで） 休み：1/1",
+"book": "予約はいりません",
+"url": "https://www.mikazuki-italian.com/shop/bandai",
+"map": "https://www.google.com/maps/search/?api=1&query=%E3%81%BF%E3%81%8B%E3%81%A5%E3%81%8D%20%E4%B8%87%E4%BB%A3%E5%BA%97%20%E4%B8%AD%E5%A4%AE%E5%8C%BA%E4%B8%87%E4%BB%A31-6-1%20%E3%83%90%E3%82%B9%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%93%E3%83%AB2%E9%9A%8E",
+"auto": true
+},
+{
+"id": "yoshidaya",
+"kind": "eat",
+"name": "割烹お食事 吉田屋",
+"addr": "弥彦村弥彦941-2",
+"access": "弥彦駅から歩いて約8分",
+"line": "大判イカメンチ、わっぱ飯",
+"price": "イカメンチ880円／わっぱ飯膳1,980円",
+"hours": "10:30〜14:30ごろ、17:00〜20:30ごろ 休み：不定休",
+"book": "不定休なので、前日までに電話で確認",
+"url": "https://yahiko-yoshidaya.com/",
+"map": "https://www.google.com/maps/search/?api=1&query=%E5%89%B2%E7%83%B9%E3%81%8A%E9%A3%9F%E4%BA%8B%20%E5%90%89%E7%94%B0%E5%B1%8B%20%E5%BC%A5%E5%BD%A6%E6%9D%91%E5%BC%A5%E5%BD%A6941-2",
+"auto": true,
+"area": "弥彦"
+},
+{
+"id": "bunsui",
+"kind": "eat",
+"name": "分水堂菓子舗",
+"addr": "弥彦村弥彦1041-1",
+"access": "弥彦駅から歩いて約5分",
+"line": "パンダ焼き",
+"price": "枝豆あん200円",
+"hours": "9:00〜16:00ごろ（売り切れまで） 休み：平日に定休あり",
+"url": "https://niigata-kankou.or.jp/spot/10177",
+"map": "https://www.google.com/maps/search/?api=1&query=%E5%88%86%E6%B0%B4%E5%A0%82%E8%8F%93%E5%AD%90%E8%88%97%20%E5%BC%A5%E5%BD%A6%E6%9D%91%E5%BC%A5%E5%BD%A61041-1",
+"auto": true,
+"area": "弥彦"
+},
+{
+"id": "enmusu",
+"kind": "eat",
+"name": "新潟おにぎり 笑ん結",
+"addr": "CoCoLo新潟 2階WEST",
+"access": "新潟駅の中",
+"line": "コシヒカリのおにぎり",
+"price": "塩205円／紅鮭335円／筋子443円",
+"hours": "7:00〜20:30 休み：駅ビルの休館日",
+"url": "https://www.onigiri-enmusu.com/shop",
+"map": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E6%BD%9F%E3%81%8A%E3%81%AB%E3%81%8E%E3%82%8A%20%E7%AC%91%E3%82%93%E7%B5%90%20CoCoLo%E6%96%B0%E6%BD%9F%202%E9%9A%8EWEST",
+"img": "n8.jpg",
+"auto": true
+},
+{
+"id": "jun",
+"kind": "eat",
+"name": "燕三条らーめん 酒麺亭潤 CoCoLo新潟店",
+"addr": "CoCoLo新潟 2階EAST",
+"access": "新潟駅の中",
+"line": "背脂ラーメン",
+"price": "中華そば960円ほど",
+"hours": "11:00〜23:00（注文22:30まで） 休み：駅ビルの休館日",
+"book": "予定のない夜の「もう1杯」にも",
+"url": "https://jenic.jp/cocolo/shop/detail.php?sc_name=niigata&id=1223",
+"map": "https://www.google.com/maps/search/?api=1&query=%E7%87%95%E4%B8%89%E6%9D%A1%E3%82%89%E3%83%BC%E3%82%81%E3%82%93%20%E9%85%92%E9%BA%BA%E4%BA%AD%E6%BD%A4%20CoCoLo%E6%96%B0%E6%BD%9F%E5%BA%97%20CoCoLo%E6%96%B0%E6%BD%9F%202%E9%9A%8EEAST",
+"img": "n10.jpg",
+"auto": true
+},
+{
+"id": "sankichi",
+"kind": "eat",
+"name": "三吉屋 西堀本店",
+"addr": "中央区西堀通5-829",
+"access": "古町のバス停から歩いて数分",
+"line": "あっさり醤油ラーメン",
+"price": "1杯1,000円ほどの見込み",
+"hours": "11:00〜16:00 休み：火曜",
+"url": "https://niigatacity-ramen.jp/ramen/sankichiya-nishibori/",
+"map": "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E5%90%89%E5%B1%8B%20%E8%A5%BF%E5%A0%80%E6%9C%AC%E5%BA%97%20%E4%B8%AD%E5%A4%AE%E5%8C%BA%E8%A5%BF%E5%A0%80%E9%80%9A5-829",
+"auto": true
+},
+{
+"id": "taro",
+"kind": "eat",
+"name": "とんかつ太郎 古町本店",
+"addr": "中央区古町通6番町973",
+"access": "古町のバス停から歩いて約3分",
+"line": "元祖のタレかつ丼",
+"price": "かつ丼1,700円／特製2,380円",
+"hours": "11:30〜14:30（売り切れ次第終了） 休み：水曜・木曜",
+"book": "昼は行列。売り切れもあります",
+"url": "https://tonkatsutaro.com/company.html",
+"map": "https://www.google.com/maps/search/?api=1&query=%E3%81%A8%E3%82%93%E3%81%8B%E3%81%A4%E5%A4%AA%E9%83%8E%20%E5%8F%A4%E7%94%BA%E6%9C%AC%E5%BA%97%20%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8F%A4%E7%94%BA%E9%80%9A6%E7%95%AA%E7%94%BA973",
+"img": "n14.jpg",
+"auto": true
+},
+{
+"id": "lion",
+"kind": "eat",
+"name": "スカイバー リオンドール",
+"addr": "新潟市中央区万代5-11-20 ANAクラウンプラザホテル新潟16階",
+"access": "新潟駅万代口から徒歩約7分",
+"line": "ANAクラウンプラザホテル新潟16階。カウンターからも夜景が見えます。越後薬草のジンを使った「Liond’or 1830」は、泡を弾くと香りが広がる一杯。",
+"price": "1人1杯、各1,500円で試算。全席禁煙",
+"hours": "日曜 17:00〜22:30（注文22:00まで） 休み：1/10は通常営業の予定。貸切・空席は要確認",
+"book": "営業・空席は当日の状況を確認。",
+"url": "https://www.anacrowneplaza-niigata.jp/restaurant/liondor",
+"map": "https://www.google.com/maps/search/?api=1&query=%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%90%E3%83%BC%20%E3%83%AA%E3%82%AA%E3%83%B3%E3%83%89%E3%83%BC%E3%83%AB%20%E6%96%B0%E6%BD%9F%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E4%B8%87%E4%BB%A35-11-20%20ANA%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%97%E3%83%A9%E3%82%B6%E3%83%9B%E3%83%86%E3%83%AB%E6%96%B0%E6%BD%9F16%E9%9A%8E",
+"auto": true,
+"tag": "バー",
+"area": "新潟市"
+},
+{
+"id": "marukou",
+"kind": "eat",
+"name": "Bar Marukou",
+"addr": "新潟市中央区東大通1-5-10 松原第1ビルディング2階",
+"access": "新潟駅万代口から徒歩約5分",
+"line": "メニューを置かないオーセンティックバー。甘さや飲みたい香りを伝えて、ゆっくり2杯。",
+"price": "席料1,000円。1人2杯で約3,500円、席料込みの目安",
+"hours": "通常 18:00〜翌1:00（土曜は24:00まで） 休み：日祝休み。連休は原則最終日のみ休み。1/10は要確認",
+"book": "営業・空席は当日の状況を確認。",
+"url": "https://barmarukou.com/hours-location/",
+"map": "https://www.google.com/maps/search/?api=1&query=Bar%20Marukou%20%E6%96%B0%E6%BD%9F%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%9D%B1%E5%A4%A7%E9%80%9A1-5-10%20%E6%9D%BE%E5%8E%9F%E7%AC%AC1%E3%83%93%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B02%E9%9A%8E",
+"auto": true,
+"tag": "バー",
+"area": "新潟市"
+},
+{
+"id": "oneshot",
+"kind": "eat",
+"name": "日本酒BAR ONE SHOT",
+"addr": "新潟市中央区弁天3-2-23 八幡ビル",
+"access": "新潟駅万代口から徒歩約5分",
+"line": "そばの後は弁天の路地へ。カウンターで、新潟の地酒3種類の飲み比べを1人1セット。日本酒カクテルも選べます。",
+"price": "飲み比べ1,200円〜と席料500円で1人1,700円〜",
+"hours": "日曜 15:00〜24:00（注文23:00まで） 休み：水曜",
+"book": "営業・空席は当日の状況を確認。",
+"url": "https://www.hotpepper.jp/strJ004005513/",
+"map": "https://www.google.com/maps/search/?api=1&query=%E6%97%A5%E6%9C%AC%E9%85%92BAR%20ONE%20SHOT%20%E6%96%B0%E6%BD%9F%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%BC%81%E5%A4%A93-2-23%20%E5%85%AB%E5%B9%A1%E3%83%93%E3%83%AB",
+"auto": true,
+"tag": "バー",
+"area": "新潟市"
+},
+{
+"id": "mars",
+"kind": "eat",
+"name": "MARS（マルス）",
+"addr": "新潟市中央区春日町11-10",
+"access": "新潟駅万代口から徒歩約10分",
+"line": "ジャズが流れる小さなバー。ウイスキーと葉巻を楽しめます。全席喫煙可なので、2人とも煙が気にならない日に。",
+"price": "1人4,000円を仮置き。席料900円込み、葉巻代は別",
+"hours": "営業日の目安 18:00〜翌1:00 休み：日曜休みと不定休の両方の掲載あり。1/10の営業と葉巻の用意は事前に確認",
+"book": "営業・空席は当日の状況を確認。",
+"url": "https://www.hotpepper.jp/strJ000927813/",
+"map": "https://www.google.com/maps/search/?api=1&query=MARS%EF%BC%88%E3%83%9E%E3%83%AB%E3%82%B9%EF%BC%89%20%E6%96%B0%E6%BD%9F%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%98%A5%E6%97%A5%E7%94%BA11-10",
+"auto": true,
+"tag": "バー",
+"area": "新潟市"
+},
+{
+"id": "dish-sushi",
+"kind": "dish",
+"name": "冬の寿司",
+"line": "南蛮えび、寒ブリ、地魚。寒ブリは1月が旬",
+"img": "n13.jpg",
+"state": "go",
+"body": [
+[
+"食べられる店",
+"せかい鮨"
+]
+]
+},
+{
+"id": "dish-sake",
+"kind": "dish",
+"name": "新潟の日本酒",
+"line": "すっきりした辛口が多い。少しずつ飲み比べ",
+"state": "go",
+"body": [
+[
+"食べられる店",
+"越後一会 十郎、ぽんしゅ館 新潟驛店"
+]
+]
+},
+{
+"id": "dish-hegi",
+"kind": "dish",
+"name": "へぎそば",
+"line": "布海苔でつないだ、つるりとしたそば",
+"img": "n5.jpg",
+"state": "go",
+"body": [
+[
+"食べられる店",
+"長岡小嶋屋 新潟駅前店、須坂屋そば 新潟駅前店"
+]
+]
+},
+{
+"id": "dish-tare",
+"kind": "dish",
+"name": "タレかつ丼",
+"line": "古町の屋台から広まった味。揚げたての薄いカツを甘辛い醤油ダレにくぐらせてご飯にのせます",
+"img": "n14.jpg",
+"state": "go",
+"body": [
+[
+"食べられる店",
+"とんかつ太郎 古町本店、長岡小嶋屋 新潟駅前店、須坂屋そば 新潟駅前店"
+]
+]
+},
+{
+"id": "dish-noppe",
+"kind": "dish",
+"name": "のっぺ",
+"line": "里芋と根菜のとろみのある煮物",
+"state": "go",
+"body": [
+[
+"食べられる店",
+"須坂屋そば 新潟駅前店"
+]
+]
+},
+{
+"id": "dish-aburaage",
+"kind": "dish",
+"name": "栃尾の油揚げ",
+"line": "厚さ3cmほど。香ばしく焼いてねぎと",
+"img": "n2.jpg",
+"state": "go",
+"body": [
+[
+"食べられる店",
+"越後一会 十郎、須坂屋そば 新潟駅前店"
+]
+]
+},
+{
+"id": "dish-curry",
+"kind": "dish",
+"name": "バスセンターのカレー",
+"line": "黄色い、昔ながらの立ち食いカレー",
+"img": "n3.jpg",
+"state": "go",
+"body": [
+[
+"食べられる店",
+"名物 万代そば"
+]
+]
+},
+{
+"id": "dish-ikamenchi",
+"kind": "dish",
+"name": "弥彦のイカメンチ",
+"line": "イカのうまみが詰まった揚げ物",
+"state": "go",
+"body": [
+[
+"食べられる店",
+"割烹お食事 吉田屋"
+]
+]
+},
+{
+"id": "dish-aburidon",
+"kind": "dish",
+"name": "のどぐろ炙り丼",
+"line": "厚切りの身を炙って、脂の甘みを酢飯と一緒に",
+"state": "go",
+"body": [
+[
+"食べられる店",
+"せかい鮨"
+]
+]
+},
+{
+"id": "dish-nodoguro",
+"kind": "dish",
+"name": "のどぐろ",
+"line": "焼きたての皮は香ばしく、身はふっくら",
+"img": "n7.jpg",
+"state": "go",
+"body": [
+[
+"食べられる店",
+"炉端割烹 炭なじ、越後一会 十郎"
+]
+]
+},
+{
+"id": "dish-wappa",
+"kind": "dish",
+"name": "わっぱ飯",
+"line": "杉の器で蒸した、鮭やいくらのご飯",
+"state": "go",
+"body": [
+[
+"食べられる店",
+"わっぱ飯 田舎家 古町本店"
+]
+]
+},
+{
+"id": "dish-italian",
+"kind": "dish",
+"name": "イタリアン",
+"line": "焼きそばにトマト味のソース",
+"state": "go",
+"body": [
+[
+"食べられる店",
+"みかづき 万代店"
+]
+]
+},
+{
+"id": "dish-onigiri",
+"kind": "dish",
+"name": "コシヒカリのおにぎり",
+"line": "米どころの握りたて",
+"img": "n8.jpg",
+"state": "go",
+"body": [
+[
+"食べられる店",
+"新潟おにぎり 笑ん結、おにぎりの寿屋"
+]
+]
+},
+{
+"id": "dish-ramen",
+"kind": "dish",
+"name": "新潟のラーメン",
+"line": "背脂の燕三条と、あっさり醤油が二大名物",
+"img": "n10.jpg",
+"state": "go",
+"body": [
+[
+"食べられる店",
+"三吉屋 西堀本店、燕三条らーめん 酒麺亭潤 CoCoLo新潟店"
+]
+]
+},
+{
+"id": "dish-panda",
+"kind": "dish",
+"name": "パンダ焼き",
+"line": "枝豆あん入りの、弥彦のおやつ",
+"state": "go",
+"body": [
+[
+"食べられる店",
+"分水堂菓子舗"
+]
+]
+},
+{
+"kind": "buy",
+"name": "笹団子",
+"local": "田中屋本店・新潟森林農園",
+"line": "よもぎ団子を笹で包んだ新潟の定番。日持ちが短いので帰りに近い日に。",
+"access": "CoCoLo新潟",
+"area": "まず選ぶなら",
+"state": "go",
+"id": "p41294b0f"
+},
+{
+"kind": "buy",
+"name": "さけ茶漬",
+"local": "加島屋",
+"line": "キングサーモンをほぐした瓶詰め。ごはんにもおにぎりにも。",
+"access": "CoCoLo新潟",
+"area": "まず選ぶなら",
+"state": "go",
+"id": "pd201e137"
+},
+{
+"kind": "buy",
+"name": "万代太鼓",
+"local": "大阪屋",
+"line": "クリームを包んだ小さなバウムクーヘン。職場や友人に配りやすい個包装。",
+"access": "CoCoLo新潟 2階 EAST SIDE",
+"area": "まず選ぶなら",
+"state": "go",
+"id": "pc36f951f"
+},
+{
+"kind": "buy",
+"name": "クラフト ルマンド",
+"local": "Un BOURBON（アン・ブルボン）",
+"line": "二度焼きした専門店だけのルマンド。",
+"access": "CoCoLo新潟",
+"area": "ここならではの品",
+"state": "go",
+"id": "p95568a26"
+},
+{
+"kind": "buy",
+"name": "ハッピーターン 佐渡バター風味",
+"local": "HAPPY SHOP",
+"line": "新潟の限定品。夕方には売り切れることも。",
+"access": "CoCoLo新潟",
+"area": "ここならではの品",
+"state": "go",
+"id": "p86a00e2a"
+},
+{
+"kind": "buy",
+"name": "玉兎",
+"local": "糸屋",
+"line": "うさぎの形の落雁。弥彦神社の言い伝えにちなんだ菓子。",
+"access": "弥彦の門前",
+"area": "ここならではの品",
+"state": "go",
+"when": {
+"pat": [
+"yahiko"
+]
+},
+"id": "pa036fccf"
+},
+{
+"kind": "buy",
+"name": "新潟の日本酒",
+"local": "ぽんしゅ館・久保田 NIIGATA・吉乃川",
+"line": "飲み比べて気に入った1本を。吉乃川は量り売りもあります。",
+"access": "CoCoLo新潟",
+"area": "お酒とごはんのお供",
+"state": "go",
+"id": "p5e53f2d9"
+},
+{
+"kind": "buy",
+"name": "さけの焼漬",
+"local": "小川屋",
+"line": "焼いた鮭を醤油だれに漬けた郷土料理。瓶詰めもあります。",
+"access": "CoCoLo新潟",
+"area": "お酒とごはんのお供",
+"state": "go",
+"id": "p21e929f1"
+},
+{
+"kind": "buy",
+"name": "魚沼米 3種セット",
+"local": "越後米蔵商店",
+"line": "コシヒカリや新之助の食べ比べ。新潟店の限定品。",
+"access": "CoCoLo新潟",
+"area": "お酒とごはんのお供",
+"state": "go",
+"id": "p4a8d459f"
+},
+{
+"kind": "buy",
+"name": "新潟限定ばかうけ",
+"local": "ばかうけSTATION 新潟せんべい王国",
+"line": "駅で米菓やグッズを買えます。絵描き体験は北区の施設で。",
+"access": "CoCoLo新潟 2階 EAST SIDE",
+"area": "新潟駅の米菓",
+"state": "go",
+"id": "pff49dcf8"
+},
+{
+"id": "apa",
+"kind": "stay",
+"name": "アパホテル＆リゾート 新潟駅前大通",
+"line": "2泊・ダブル・食事なし。15:00から入室、10:00までに退室。新潟駅の万代口から歩いて約7分",
+"map": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%83%91%E3%83%9B%E3%83%86%E3%83%AB%EF%BC%86%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88%20%E6%96%B0%E6%BD%9F%E9%A7%85%E5%89%8D%E5%A4%A7%E9%80%9A",
+"state": "go"
+}
+],
+"money": [
+{
+"title": "往路・どこかにビューーン！ 追加分",
+"yen": 0,
+"state": "plan",
+"cat": "移動",
+"date": "2027-01-09",
+"id": "m56e35c9e"
+},
+{
+"title": "タクシー ホテル→せかい鮨",
+"yen": 1200,
+"state": "plan",
+"cat": "食事",
+"date": "2027-01-09",
+"id": "m0c060099"
+},
+{
+"title": "せかい鮨「極み」＋炙り丼",
+"yen": 8470,
+"state": "plan",
+"cat": "食事",
+"date": "2027-01-09",
+"id": "m9309c24b"
+},
+{
+"title": "タクシー せかい鮨→旧齋藤家別邸",
+"yen": 2200,
+"state": "plan",
+"cat": "観光",
+"when": {
+"senbei": [
+"shop"
+]
+},
+"date": "2027-01-09",
+"id": "mfca62e40"
+},
+{
+"title": "旧齋藤家別邸",
+"yen": 600,
+"note": "公表",
+"state": "plan",
+"cat": "観光",
+"when": {
+"senbei": [
+"shop"
+]
+},
+"date": "2027-01-09",
+"id": "mbf248675"
+},
+{
+"title": "観光循環バス",
+"yen": 520,
+"note": "公表",
+"state": "plan",
+"cat": "移動",
+"when": {
+"senbei": [
+"shop"
+]
+},
+"date": "2027-01-09",
+"id": "m7bbfdf64"
+},
+{
+"title": "タクシー せかい鮨 → 新潟駅",
+"yen": 1200,
+"state": "plan",
+"cat": "食事",
+"when": {
+"senbei": [
+"visit"
+]
+},
+"date": "2027-01-09",
+"id": "ma0d971e2"
+},
+{
+"title": "新潟駅 → 濁川中学前 2人分",
+"yen": 1000,
+"state": "plan",
+"cat": "移動",
+"when": {
+"senbei": [
+"visit"
+]
+},
+"date": "2027-01-09",
+"id": "m389e009f"
+},
+{
+"title": "絵描きせんべいと味付け 2人分",
+"yen": 5000,
+"state": "plan",
+"cat": "その他",
+"when": {
+"senbei": [
+"visit"
+]
+},
+"date": "2027-01-09",
+"id": "m45f312aa"
+},
+{
+"title": "濁川中学前 → 新潟駅 2人分",
+"yen": 1000,
+"state": "plan",
+"cat": "移動",
+"when": {
+"senbei": [
+"visit"
+]
+},
+"date": "2027-01-09",
+"id": "m621ed350"
+},
+{
+"title": "十郎の夕食と地酒",
+"yen": 16000,
+"state": "plan",
+"cat": "食事",
+"when": {
+"dinner": [
+"juro"
+]
+},
+"date": "2027-01-09",
+"id": "mfd5aff45"
+},
+{
+"title": "タクシー 炭なじ往復",
+"yen": 3600,
+"state": "plan",
+"cat": "移動",
+"when": {
+"dinner": [
+"suminaji"
+]
+},
+"date": "2027-01-09",
+"id": "m44b3b267"
+},
+{
+"title": "炭なじのコース",
+"yen": 35200,
+"note": "公表",
+"state": "plan",
+"cat": "食事",
+"when": {
+"dinner": [
+"suminaji"
+]
+},
+"date": "2027-01-09",
+"id": "m11577200"
+},
+{
+"title": "ミニカレー 500円 × 2",
+"yen": 1000,
+"state": "plan",
+"cat": "食事",
+"when": {
+"pat": [
+"yahiko"
+]
+},
+"date": "2027-01-10",
+"id": "m257d843f"
+},
+{
+"title": "ミニカレー 500円 × 2",
+"yen": 1000,
+"state": "plan",
+"cat": "食事",
+"when": {
+"pat": [
+"city"
+]
+},
+"date": "2027-01-10",
+"id": "m257d843f-2"
+},
+{
+"title": "JR 新潟〜弥彦 往復",
+"yen": 3240,
+"state": "plan",
+"cat": "移動",
+"when": {
+"pat": [
+"yahiko"
+]
+},
+"date": "2027-01-10",
+"id": "ma2f5ca0e"
+},
+{
+"title": "ロープウェイ",
+"yen": 3000,
+"note": "公表",
+"state": "plan",
+"cat": "観光",
+"when": {
+"pat": [
+"yahiko"
+]
+},
+"date": "2027-01-10",
+"id": "me7e53523"
+},
+{
+"title": "弥彦で軽食・飲み物",
+"yen": 2500,
+"state": "plan",
+"cat": "食事",
+"when": {
+"pat": [
+"yahiko"
+]
+},
+"date": "2027-01-10",
+"id": "m7adb0544"
+},
+{
+"title": "駅 → さくらの湯（1台）",
+"yen": 1500,
+"state": "plan",
+"cat": "観光",
+"when": {
+"pat": [
+"yahiko"
+]
+},
+"date": "2027-01-10",
+"id": "m1acf7e71"
+},
+{
+"title": "入館・貸しタオル 2人分",
+"yen": 2400,
+"note": "公表",
+"state": "plan",
+"cat": "観光",
+"when": {
+"pat": [
+"yahiko"
+]
+},
+"date": "2027-01-10",
+"id": "m124d68cf"
+},
+{
+"title": "さくらの湯 → 駅（1台）",
+"yen": 1500,
+"state": "plan",
+"cat": "観光",
+"when": {
+"pat": [
+"yahiko"
+]
+},
+"date": "2027-01-10",
+"id": "m0b9018b3"
+},
+{
+"title": "タクシー・白山神社まで（1台）",
+"yen": 1600,
+"state": "plan",
+"cat": "移動",
+"when": {
+"pat": [
+"city"
+]
+},
+"date": "2027-01-10",
+"id": "m640dfa7c"
+},
+{
+"title": "糀甘酒 2人分",
+"yen": 1200,
+"state": "plan",
+"cat": "食事",
+"when": {
+"pat": [
+"city"
+]
+},
+"date": "2027-01-10",
+"id": "m9f816c41"
+},
+{
+"title": "かつ丼 1,700円 × 2",
+"yen": 3400,
+"state": "plan",
+"cat": "食事",
+"when": {
+"pat": [
+"city"
+]
+},
+"date": "2027-01-10",
+"id": "m50cb8d0e"
+},
+{
+"title": "新春神楽 1,000円 × 2人",
+"yen": 2000,
+"note": "公表",
+"state": "plan",
+"cat": "その他",
+"when": {
+"afternoon": [
+"kagura"
+],
+"pat": [
+"city"
+]
+},
+"date": "2027-01-10",
+"id": "m3b5ba88c"
+},
+{
+"title": "旧齋藤家別邸・入館と抹茶 2人分",
+"yen": 2000,
+"note": "公表",
+"state": "plan",
+"cat": "観光",
+"when": {
+"afternoon": [
+"walk"
+],
+"senbei": [
+"visit"
+],
+"pat": [
+"city"
+]
+},
+"date": "2027-01-10",
+"id": "mdface9a9"
+},
+{
+"title": "タクシー・峰村醸造まで（1台）",
+"yen": 2500,
+"state": "plan",
+"cat": "移動",
+"when": {
+"afternoon": [
+"kagura"
+],
+"pat": [
+"city"
+]
+},
+"date": "2027-01-10",
+"id": "me84b35db"
+},
+{
+"title": "タクシー・峰村醸造まで（1台）",
+"yen": 2500,
+"state": "plan",
+"cat": "移動",
+"when": {
+"afternoon": [
+"walk"
+],
+"senbei": [
+"visit"
+],
+"pat": [
+"city"
+]
+},
+"date": "2027-01-10",
+"id": "me84b35db-2"
+},
+{
+"title": "タクシー・沼垂テラス商店街まで（1台）",
+"yen": 2200,
+"state": "plan",
+"cat": "移動",
+"when": {
+"afternoon": [
+"walk"
+],
+"senbei": [
+"shop"
+],
+"pat": [
+"city"
+]
+},
+"date": "2027-01-10",
+"id": "m5b8b1828"
+},
+{
+"title": "酒蔵見学 200円 × 2人",
+"yen": 400,
+"note": "公表",
+"state": "plan",
+"cat": "その他",
+"when": {
+"pat": [
+"city"
+]
+},
+"date": "2027-01-10",
+"id": "m0fb26c23"
+},
+{
+"title": "プレミアム試飲 1,500円 × 2人",
+"yen": 3000,
+"note": "公表",
+"state": "plan",
+"cat": "その他",
+"when": {
+"taste": [
+"premium"
+],
+"pat": [
+"city"
+]
+},
+"date": "2027-01-10",
+"id": "mbe462444"
+},
+{
+"title": "タクシー・新潟駅まで（1台）",
+"yen": 1000,
+"state": "plan",
+"cat": "移動",
+"when": {
+"mon": [
+"early"
+],
+"pat": [
+"city"
+]
+},
+"date": "2027-01-10",
+"id": "m084db84e"
+},
+{
+"title": "タクシー・ホテルまで（1台）",
+"yen": 1300,
+"state": "plan",
+"cat": "宿",
+"when": {
+"mon": [
+"long"
+],
+"pat": [
+"city"
+]
+},
+"date": "2027-01-10",
+"id": "mcc1b2c18"
+},
+{
+"title": "長岡小嶋屋 へぎそば2人前と上天ぷら＋タレかつ丼1つ",
+"yen": 5020,
+"state": "plan",
+"cat": "食事",
+"when": {
+"soba": [
+"kojimaya"
+],
+"bar": [
+"none"
+],
+"mon": [
+"early"
+],
+"pat": [
+"yahiko"
+]
+},
+"date": "2027-01-10",
+"id": "m91e7ea47"
+},
+{
+"title": "へぎそば中・のっぺ・お通し2人分＋タレかつ丼1つ",
+"yen": 4240,
+"state": "plan",
+"cat": "食事",
+"when": {
+"soba": [
+"suzakaya"
+],
+"bar": [
+"none"
+],
+"mon": [
+"early"
+],
+"pat": [
+"yahiko"
+]
+},
+"date": "2027-01-10",
+"id": "mf81a2384"
+},
+{
+"title": "地酒・追加料理の目安",
+"yen": 2000,
+"state": "plan",
+"cat": "食事",
+"when": {
+"bar": [
+"none"
+]
+},
+"date": "2027-01-10",
+"id": "m602f722e"
+},
+{
+"title": "リオンドール カクテル2杯",
+"yen": 3000,
+"state": "plan",
+"cat": "食事",
+"when": {
+"bar": [
+"lion"
+],
+"pat": [
+"city"
+]
+},
+"date": "2027-01-10",
+"id": "m16018583"
+},
+{
+"title": "リオンドール カクテル2杯",
+"yen": 3000,
+"state": "plan",
+"cat": "食事",
+"when": {
+"bar": [
+"lion"
+],
+"pat": [
+"yahiko"
+],
+"mon": [
+"long"
+]
+},
+"date": "2027-01-10",
+"id": "m16018583-2"
+},
+{
+"title": "リオンドール カクテル2杯",
+"yen": 3000,
+"state": "plan",
+"cat": "食事",
+"when": {
+"bar": [
+"lion"
+],
+"pat": [
+"yahiko"
+],
+"mon": [
+"early"
+]
+},
+"date": "2027-01-10",
+"id": "m16018583-3"
+},
+{
+"title": "Bar Marukou 各2杯・席料",
+"yen": 7000,
+"state": "plan",
+"cat": "食事",
+"when": {
+"bar": [
+"marukou"
+],
+"pat": [
+"city"
+]
+},
+"date": "2027-01-10",
+"id": "m8a78f5c6"
+},
+{
+"title": "Bar Marukou 各2杯・席料",
+"yen": 7000,
+"state": "plan",
+"cat": "食事",
+"when": {
+"bar": [
+"marukou"
+],
+"pat": [
+"yahiko"
+],
+"mon": [
+"long"
+]
+},
+"date": "2027-01-10",
+"id": "m8a78f5c6-2"
+},
+{
+"title": "Bar Marukou 各2杯・席料",
+"yen": 7000,
+"state": "plan",
+"cat": "食事",
+"when": {
+"bar": [
+"marukou"
+],
+"pat": [
+"yahiko"
+],
+"mon": [
+"early"
+]
+},
+"date": "2027-01-10",
+"id": "m8a78f5c6-3"
+},
+{
+"title": "ONE SHOT 飲み比べ2セット・席料（最低額）",
+"yen": 3400,
+"state": "plan",
+"cat": "食事",
+"when": {
+"bar": [
+"oneshot"
+],
+"pat": [
+"city"
+]
+},
+"date": "2027-01-10",
+"id": "m6cd480c8"
+},
+{
+"title": "ONE SHOT 飲み比べ2セット・席料（最低額）",
+"yen": 3400,
+"state": "plan",
+"cat": "食事",
+"when": {
+"bar": [
+"oneshot"
+],
+"pat": [
+"yahiko"
+],
+"mon": [
+"long"
+]
+},
+"date": "2027-01-10",
+"id": "m6cd480c8-2"
+},
+{
+"title": "ONE SHOT 飲み比べ2セット・席料（最低額）",
+"yen": 3400,
+"state": "plan",
+"cat": "食事",
+"when": {
+"bar": [
+"oneshot"
+],
+"pat": [
+"yahiko"
+],
+"mon": [
+"early"
+]
+},
+"date": "2027-01-10",
+"id": "m6cd480c8-3"
+},
+{
+"title": "MARS 飲み物・席料（葉巻別）",
+"yen": 8000,
+"state": "plan",
+"cat": "食事",
+"when": {
+"bar": [
+"mars"
+],
+"pat": [
+"city"
+]
+},
+"date": "2027-01-10",
+"id": "m675b9853"
+},
+{
+"title": "MARS 飲み物・席料（葉巻別）",
+"yen": 8000,
+"state": "plan",
+"cat": "食事",
+"when": {
+"bar": [
+"mars"
+],
+"pat": [
+"yahiko"
+],
+"mon": [
+"long"
+]
+},
+"date": "2027-01-10",
+"id": "m675b9853-2"
+},
+{
+"title": "MARS 飲み物・席料（葉巻別）",
+"yen": 8000,
+"state": "plan",
+"cat": "食事",
+"when": {
+"bar": [
+"mars"
+],
+"pat": [
+"yahiko"
+],
+"mon": [
+"early"
+]
+},
+"date": "2027-01-10",
+"id": "m675b9853-3"
+},
+{
+"title": "長岡小嶋屋 へぎそば1,078円 × 2＋タレかつ丼1つ",
+"yen": 3216,
+"state": "plan",
+"cat": "食事",
+"when": {
+"soba": [
+"kojimaya"
+],
+"bar": [
+"lion",
+"marukou",
+"oneshot",
+"mars"
+],
+"mon": [
+"early"
+],
+"pat": [
+"yahiko"
+]
+},
+"date": "2027-01-10",
+"id": "m22429aad"
+},
+{
+"title": "須坂屋 へぎそば小・のっぺ・お通し2人分＋タレかつ丼1つ",
+"yen": 3040,
+"state": "plan",
+"cat": "食事",
+"when": {
+"soba": [
+"suzakaya"
+],
+"bar": [
+"lion",
+"marukou",
+"oneshot",
+"mars"
+],
+"mon": [
+"early"
+],
+"pat": [
+"yahiko"
+]
+},
+"date": "2027-01-10",
+"id": "m1196203c"
+},
+{
+"title": "長岡小嶋屋 へぎそば2人前と上天ぷら",
+"yen": 3960,
+"note": "公表",
+"state": "plan",
+"cat": "食事",
+"when": {
+"soba": [
+"kojimaya"
+],
+"bar": [
+"none"
+],
+"pat": [
+"city"
+]
+},
+"date": "2027-01-10",
+"id": "mef6c49d7"
+},
+{
+"title": "長岡小嶋屋 へぎそば2人前と上天ぷら",
+"yen": 3960,
+"note": "公表",
+"state": "plan",
+"cat": "食事",
+"when": {
+"soba": [
+"kojimaya"
+],
+"bar": [
+"none"
+],
+"mon": [
+"long"
+],
+"pat": [
+"yahiko"
+]
+},
+"date": "2027-01-10",
+"id": "mef6c49d7-2"
+},
+{
+"title": "へぎそば中・のっぺ・お通し2人分",
+"yen": 3290,
+"state": "plan",
+"cat": "食事",
+"when": {
+"soba": [
+"suzakaya"
+],
+"bar": [
+"none"
+],
+"pat": [
+"city"
+]
+},
+"date": "2027-01-10",
+"id": "mea830f63"
+},
+{
+"title": "へぎそば中・のっぺ・お通し2人分",
+"yen": 3290,
+"state": "plan",
+"cat": "食事",
+"when": {
+"soba": [
+"suzakaya"
+],
+"bar": [
+"none"
+],
+"mon": [
+"long"
+],
+"pat": [
+"yahiko"
+]
+},
+"date": "2027-01-10",
+"id": "mea830f63-2"
+},
+{
+"title": "長岡小嶋屋 へぎそば1,078円 × 2",
+"yen": 2156,
+"state": "plan",
+"cat": "食事",
+"when": {
+"soba": [
+"kojimaya"
+],
+"bar": [
+"lion",
+"marukou",
+"oneshot",
+"mars"
+],
+"pat": [
+"city"
+]
+},
+"date": "2027-01-10",
+"id": "m7ef6508f"
+},
+{
+"title": "長岡小嶋屋 へぎそば1,078円 × 2",
+"yen": 2156,
+"state": "plan",
+"cat": "食事",
+"when": {
+"soba": [
+"kojimaya"
+],
+"bar": [
+"lion",
+"marukou",
+"oneshot",
+"mars"
+],
+"mon": [
+"long"
+],
+"pat": [
+"yahiko"
+]
+},
+"date": "2027-01-10",
+"id": "m7ef6508f-2"
+},
+{
+"title": "須坂屋 へぎそば小・のっぺ・お通し2人分",
+"yen": 2090,
+"state": "plan",
+"cat": "食事",
+"when": {
+"soba": [
+"suzakaya"
+],
+"bar": [
+"lion",
+"marukou",
+"oneshot",
+"mars"
+],
+"pat": [
+"city"
+]
+},
+"date": "2027-01-10",
+"id": "m218546d7"
+},
+{
+"title": "須坂屋 へぎそば小・のっぺ・お通し2人分",
+"yen": 2090,
+"state": "plan",
+"cat": "食事",
+"when": {
+"soba": [
+"suzakaya"
+],
+"bar": [
+"lion",
+"marukou",
+"oneshot",
+"mars"
+],
+"mon": [
+"long"
+],
+"pat": [
+"yahiko"
+]
+},
+"date": "2027-01-10",
+"id": "m218546d7-2"
+},
+{
+"title": "おにぎり",
+"yen": 1200,
+"state": "plan",
+"cat": "食事",
+"when": {
+"mon": [
+"early"
+]
+},
+"date": "2027-01-11",
+"id": "mfc0fe13f"
+},
+{
+"title": "おにぎり",
+"yen": 1200,
+"state": "plan",
+"cat": "食事",
+"when": {
+"mon": [
+"long"
+]
+},
+"date": "2027-01-11",
+"id": "mfc0fe13f-2"
+},
+{
+"title": "循環バス",
+"yen": 520,
+"note": "公表",
+"state": "plan",
+"cat": "移動",
+"when": {
+"mon": [
+"long"
+],
+"pat": [
+"yahiko"
+]
+},
+"date": "2027-01-11",
+"id": "m1a1cc35c"
+},
+{
+"title": "かつ丼 1,700円 × 2",
+"yen": 3400,
+"state": "plan",
+"cat": "食事",
+"when": {
+"mon": [
+"long"
+],
+"pat": [
+"yahiko"
+]
+},
+"date": "2027-01-11",
+"id": "m1c31aac4"
+},
+{
+"title": "三吉屋 2人分",
+"yen": 2000,
+"state": "plan",
+"cat": "食事",
+"when": {
+"mon": [
+"long"
+],
+"pat": [
+"city"
+]
+},
+"date": "2027-01-11",
+"id": "m92d0bc05"
+},
+{
+"title": "バス",
+"yen": 520,
+"state": "plan",
+"cat": "移動",
+"when": {
+"mon": [
+"long"
+]
+},
+"date": "2027-01-11",
+"id": "mec239812"
+},
+{
+"title": "帰りの自由席特急券 4,510円 × 2人",
+"yen": 9020,
+"state": "plan",
+"cat": "移動",
+"when": {
+"mon": [
+"long"
+]
+},
+"date": "2027-01-11",
+"id": "md9c7345c"
+},
+{
+"title": "アパホテル 2泊",
+"yen": 15399,
+"state": "paid",
+"cat": "宿",
+"note": "支払い済み",
+"id": "maa88f699"
+}
+],
+"todos": [
+{
+"id": "rail27",
+"title": "必要な切符をJRに確認する",
+"note": "行きは追加0円で試算。早い列車の利用条件と、月曜午後に帰る場合の特急券の買い方を確認。"
+},
+{
+"id": "agreeCity",
+"title": "2人で日程・帰りの時刻・予算を相談する",
+"note": "市内で神楽を見るなら早めに相談。お店・体験・配車は合意後に手配。"
+},
+{
+"id": "kagura10",
+"title": "砂丘館の神楽の空きを確認する",
+"note": "1/10 13:30、2名。先着20人。満席なら散策案に切り替える。",
+"when": {
+"pat": [
+"city"
+],
+"afternoon": [
+"kagura"
+]
+}
+},
+{
+"id": "brew10",
+"title": "今代司酒造の見学枠を確認する",
+"note": "15:30の最終回。見学後の試飲時間も確認。",
+"use": "imayo"
+},
+{
+"id": "taroCity10",
+"title": "とんかつ太郎の営業を確認する",
+"note": "1/10の昼営業と開店時刻を確認。",
+"when": {
+"pat": [
+"city"
+]
+}
+},
+{
+"id": "taroY11",
+"title": "とんかつ太郎の営業を確認する",
+"note": "1/11の祝日営業を確認。",
+"when": {
+"pat": [
+"yahiko"
+],
+"mon": [
+"long"
+]
+}
+},
+{
+"id": "ramen11",
+"title": "三吉屋の祝日営業を確認する",
+"note": "1/11のお昼。",
+"when": {
+"pat": [
+"city"
+],
+"mon": [
+"long"
+]
+}
+},
+{
+"id": "sekai27",
+"title": "せかい鮨に確認する",
+"note": "カウンターと「極み」1人前・のどぐろ炙り丼1杯の取り置きを相談。",
+"use": "sekai"
+},
+{
+"id": "sen27",
+"title": "王国の営業とバスの運行を確認する",
+"note": "個人は当日受付。雪や混雑時は新潟駅での購入に切り替える。",
+"when": {
+"senbei": [
+"visit"
+]
+}
+},
+{
+"id": "juro27",
+"title": "十郎に確認する",
+"note": "年末年始の営業と空席を電話で確認。",
+"use": "juro"
+},
+{
+"id": "suminaji27",
+"title": "炭なじに確認する",
+"note": "コース料金と取消条件を確認してから再相談。",
+"use": "suminaji"
+},
+{
+"id": "suzakaya27",
+"title": "須坂屋そば 新潟駅前店に確認する",
+"note": "ネット予約は店舗・日時・人数・料金・取消条件を見てから確定。",
+"use": "suzakaya"
+},
+{
+"id": "kojimaya27",
+"title": "長岡小嶋屋に確認する",
+"note": "席の予約可否を確認。",
+"use": "kojimaya"
+},
+{
+"id": "yoshidaya27",
+"title": "吉田屋に確認する",
+"note": "1/10の昼営業を確認。",
+"use": "yoshidaya"
+},
+{
+"id": "taxi27",
+"title": "弥彦で往復のタクシーを相談",
+"note": "弥彦駅14:05、さくらの湯15:35。料金と降雪時の取消条件も確認。",
+"when": {
+"pat": [
+"yahiko"
+]
+}
+},
+{
+"id": "snow27",
+"title": "前夜と朝に雪・風と運行状況を確認",
+"note": "雪や風に合わせて移動時間を調整。予約の変更が必要なら先に連絡を。"
+},
+{
+"id": "night10-lion",
+"title": "リオンドールの営業と空席を確認する",
+"note": "1/10は通常営業の予定。貸切・空席は要確認",
+"when": {
+"bar": [
+"lion"
+]
+}
+},
+{
+"id": "night10-marukou",
+"title": "Bar Marukouの営業と空席を確認する",
+"note": "日祝休み。連休は原則最終日のみ休み。1/10は要確認",
+"when": {
+"bar": [
+"marukou"
+]
+}
+},
+{
+"id": "night10-oneshot",
+"title": "ONE SHOTの営業と空席を確認する",
+"note": "水曜",
+"when": {
+"bar": [
+"oneshot"
+]
+}
+},
+{
+"id": "night10-mars",
+"title": "MARSの営業と空席を確認する",
+"note": "日曜休みと不定休の両方の掲載あり。1/10の営業と葉巻の用意は事前に確認",
+"when": {
+"bar": [
+"mars"
+]
+}
+},
+{
+"id": "pack0",
+"title": "滑りにくい靴（防水）",
+"pack": true
+},
+{
+"id": "pack1",
+"title": "手袋・マフラー・帽子",
+"pack": true
+},
+{
+"id": "pack2",
+"title": "フード付きの上着（風で傘が使いにくい）",
+"pack": true
+},
+{
+"id": "pack3",
+"title": "替えの靴下",
+"pack": true
+},
+{
+"id": "pack4",
+"title": "カイロ",
+"pack": true
+},
+{
+"id": "pack5",
+"title": "お土産用の袋",
+"pack": true
+}
+],
+"help": [],
+"choices": [
+{
+"id": "senbei",
+"label": "土曜午後の過ごし方",
+"note": "昼はせかい鮨、夕方はホテルへ。米菓は駅で買うか、郊外まで足を延ばして焼いてみるか。",
+"day": "2027-01-09",
+"opts": [
+{
+"id": "shop",
+"label": "駅で買うだけ",
+"note": "土曜は旧齋藤家別邸・市場・展望室へ。限定ばかうけは新潟駅でのお土産選びのときに。"
+},
+{
+"id": "visit",
+"label": "せんべい王国で体験",
+"note": "市内観光と入れ替え。超特大の絵描きせんべいを焼く案。2人で約4,880円増。"
+}
+]
+},
+{
+"id": "dinner",
+"label": "土曜の夕食",
+"note": "",
+"day": "2027-01-09",
+"opts": [
+{
+"id": "juro",
+"label": "越後一会 十郎",
+"note": "地魚と栃尾の油揚げ、地酒"
+},
+{
+"id": "suminaji",
+"label": "満席なら炭なじ",
+"note": "一尾ずつ原始焼き。2人で約22,800円増＋飲み物"
+}
+]
+},
+{
+"id": "pat",
+"label": "日曜の過ごし方",
+"note": "どちらも仮のプランです。行きたい方を選んで、日程と旅費を見比べてみよう。",
+"day": "2027-01-10",
+"opts": [
+{
+"id": "city",
+"label": "古町と酒蔵めぐり",
+"note": "とんかつ太郎のタレかつ丼、砂丘館の神楽、沼垂で日本酒の飲み比べ"
+},
+{
+"id": "yahiko",
+"label": "弥彦と温泉",
+"note": "彌彦神社とさくらの湯。晴れたら山頂へ"
+}
+]
+},
+{
+"id": "afternoon",
+"label": "昼食のあと",
+"note": "砂丘館は先着20人。空席を確認してから決めます。",
+"day": "2027-01-10",
+"opts": [
+{
+"id": "kagura",
+"label": "砂丘館で新春神楽",
+"note": "13:30開演・要予約。2人で2,000円"
+},
+{
+"id": "walk",
+"label": "予約なしで散策",
+"note": "土曜の行き先に合わせて、冬の庭か沼垂へ"
+}
+]
+},
+{
+"id": "taste",
+"label": "酒蔵での試飲",
+"note": "15:30の見学は要予約。どちらも見学料2人分400円を含みます。",
+"day": "2027-01-10",
+"opts": [
+{
+"id": "premium",
+"label": "飲み比べ",
+"note": "10種類以上から少しずつ。2人で3,400円"
+},
+{
+"id": "free",
+"label": "季節の一杯",
+"note": "季節の日本酒と甘酒の無料試飲。2人で400円"
+}
+]
+},
+{
+"id": "soba",
+"label": "日曜の夕食",
+"note": "夕食は新潟駅の近くで。",
+"day": "2027-01-10",
+"opts": [
+{
+"id": "suzakaya",
+"label": "須坂屋そば",
+"note": "なめらかな喉ごしと鯖節の効いたつゆ。のっぺも一緒に"
+},
+{
+"id": "kojimaya",
+"label": "長岡小嶋屋",
+"note": "石臼挽きの風味と強いコシ。鰹の本枯れ節を使ったつゆ"
+}
+]
+},
+{
+"id": "bar",
+"label": "日曜の二軒目",
+"note": "バーを選ぶと、夕食は軽めで計算します。表示はバーのみの2人分の目安。どの店も未予約です。",
+"day": "2027-01-10",
+"opts": [
+{
+"id": "lion",
+"label": "夜景 ｜ リオンドール",
+"note": "ホテル16階。新潟のジンを使った一杯を窓辺で　3,000円"
+},
+{
+"id": "marukou",
+"label": "クラシック ｜ Bar Marukou",
+"note": "カウンター7席。好みを伝えて作ってもらう一杯　7,000円"
+},
+{
+"id": "oneshot",
+"label": "地酒 ｜ ONE SHOT",
+"note": "1階のカウンターで新潟の地酒を3種ずつ　3,400円〜"
+},
+{
+"id": "mars",
+"label": "葉巻 ｜ MARS",
+"note": "ジャズとモルト。全席喫煙可、日曜営業は要確認　8,000円（葉巻別）"
+},
+{
+"id": "none",
+"label": "バーに寄らない",
+"note": "夕食はゆっくり。追加の地酒や料理も見込んでホテルへ"
+}
+]
+},
+{
+"id": "mon",
+"label": "月曜の帰り方",
+"note": "どちらも往路は追加0円で試算。午後まで残るときだけ、帰りの自由席特急券を2人分加えます。",
+"day": "2027-01-11",
+"opts": [
+{
+"id": "early",
+"label": "朝に帰る｜予約済み",
+"note": "とき308号　7:56 → 10:03｜新幹線の追加0円。タレかつ丼と買い物は日曜に。"
+},
+{
+"id": "long",
+"label": "午後まで楽しむ",
+"note": "とき326号　15:17 → 17:00｜特急券＋9,020円。古町で昼食、駅でお土産。"
+}
+]
+}
+],
+"cover": "n1.jpg",
+"credits": {
+"n15.jpg": "MaedaAkihiko / CC BY-SA 4.0",
+"n11.jpg": "柏木村民 / CC BY 4.0",
+"n9.jpg": "Fumihiko Ueno / CC BY 3.0",
+"n16.jpg": "HIRO / Public domain",
+"n17.jpg": "foooomio / CC BY 2.0",
+"n18.jpg": "皓月旗 / CC BY-SA 4.0",
+"n12.jpg": "iriusplot / CC BY-SA 3.0",
+"n4.jpg": "くろふね / CC BY-SA 4.0",
+"n7.jpg": "Norio NAKAYAMA / CC BY-SA 2.0",
+"n5.jpg": "くろふね / CC BY-SA 4.0",
+"n13.jpg": "Syced / CC0",
+"n8.jpg": "joo0ey / CC BY 2.0",
+"n3.jpg": "Drph17 / CC BY 4.0",
+"n10.jpg": "Yasayu94 / CC BY-SA 4.0",
+"n14.jpg": "Totti / CC BY-SA 4.0",
+"n2.jpg": "MaedaAkihiko / CC BY-SA 4.0",
+"n1.jpg": "Siriusplot / CC BY-SA 3.0"
+},
+"color": "#1d4f8c"
+}
