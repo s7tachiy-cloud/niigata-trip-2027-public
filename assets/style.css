@@ -57,3 +57,16 @@ footer{background:var(--navy);color:#dfe8ee;padding:24px 20px;font-size:14px}foo
 #gifts h4{margin:20px 0 8px;font-size:17px}.gifts .by,.gifts small{display:block;font-size:14px}.gifts .by{color:var(--link)}.gifts small{color:var(--sub);margin-top:4px}#gifts>.more{margin-top:14px}
 @media(max-width:560px){.stops li{flex-wrap:wrap;gap:2px 12px}.stops time{width:100%}}
 @media(min-width:700px){#gifts .gifts{grid-template-columns:repeat(3,1fr)}}
+
+/* 旅の候補の比較表 */
+.vac{display:block;font-weight:700}.switch button .vac,.cmp .vac{font-size:14px;color:var(--ink);padding-left:15px;position:relative}.vac:before{content:"";box-sizing:border-box;position:absolute;left:0;top:.45em;width:9px;height:9px;border-radius:50%;background:#2e7d4f}.vac.few:before{background:#d9822b}.vac.un:before{background:#fff;border:2px solid #7b8a95}
+#compare{margin:0 0 24px}#compare h3{margin-top:6px}
+.cmp{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:10px;background:#fff;margin-bottom:10px}
+.cmp table{border-collapse:separate;border-spacing:0;width:max-content;font-size:14.5px;line-height:1.6}
+.cmp th,.cmp td{border:0;border-bottom:1px solid var(--line);border-right:1px solid var(--line);width:152px;padding:10px 10px}
+.cmp tr>:first-child{position:sticky;left:0;z-index:1;width:74px;min-width:74px;padding:10px 7px;background:#edf1f3;font-size:13.5px}
+.cmp thead th{background:#fff;font-size:15.5px;line-height:1.45}.cmp tbody tr:last-child>*{border-bottom:0}.cmp tr>:last-child{border-right:0}
+.cmp thead .on,.cmp td.on{background:var(--redbg)}
+.cmp button{display:block;width:100%;font:inherit;font-size:14px;font-weight:700;margin-top:8px;padding:8px 4px;min-height:40px;border:1.5px solid var(--link);border-radius:8px;background:#fff;color:var(--link);cursor:pointer}.cmp button[aria-pressed=true]{border-color:var(--red);color:var(--red)}
+.cmp thead small{display:block;font-size:13px;font-weight:400;color:var(--sub)}.cmp .mk{margin-right:6px}.cmp .yen{display:block;font-size:17px}.cmp .over{color:var(--red);font-weight:700}
+@media(min-width:700px){.cmp th,.cmp td{width:172px}}

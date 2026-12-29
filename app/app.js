@@ -68,7 +68,7 @@ function plan(T){const D=T.days[R.day],its=dayItems(T,D.date),n=nowNext(T),today
  const ch=T.choices.filter(c=>(!c.day||c.day===D.date)&&T.items.some(x=>(c.day||x.date===D.date)&&x.when?.[c.id]&&Object.entries(x.when).every(([k,v])=>k===c.id||v.includes(T.sel[k]))));
  const li=x=>{const p=T.P[x.place],s=T.st(x),im=x.img||(x.kind!=='move'&&p?.img),cur=today&&n.cur===x;const m=x.kind==='move';
   return`<li><button class="it ${m?'mv':''} ${im&&!m?'im':''} ${s===1?'done':s===-1?'skip':''} ${cur?'cur':''}" data-item="${esc(x.id)}"><time>${esc(x.time||x.label||'')}${x.end&&!m?`<small>${esc(x.end)}</small>`:''}</time><span class="b"><strong>${m&&x.mode&&!x.title.includes(x.mode)?esc(x.mode)+(x.dur?' '+esc(x.dur):'')+'　':''}${esc(x.title)}${x.book?`<span class="tag">${esc(x.book)}</span>`:''}</strong>${im&&!m?`<img src="i/${esc(im)}" alt="" loading="lazy">`:''}${(T.memo(x)||x.note||x.log||(!m&&p?.line&&p.line.replace(/。$/,'')!==x.title))?`<p>${esc(T.memo(x)||x.note||x.log||p.line)}</p>`:''}</span></button></li>`};
- const st=T.P[D.stay];
+ const st=T.P[(D.stays||[]).find(s=>T.on(s))?.id||D.stay];
  return`${today?nn(T,n):''}${D.img?`<img class="cover" src="i/${esc(D.img)}" alt="">`:''}<div class="w"><div class="dh"><h2>${esc(D.title||`${R.day+1}日目`)}</h2>${D.line?`<p>${esc(D.line)}</p>`:''}${st?`<p>泊まる所：<a href="#" data-place="${esc(st.id)}">${esc(st.name)}</a></p>`:''}</div>
  ${T.record==='plan'&&T.source?`<p class="lbl">出発前の予定表です（${esc(T.source)}）</p>`:''}
  ${ch.length>2?'<div class="chs">':''}${ch.map(c=>`<button class="ch" data-choice="${esc(c.id)}"><small>${esc(c.label)}</small><b>${esc(c.opts.find(o=>o.id===T.sel[c.id])?.label)}</b></button>`).join('')}${ch.length>2?'</div>':''}
