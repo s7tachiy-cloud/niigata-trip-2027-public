@@ -72,3 +72,5 @@ footer{background:var(--navy);color:#dfe8ee;padding:24px 20px;font-size:14px}foo
 @media(min-width:700px){.cmp th,.cmp td{width:172px}}
 
 .vac.bk{position:relative;padding-left:15px;font-size:14px;color:var(--ink);margin:2px 0 4px}
+.tl .wt,.tl .wo{border-radius:9px;padding:10px 8px;margin-left:-8px;margin-right:-8px}.tl .wt{background:#eaf2f8}.tl .wo{background:#fdf3e3}.two .wt{background:#dbe9f4}.two .wo{background:#fbe6c5}#ticketbody h3:first-of-type{margin-top:6px}.two td,.two th{font-size:14.5px;padding:8px}
+.tl .wt,.tl .wo{margin-bottom:10px}
