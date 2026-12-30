@@ -73,7 +73,7 @@ function eat(){
 }
 function ticket(){
  const lt=late(),apa='アパホテル＆リゾート〈新潟駅前大通〉',apaMap='<a href="'+gmap('アパホテル＆リゾート 新潟駅前大通')+'" target="_blank" rel="noopener">地図</a>';
- $('#f-sat').innerHTML='<strong>東京から　とき311号</strong>東京9:12 → 新潟10:41<strong>小山から　なすの268号</strong>小山8:47 → 大宮9:03<br>大宮9:34発のとき311号で合流<br><a href="#ticket">2人の乗り方と切符</a>';
+ $('#f-sat').innerHTML='<strong>東京から　とき311号</strong>東京9:12 → 新潟10:41<strong>小山から　宇都宮線</strong>小山8:15 → 大宮9:04<br>大宮9:34発のとき311号で合流<br><a href="#ticket">2人の乗り方と切符</a>';
  $('#f-meals').innerHTML=uses(i=>i.k==='bar'||i.shop&&['sekai','tachi','ponshu','juro','suzakaya','taro','sankichi','mikazuki','nuku','yoshidaya','idutsuya','docci'].includes(i.shop)&&i.k==='eat').map(([d,i])=>`<a href="#shop-${i.shop}">${T.days[d].date} ${i.t}　${i.shop==='sekai'||i.eat?.includes('tare')?esc(i.h):esc(T.shops[i.shop].s)}</a>${booked(i)||'<br>'}`).join('');
  $('#f-stay').innerHTML=`<strong>${apa}</strong>2泊・ダブル・食事なし・支払い済み<br>15:00から入室、10:00までに退室<br>${apaMap}`;
  $('#f-mon').innerHTML=(lt?'<strong>とき326号（自由席案）</strong>新潟15:17 → 大宮16:35 → 東京17:00<br>小山は大宮で乗り換え、17:30〜17:50ごろ着':'<strong>とき308号（予約済み）</strong>新潟7:56 → 大宮9:38 → 東京10:03<br>小山は大宮で快速に乗り換え、10:39着')+'<br><a href="#return">'+'帰りの2案を比較'+'</a>';
@@ -82,11 +82,11 @@ function ticket(){
  <p>${lt?'帰りはとき326号の自由席を利用する案。JRの乗り遅れ時の案内では、当日の乗車券部分は有効で、特急券は別途必要です。':'帰りは予約どおりのとき308号。追加の切符は不要です。'}</p></div>
  <h3>2人の乗り方</h3>
  <table class="two"><thead><tr><td></td><th scope="col" class="wt">東京から・東京へ</th><th scope="col" class="wo">小山から・小山へ</th></tr></thead><tbody>
- <tr><th scope="row">行き<br>1/9</th><td>8:05ごろ 自宅を出る<br>9:12 東京発<br>とき311号</td><td>8:47 小山発 なすの268号<br>9:03 大宮着<br>9:34 大宮発 とき311号</td></tr>
+ <tr><th scope="row">行き<br>1/9</th><td>8:05ごろ 自宅を出る<br>9:12 東京発<br>とき311号</td><td>8:15 小山発 宇都宮線<br>9:04 大宮着<br>9:34 大宮発 とき311号</td></tr>
  <tr><th scope="row">合流</th><td colspan="2">大宮9:34から同じ列車。新潟10:41着</td></tr>
- <tr><th scope="row">帰り<br>1/11</th><td>${lt?'15:17 新潟発 とき326号<br>17:00 東京着':'7:56 新潟発 とき308号<br>10:03 東京着'}</td><td>${lt?'15:17 新潟発 とき326号<br>16:35 大宮着、乗り換え<br>17:30〜17:50ごろ 小山着':'7:56 新潟発 とき308号<br>9:38 大宮着<br>9:58 大宮発 快速<br>10:39 小山着'}</td></tr>
- <tr><th scope="row">別に払う<br>交通費</th><td>自宅と東京駅の間<br>片道 約340円</td><td>行き 2,040円<br>帰り 1,040円</td></tr></tbody></table>
- <p class="more">大宮から乗る、大宮で降りるのは、予約した切符のままでできます。乗らない区間の分は戻りません。大宮と小山の間は別の切符です。</p>
+ <tr><th scope="row">帰り<br>1/11</th><td>${lt?'15:17 新潟発 とき326号<br>17:00 東京着':'7:56 新潟発 とき308号<br>10:03 東京着'}</td><td>${lt?'15:17 新潟発 とき326号<br>16:35 大宮着、乗り換え<br>17:30〜17:50ごろ 小山着':'7:56 新潟発 とき308号<br>9:38 大宮着<br>9:58 大宮発 宇都宮線<br>10:39 小山着'}</td></tr>
+ <tr><th scope="row">別に払う<br>交通費</th><td>自宅と東京駅の間<br>片道 約340円</td><td>小山と大宮の間<br>片道 1,040円</td></tr></tbody></table>
+ <p class="more">大宮から乗る、大宮で降りるのは、予約した切符のままでできます。乗らない区間の分は戻りません。大宮と小山の間は、在来線の宇都宮線で行き来します。</p>
  <h3>予約した列車と乗る列車</h3>
  <table><thead><tr><th>日付</th><th>予約済み</th><th>乗車予定</th></tr></thead><tbody>
  <tr><th>1/9</th><td>とき339号<br>18:52 → 20:59</td><td>とき311号<br>9:12 → 10:41</td></tr>
