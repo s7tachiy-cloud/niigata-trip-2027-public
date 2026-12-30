@@ -70,3 +70,5 @@ footer{background:var(--navy);color:#dfe8ee;padding:24px 20px;font-size:14px}foo
 .cmp button{display:block;width:100%;font:inherit;font-size:14px;font-weight:700;margin-top:8px;padding:8px 4px;min-height:40px;border:1.5px solid var(--link);border-radius:8px;background:#fff;color:var(--link);cursor:pointer}.cmp button[aria-pressed=true]{border-color:var(--red);color:var(--red)}
 .cmp thead small{display:block;font-size:13px;font-weight:400;color:var(--sub)}.cmp .mk{margin-right:6px}.cmp .yen{display:block;font-size:17px}.cmp .over{color:var(--red);font-weight:700}
 @media(min-width:700px){.cmp th,.cmp td{width:172px}}
+
+.vac.bk{position:relative;padding-left:15px;font-size:14px;color:var(--ink);margin:2px 0 4px}

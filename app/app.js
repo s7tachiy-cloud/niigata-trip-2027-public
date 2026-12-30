@@ -33,7 +33,7 @@ function trips(){const m=new Map(INDEX.map(t=>[t.id,t]));for(const e of Object.v
 function load(id){const base=RAW[id]||{days:[],items:[],places:[],money:[],todos:[],choices:[],links:[],help:[],credits:{}};const meta=trips().find(t=>t.id===id);if(!meta)return null;const T={...base,...meta};
  for(const l of['items','places','money','todos']){const m=new Map(base[l].map(x=>[x.id,x]));for(const e of Object.values(edits))if(e.trip===id&&e.list===l){if(e.del)m.delete(e.id);else if(e.data)m.set(e.id,{...(m.get(e.id)||{}),...e.data,id:e.id})}T[l]=[...m.values()]}
  const days=new Map(base.days.map(d=>[d.date,d]));T.days=[];for(let d=dt(T.start),i=0;d<=dt(T.end)&&i<90;d.setDate(d.getDate()+1),i++){const k=iso(d);T.days.push({hints:[],title:'',...days.get(k),date:k,...(ed(id,'day',k).data||{})})}
- T.sel={};for(const c of T.choices)T.sel[c.id]=ed(id,'sel',c.id).val||c.opts[0].id;
+ T.sel={};for(const c of T.choices){const v=ed(id,'sel',c.id).val;T.sel[c.id]=c.opts.some(o=>o.id===v)?v:c.opts[0].id}
  T.on=x=>!x.when||Object.entries(x.when).every(([k,v])=>v.includes(T.sel[k]));
  T.st=x=>{const e=ed(id,'mark',x.id);return e.st??(x.done?1:0)};T.memo=x=>ed(id,'mark',x.id).memo||'';
  T.P=Object.fromEntries(T.places.map(p=>[p.id,p]));T.used=new Set(T.items.filter(T.on).map(x=>x.place));T.places=T.places.filter(T.on);T.todos=T.todos.filter(x=>T.on(x)&&(!x.use||T.used.has(x.use)));return T}
