@@ -50,7 +50,7 @@ function days(){
   return `${switches(i).map(id=>'</ul>'+opts(id)+'<ul class="tl">').join('')}<li class="${i.k}${i.who?' w'+i.who:''}"><time>${esc(i.t)}</time><div><h4>${esc(i.h)}</h4>${booked(i)}<p>${esc(i.x)}</p>${i.more?`<p class="more">${esc(i.more)}</p>`:''}${photo(i.img===undefined?(s&&s.img):i.img,i.imgAlt||i.h)}${a?`<div class="acts">${a}</div>`:''}</div></li>`}).join('')}</ul></article>`;
 }
 // 予約した店。予定の時刻が予約とずれる案では、変更が必要と出す
-function booked(i){const s=i.k==='eat'&&i.shop&&T.shops[i.shop];return s&&s.ok?s.ok===i.t?'<span class="vac ok bk">予約済み</span>':`<span class="vac few bk">予約は${esc(s.ok)}。変更が必要</span>`:''}
+function booked(i){const s=(i.k==='eat'||i.k==='see')&&i.shop&&T.shops[i.shop];return s&&s.ok?s.ok===i.t?'<span class="vac ok bk">予約済み</span>':`<span class="vac few bk">予約は${esc(s.ok)}。変更が必要</span>`:''}
 function uses(f){const r=[];DK.forEach(d=>items(d).forEach(i=>{if(f(i))r.push([d,i])}));return r}
 const lab=([d,i])=>`${T.days[d].date} ${i.t}`;
 function eat(){
