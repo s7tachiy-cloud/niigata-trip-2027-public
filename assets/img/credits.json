@@ -1,184 +1,177 @@
 {
- "view_night": {
-  "title": "ファイル:Shinano river 20031119.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Shinano_river_20031119.jpg",
-  "artist": "Siriusplot",
-  "license": "CC BY-SA 3.0",
-  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
- },
- "tokimesse": {
-  "title": "ファイル:TOKI MESSE.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:TOKI_MESSE.jpg",
-  "artist": "HIRO",
-  "license": "Public domain",
-  "license_url": ""
- },
- "bandaibashi": {
-  "title": "ファイル:Bandai bridge Blue Lightup 2010.JPG",
-  "page": "https://commons.wikimedia.org/wiki/File:Bandai_bridge_Blue_Lightup_2010.JPG",
-  "artist": "Cp9asngf",
-  "license": "CC BY-SA 3.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
- },
- "hegisoba": {
-  "title": "ファイル:へぎそば（越後長岡小嶋屋Cocolo長岡店）.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:%E3%81%B8%E3%81%8E%E3%81%9D%E3%81%B0%EF%BC%88%E8%B6%8A%E5%BE%8C%E9%95%B7%E5%B2%A1%E5%B0%8F%E5%B6%8B%E5%B1%8BCocolo%E9%95%B7%E5%B2%A1%E5%BA%97%EF%BC%89.jpg",
-  "artist": "くろふね",
-  "license": "CC BY-SA 4.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
- },
- "aburaage": {
-  "title": "ファイル:Tochio-aburage.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Tochio-aburage.jpg",
-  "artist": "MaedaAkihiko",
-  "license": "CC BY-SA 4.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
- },
- "ramen": {
-  "title": "ファイル:Tsubame Ramen, Koshu Hanten.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Tsubame_Ramen,_Koshu_Hanten.jpg",
-  "artist": "Yasayu94",
-  "license": "CC BY-SA 4.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
- },
- "nodoguro": {
-  "title": "ファイル:Nodoguro grilled with salt, Kappo Uosen, Nagaoka 01.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Nodoguro_grilled_with_salt,_Kappo_Uosen,_Nagaoka_01.jpg",
-  "artist": "Norio NAKAYAMA",
-  "license": "CC BY-SA 2.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
- },
- "sasadango": {
-  "title": "ファイル:Sasadango1.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Sasadango1.jpg",
-  "artist": "iriusplot",
-  "license": "CC BY-SA 3.0",
-  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
- },
- "poppoyaki": {
-  "title": "ファイル:Poppoyaki.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Poppoyaki.jpg",
-  "artist": "",
-  "license": "Public domain",
-  "license_url": ""
- },
- "furumachi": {
-  "title": "ファイル:Higashi-shinmichi Niigata 20210110.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Higashi-shinmichi_Niigata_20210110.jpg",
-  "artist": "皓月旗",
-  "license": "CC BY-SA 4.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
- },
- "minatopia": {
-  "title": "ファイル:160716 Niigata City History Museum Main Building Niigata Japan03bs5.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:160716_Niigata_City_History_Museum_Main_Building_Niigata_Japan03bs5.jpg",
-  "artist": "663highland",
-  "license": "CC BY 2.5",
-  "license_url": "https://creativecommons.org/licenses/by/2.5"
- },
- "saito": {
-  "title": "ファイル:旧齋藤氏別邸入口.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:%E6%97%A7%E9%BD%8B%E8%97%A4%E6%B0%8F%E5%88%A5%E9%82%B8%E5%85%A5%E5%8F%A3.jpg",
-  "artist": "柏木村民",
-  "license": "CC BY 4.0",
-  "license_url": "https://creativecommons.org/licenses/by/4.0"
- },
- "hoppo": {
-  "title": "ファイル:Northern Culture Museum 001.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Northern_Culture_Museum_001.jpg",
-  "artist": "Sgico",
-  "license": "CC BY-SA 3.0",
-  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
- },
- "hyoko": {
-  "title": "ファイル:Find47 Niigata-Uncle Swan of Lake Hyoko (Agano City)-m.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Find47_Niigata-Uncle_Swan_of_Lake_Hyoko_(Agano_City)-m.jpg",
-  "artist": "Koichi_Hayakawa",
-  "license": "CC BY 4.0",
-  "license_url": "https://creativecommons.org/licenses/by/4.0"
- },
- "murakami": {
-  "title": "ファイル:Central district of Murakami.JPG",
-  "page": "https://commons.wikimedia.org/wiki/File:Central_district_of_Murakami.JPG",
-  "artist": "Breakover",
-  "license": "CC0",
-  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
- },
- "buscurry": {
-  "title": "ファイル:Bandai City Bus Center Curry and Soba Shop Sep2021.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Bandai_City_Bus_Center_Curry_and_Soba_Shop_Sep2021.jpg",
-  "artist": "Drph17",
-  "license": "CC BY 4.0",
-  "license_url": "https://creativecommons.org/licenses/by/4.0"
- },
- "tsukioka": {
-  "title": "ファイル:160717 Tsukioka Onsen Shibata Niigata pref Japan12s3.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:160717_Tsukioka_Onsen_Shibata_Niigata_pref_Japan12s3.jpg",
-  "artist": "663highland",
-  "license": "CC BY 2.5",
-  "license_url": "https://creativecommons.org/licenses/by/2.5"
- },
- "niigata_st": {
-  "title": "ファイル:JR East Niigata Station JR Line Concourse.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:JR_East_Niigata_Station_JR_Line_Concourse.jpg",
-  "artist": "Mister0124",
-  "license": "CC BY-SA 4.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
- },
- "toki": {
-  "title": "File:Series-E7-F21.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Series-E7-F21.jpg",
-  "artist": "MaedaAkihiko",
-  "license": "CC BY-SA 4.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
- },
- "tarekatsu": {
-  "title": "File:TareKatsudon Masachan.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:TareKatsudon_Masachan.jpg",
-  "artist": "Totti",
-  "license": "CC BY-SA 4.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
- },
- "sushi": {
-  "title": "File:Sushi in Echigo Yuzawa.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Sushi_in_Echigo_Yuzawa.jpg",
-  "artist": "Syced",
-  "license": "CC0",
-  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
- },
- "ekiben": {
-  "title": "File:えび千両ちらし（新潟駅）.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:%E3%81%88%E3%81%B3%E5%8D%83%E4%B8%A1%E3%81%A1%E3%82%89%E3%81%97%EF%BC%88%E6%96%B0%E6%BD%9F%E9%A7%85%EF%BC%89.jpg",
-  "artist": "くろふね",
-  "license": "CC BY-SA 4.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
- },
- "onigiri": {
-  "title": "File:Onigiri 1.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Onigiri_1.jpg",
-  "artist": "joo0ey",
-  "license": "CC BY 2.0",
-  "license_url": "https://creativecommons.org/licenses/by/2.0"
- },
- "yahiko": {
-  "title": "File:Yahiko Shrine; February 2016.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Yahiko_Shrine;_February_2016.jpg",
-  "artist": "foooomio",
-  "license": "CC BY 2.0",
-  "license_url": "https://creativecommons.org/licenses/by/2.0"
- },
- "pier": {
-  "title": "File:2 Bandaijima, Chūō-ku, Niigata-shi, Niigata-ken 950-0078, Japan - panoramio.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:2_Bandaijima,_Ch%C5%AB%C5%8D-ku,_Niigata-shi,_Niigata-ken_950-0078,_Japan_-_panoramio.jpg",
-  "artist": "Fumihiko Ueno",
-  "license": "CC BY 3.0",
-  "license_url": "https://creativecommons.org/licenses/by/3.0"
- },
- "marinepia": {
-  "title": "File:新潟市水族館マリンピア日本海.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E6%BD%9F%E5%B8%82%E6%B0%B4%E6%97%8F%E9%A4%A8%E3%83%9E%E3%83%AA%E3%83%B3%E3%83%94%E3%82%A2%E6%97%A5%E6%9C%AC%E6%B5%B7.jpg",
-  "artist": "Saganon",
-  "license": "CC BY 3.0",
-  "license_url": "https://creativecommons.org/licenses/by/3.0"
- }
+  "view_night": {
+    "title": "ファイル:Shinano river 20031119.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Shinano_river_20031119.jpg",
+    "artist": "Siriusplot",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "tokimesse": {
+    "title": "ファイル:TOKI MESSE.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:TOKI_MESSE.jpg",
+    "artist": "HIRO",
+    "license": "Public domain",
+    "license_url": ""
+  },
+  "bandaibashi": {
+    "title": "ファイル:Bandai bridge Blue Lightup 2010.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Bandai_bridge_Blue_Lightup_2010.JPG",
+    "artist": "Cp9asngf",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "hegisoba": {
+    "title": "ファイル:へぎそば（越後長岡小嶋屋Cocolo長岡店）.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E3%81%B8%E3%81%8E%E3%81%9D%E3%81%B0%EF%BC%88%E8%B6%8A%E5%BE%8C%E9%95%B7%E5%B2%A1%E5%B0%8F%E5%B6%8B%E5%B1%8BCocolo%E9%95%B7%E5%B2%A1%E5%BA%97%EF%BC%89.jpg",
+    "artist": "くろふね",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "aburaage": {
+    "title": "ファイル:Tochio-aburage.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tochio-aburage.jpg",
+    "artist": "MaedaAkihiko",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "ramen": {
+    "title": "ファイル:Tsubame Ramen, Koshu Hanten.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tsubame_Ramen,_Koshu_Hanten.jpg",
+    "artist": "Yasayu94",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "nodoguro": {
+    "title": "ファイル:Nodoguro grilled with salt, Kappo Uosen, Nagaoka 01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nodoguro_grilled_with_salt,_Kappo_Uosen,_Nagaoka_01.jpg",
+    "artist": "Norio NAKAYAMA",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "sasadango": {
+    "title": "ファイル:Sasadango1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sasadango1.jpg",
+    "artist": "iriusplot",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "poppoyaki": {
+    "title": "ファイル:Poppoyaki.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Poppoyaki.jpg",
+    "artist": "",
+    "license": "Public domain",
+    "license_url": ""
+  },
+  "furumachi": {
+    "title": "ファイル:Higashi-shinmichi Niigata 20210110.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Higashi-shinmichi_Niigata_20210110.jpg",
+    "artist": "皓月旗",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "minatopia": {
+    "title": "ファイル:160716 Niigata City History Museum Main Building Niigata Japan03bs5.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:160716_Niigata_City_History_Museum_Main_Building_Niigata_Japan03bs5.jpg",
+    "artist": "663highland",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5"
+  },
+  "saito": {
+    "title": "ファイル:旧齋藤氏別邸入口.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E6%97%A7%E9%BD%8B%E8%97%A4%E6%B0%8F%E5%88%A5%E9%82%B8%E5%85%A5%E5%8F%A3.jpg",
+    "artist": "柏木村民",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "hoppo": {
+    "title": "ファイル:Northern Culture Museum 001.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Northern_Culture_Museum_001.jpg",
+    "artist": "Sgico",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "hyoko": {
+    "title": "ファイル:Find47 Niigata-Uncle Swan of Lake Hyoko (Agano City)-m.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Find47_Niigata-Uncle_Swan_of_Lake_Hyoko_(Agano_City)-m.jpg",
+    "artist": "Koichi_Hayakawa",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "buscurry": {
+    "title": "ファイル:Bandai City Bus Center Curry and Soba Shop Sep2021.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bandai_City_Bus_Center_Curry_and_Soba_Shop_Sep2021.jpg",
+    "artist": "Drph17",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "tsukioka": {
+    "title": "ファイル:160717 Tsukioka Onsen Shibata Niigata pref Japan12s3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:160717_Tsukioka_Onsen_Shibata_Niigata_pref_Japan12s3.jpg",
+    "artist": "663highland",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5"
+  },
+  "niigata_st": {
+    "title": "ファイル:JR East Niigata Station JR Line Concourse.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:JR_East_Niigata_Station_JR_Line_Concourse.jpg",
+    "artist": "Mister0124",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "toki": {
+    "title": "File:Series-E7-F21.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Series-E7-F21.jpg",
+    "artist": "MaedaAkihiko",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "tarekatsu": {
+    "title": "File:TareKatsudon Masachan.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:TareKatsudon_Masachan.jpg",
+    "artist": "Totti",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "sushi": {
+    "title": "File:Sushi in Echigo Yuzawa.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sushi_in_Echigo_Yuzawa.jpg",
+    "artist": "Syced",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "ekiben": {
+    "title": "File:えび千両ちらし（新潟駅）.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E3%81%88%E3%81%B3%E5%8D%83%E4%B8%A1%E3%81%A1%E3%82%89%E3%81%97%EF%BC%88%E6%96%B0%E6%BD%9F%E9%A7%85%EF%BC%89.jpg",
+    "artist": "くろふね",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "onigiri": {
+    "title": "File:Onigiri 1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Onigiri_1.jpg",
+    "artist": "joo0ey",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "yahiko": {
+    "title": "File:Yahiko Shrine; February 2016.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Yahiko_Shrine;_February_2016.jpg",
+    "artist": "foooomio",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "pier": {
+    "title": "File:2 Bandaijima, Chūō-ku, Niigata-shi, Niigata-ken 950-0078, Japan - panoramio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2_Bandaijima,_Ch%C5%AB%C5%8D-ku,_Niigata-shi,_Niigata-ken_950-0078,_Japan_-_panoramio.jpg",
+    "artist": "Fumihiko Ueno",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "marinepia": {
+    "title": "File:新潟市水族館マリンピア日本海.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E6%BD%9F%E5%B8%82%E6%B0%B4%E6%97%8F%E9%A4%A8%E3%83%9E%E3%83%AA%E3%83%B3%E3%83%94%E3%82%A2%E6%97%A5%E6%9C%AC%E6%B5%B7.jpg",
+    "artist": "Saganon",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0"
+  }
 }
