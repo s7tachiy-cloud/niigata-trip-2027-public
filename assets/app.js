@@ -24,7 +24,7 @@ const items=(d,s=st)=>{
 function nightSummary(){
  const rows=items('sun').filter(i=>min(i.t)>=min('18:00')&&i.cost);
  const so=rows.find(i=>i.shop==='suzakaya'),last=rows.find(i=>i.shop==='nuku'||i.shop==='jun'),bar=rows.find(i=>i.k==='bar'), amount=rows.reduce((v,i)=>v+i.cost[1],0);
- return `<p role="status" aria-live="polite" style="margin:12px 0 0">${so.t} ${esc(T.shops.suzakaya.s)}${bar?' → '+bar.t+' '+esc(T.shops[bar.shop].s):''}${last?' → '+last.t+(last.shop==='jun'?' ラーメン':' おにぎり'):''}<br>夜の合計　2人で約${yen(amount)}${st.bar==='oneshot'?'〜':st.bar==='mars'?'（葉巻別）':''}　<a href="#money">旅の総額</a></p>`;
+ return `<p role="status" aria-live="polite" style="margin:12px 0 0">${so.t} ${esc(T.shops.suzakaya.s)}${bar?' → '+bar.t+' '+esc(T.shops[bar.shop].s):''}${last?' → '+last.t+(last.shop==='jun'?' ラーメン':' おにぎり'):''}<br>夜の合計　2人で約${yen(amount)}${st.bar==='mars'?'（葉巻別）':''}　<a href="#money">旅の総額</a></p>`;
 }
 const stay=s=>T.stay[s.pat]||T.stay.apa;
 const total=s=>stay(s).reduce((a,x)=>a+x[1],0)+DK.reduce((a,d)=>a+items(d,s).reduce((b,i)=>b+(i.cost?i.cost[1]:0),0),0);
