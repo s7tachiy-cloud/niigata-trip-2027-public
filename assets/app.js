@@ -3,8 +3,8 @@ const T=TRIP,$=s=>document.querySelector(s),KEY='niigata2027',DK=['sat','sun','m
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])),yen=n=>n.toLocaleString('ja-JP')+'円';
 const gmap=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
 const PK=Object.keys(T.choices.pat.opts),preset=new URLSearchParams(location.search).get('plan'),shared=PK.includes(preset);
-let st={version:5,pat:shared?preset:'city',sunExtra:'ramen',bar:'lion',done:{}};
-try{const s=JSON.parse(localStorage.getItem(KEY)||'{}');if(!shared&&[4,st.version].includes(s.version))CK.forEach(d=>{if(Object.prototype.hasOwnProperty.call(T.choices[d].opts,s[d]))st[d]=s[d]});if(s.done&&typeof s.done==='object')st.done=s.done}catch(e){}
+let st={version:6,pat:shared?preset:'murakami',sunExtra:'ramen',bar:'lion',done:{}};
+try{const s=JSON.parse(localStorage.getItem(KEY)||'{}');if(!shared&&[4,5,st.version].includes(s.version))CK.forEach(d=>{if(d==='pat'&&s.version!==st.version)return;if(Object.prototype.hasOwnProperty.call(T.choices[d].opts,s[d]))st[d]=s[d]});if(s.done&&typeof s.done==='object')st.done=s.done}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
 const now=new Date(Date.now()+9*36e5).toISOString().slice(0,10);
 let cur=['#night','#sunday','#sunExtra'].includes(location.hash)||shared?'sun':DK.find(d=>T.days[d].iso===now)||'sat';
@@ -106,8 +106,8 @@ let cmpPat='';
 function compare(){
  const F={sushi:'寿司',aburidon:'炙り丼',nodoguro:'のどぐろ',aburaage:'油揚げ',curry:'カレー',tare:'タレかつ丼',ikamenchi:'イカメンチ',hegi:'へぎそば',noppe:'のっぺ',ramen:'ラーメン',italian:'イタリアン',sake:'地酒'};
  const foods=k=>{const r=[];DK.forEach(d=>items(d,{...st,pat:k}).forEach(i=>(i.eat||[]).forEach(e=>{if(F[e]&&!r.includes(F[e]))r.push(F[e])})));return r.concat(T.plans[k].food||[]).join('、')};
- const base=total({...st,pat:'city'}),mark=v=>`<b class="mk">${esc(v[0])}</b>${esc(v[1])}`;
- const cost=k=>{const y=total({...st,pat:k}),d=y-base,g=y-GUIDE;return `<b class="yen">${yen(y)}</b>${k==='city'?'':Math.abs(d)<500?'決まった旅程とほぼ同じ<br>':'決まった旅程より'+(d>0?'＋':'−')+yen(Math.abs(d))+'<br>'}${g>0?'<span class="over">目安を'+yen(g)+'超える</span>':'目安まで残り'+yen(-g)}`};
+ const base=total({...st,pat:'murakami'}),mark=v=>`<b class="mk">${esc(v[0])}</b>${esc(v[1])}`;
+ const cost=k=>{const y=total({...st,pat:k}),d=y-base,g=y-GUIDE;return `<b class="yen">${yen(y)}</b>${k==='murakami'?'':Math.abs(d)<500?'決まった旅程とほぼ同じ<br>':'決まった旅程より'+(d>0?'＋':'−')+yen(Math.abs(d))+'<br>'}${g>0?'<span class="over">目安を'+yen(g)+'超える</span>':'目安まで残り'+yen(-g)}`};
  const R=[['心が動く場面',p=>esc(p.hi)],['空き',p=>`<span class="vac ${p.vac[0]}">${esc(p.vac[1])}</span>${esc(p.vac2)}`],['旅費<br>2人分',(p,k)=>cost(k)],['ゆっくり',p=>mark(p.slow)],['冬らしさ',p=>mark(p.winter)],['泊まる所',p=>esc(p.stay)],['名物',(p,k)=>esc(foods(k))],['外れる物',p=>esc(p.lose)],['荒天なら',p=>esc(p.storm)]];
  const x=$('.cmp')?.scrollLeft||0,on=k=>st.pat===k?' class="on"':'';
  $('#compare').innerHTML=`<h3>日曜の3つの形を比べる</h3><p class="lead">表は横に動かせます。旅費は、いま選んでいる帰り方などで計算し、目安の${yen(GUIDE)}と比べています。空きは12/30の時点です。</p>
